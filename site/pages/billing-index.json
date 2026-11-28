@@ -120,6 +120,10 @@
 "t": "What is the xfinity data cap and overage charge?"
 },
 {
+"p": "/fees/xfinity-moving-transfer-fee",
+"t": "Xfinity moving and transfer fee: what to expect"
+},
+{
 "p": "/guides/average-internet-bill",
 "t": "Is my internet bill too high?"
 },
@@ -156,6 +160,10 @@
 "t": "How to cancel Optimum internet"
 },
 {
+"p": "/guides/how-to-cancel-t-mobile-home-internet",
+"t": "How to cancel T-Mobile Home Internet"
+},
+{
 "p": "/guides/how-to-cancel-verizon-fios",
 "t": "How to cancel Verizon Fios internet"
 },
@@ -188,6 +196,10 @@
 "t": "How to lower your AT&T Internet bill"
 },
 {
+"p": "/save/lower-centurylink-bill",
+"t": "How to lower your CenturyLink bill"
+},
+{
 "p": "/save/lower-cox-bill",
 "t": "How to lower your Cox bill"
 },
@@ -198,6 +210,14 @@
 {
 "p": "/save/lower-spectrum-bill",
 "t": "How to lower your Spectrum bill"
+},
+{
+"p": "/save/lower-starlink-bill",
+"t": "How to lower your Starlink bill"
+},
+{
+"p": "/save/lower-verizon-fios-bill",
+"t": "How to lower your Verizon Fios bill"
 },
 {
 "p": "/save/lower-xfinity-bill",

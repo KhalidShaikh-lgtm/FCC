@@ -1,0 +1,91 @@
+{
+ "path": "/save/lower-starlink-bill",
+ "title": "How to Lower Your Starlink Bill: Plan Tier, Promos, Standby and Returns",
+ "description": "Ways to lower a Starlink residential bill: move to a cheaper tier, check promo pricing, understand Standby Mode and the 30-day return window. Reported figures labelled. Checked November 28, 2026.",
+ "h1": "How to lower your Starlink bill",
+ "lead": "Starlink changes plans and prices often, and we could not read Starlink's own pages. These are the levers reviewers report, with the conflicts left visible.",
+ "short_answer": "As of January 2026, SlashGear reported Starlink US residential prices of $50 (Residential 100 Mbps), $80 (200 Mbps) and $120 (Max) a month. A March 2026 promo of $39, $69 and $109 for six months (new lines, select areas) was reported to end March 31, 2026, so check your account for current offers. Moving to a cheaper tier is the main lever, but you can lose promo pricing by changing plans.",
+ "chips": [
+  "Lower your bill",
+  "Sources listed"
+ ],
+ "crumbs": [
+  [
+   "Home",
+   "/"
+  ],
+  [
+   "Lower your bill",
+   "/bills"
+  ],
+  [
+   "Lower your Starlink bill",
+   "/save/lower-starlink-bill"
+  ]
+ ],
+ "cta_provider": "Starlink",
+ "sections": [
+  {
+   "h2": "1. Check which plan you are on",
+   "body_html": "<p>SlashGear reported in January 2026 that Starlink renamed its tiers: Residential Lite became Residential 200 Mbps at $80 a month, the entry Residential 100 Mbps came back at $50 (it was $40 in November 2025), and Residential became Residential Max at $120. Older articles use the old names and other prices (US Mobile lists Lite at $49 to $69 and Standard at $120 as of March 2026), so sources disagree. Open your Starlink account and see which plan and price you have. See <a href=\"/bills/starlink-bill-went-up\">why your Starlink bill went up</a>.</p>"
+  },
+  {
+   "h2": "2. Consider a cheaper tier, but know the catch",
+   "body_html": "<p>Notebookcheck reported a promotion of $39 for 100 Mbps, $69 for 200 Mbps and $109 for Max for the first six months on one new line, which was reported to end March 31, 2026. It quoted Starlink as saying customers who change their plan, cancel or are suspended lose their promotional pricing. US Mobile says you can switch between plans in your account with no fees, with the change taking effect on the next billing cycle. SlashGear reports that users who downgrade from Max must return the Router Mini, buy it at full value or pay a monthly rental. Check the total before you switch.</p>"
+  },
+  {
+   "h2": "3. Understand Standby Mode before you pause",
+   "body_html": "<p>DishyTech reported in August 2025 that Standby Mode costs $5 a month with unlimited data throttled to 0.5 Mbps, and quoted Starlink as saying that pausing with Standby Mode does not reserve your spot on a Residential plan, so you may not be able to reactivate your previous plan if your area is at capacity. DishyTech says Standby replaced the pause feature on most Roam and Priority plans, and prices may have changed since, so check the current price and whether it applies to your plan in your account before relying on the $5 figure.</p>"
+  },
+  {
+   "h2": "4. Use the return window if it is not working",
+   "body_html": "<p>US Mobile reports Starlink has no contract and no traditional early termination penalty, and that you can cancel within 30 days and ship everything back for a full refund; after that the hardware is yours. Confirm the current terms in your order, since we could not read Starlink's own terms.</p>"
+  },
+  {
+   "h2": "5. Check hardware and electricity costs",
+   "body_html": "<p>Reported kit prices conflict: $299, $349 and $499 appear across sources. US Mobile estimates $10 to $12 a month in electricity for a Standard dish at about $0.17 per kWh, which is the author's estimate, not a Starlink figure. Notebookcheck reported that in promo areas the kit was offered at $0 a month rental and had to be returned if you cancelled. If you are renting a kit, ask whether buying is cheaper over time.</p>"
+  },
+  {
+   "h2": "You may not need to stay on satellite",
+   "body_html": "<p>If wired or fixed wireless service has reached your address, it may cost less. <a href=\"/tools/compare-providers\">Compare providers at your address</a>, then see the <a href=\"/guides/amazon-leo-vs-starlink\">Amazon Leo vs Starlink guide</a> and <a href=\"/guides/internet-price-increases-2026\">2026 price increases</a>. We found no Starlink-published retention number, so changes are made through your Starlink account.</p>"
+  }
+ ],
+ "faq": [
+  [
+   "How do I lower my Starlink bill?",
+   "Check your plan name and price in your account, compare the cheaper Residential tiers, and count any equipment change or lost promo before you switch."
+  ],
+  [
+   "Does Starlink have a contract?",
+   "US Mobile reports Starlink has no contract and no traditional early termination penalty. Check your order terms."
+  ],
+  [
+   "Can I pause Starlink?",
+   "DishyTech reported Standby Mode at $5 a month in August 2025, with no guarantee your Residential plan will be available when you resume. Check the current price in your account."
+  ]
+ ],
+ "sources": [
+  [
+   "SlashGear: Starlink's cheapest plan is back (January 2026)",
+   "https://www.slashgear.com/2084684/cheapest-starlink-residential-plan-50-dollars"
+  ],
+  [
+   "Notebookcheck: Starlink cuts residential plan prices (March 2026)",
+   "https://www.notebookcheck.net/SpaceX-cuts-Starlink-residential-plan-price-to-39-month-ahead-of-IPO.1242274.0.html"
+  ],
+  [
+   "US Mobile: Starlink plans and pricing",
+   "https://www.usmobile.com/blog/starlink-cost/"
+  ],
+  [
+   "US Mobile: Starlink Residential Lite",
+   "https://www.usmobile.com/blog/starlink-residential-lite/"
+  ],
+  [
+   "DishyTech: Starlink Standby Mode (August 2025)",
+   "https://www.dishytech.com/starlink-users-will-now-pay-to-pause-5-a-month-for-standby-mode/"
+  ]
+ ],
+ "checked": "November 28, 2026",
+ "date": "2026-11-28"
+}

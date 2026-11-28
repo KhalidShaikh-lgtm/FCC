@@ -1,12 +1,37 @@
 [
 {
+"p": "/save/lower-verizon-fios-bill",
+"t": "How to lower your Verizon Fios bill",
+"d": "2026-11-28"
+},
+{
+"p": "/save/lower-starlink-bill",
+"t": "How to lower your Starlink bill",
+"d": "2026-11-28"
+},
+{
 "p": "/save/lower-optimum-bill",
 "t": "How to lower your Optimum bill",
 "d": "2026-11-28"
 },
 {
+"p": "/save/lower-centurylink-bill",
+"t": "How to lower your CenturyLink bill",
+"d": "2026-11-28"
+},
+{
+"p": "/guides/how-to-cancel-t-mobile-home-internet",
+"t": "How to cancel T-Mobile Home Internet",
+"d": "2026-11-28"
+},
+{
 "p": "/guides/how-to-cancel-centurylink",
 "t": "How to cancel CenturyLink internet",
+"d": "2026-11-28"
+},
+{
+"p": "/fees/xfinity-moving-transfer-fee",
+"t": "Xfinity moving and transfer fee: what to expect",
 "d": "2026-11-28"
 },
 {
@@ -32,31 +57,6 @@
 {
 "p": "/guides/why-internet-bill-went-up",
 "t": "Why did my internet bill go up?",
-"d": "2026-11-27"
-},
-{
-"p": "/guides/internet-price-increases-2026",
-"t": "Internet price increases in 2026",
-"d": "2026-11-27"
-},
-{
-"p": "/guides/how-to-cancel-xfinity",
-"t": "How to cancel Xfinity internet",
-"d": "2026-11-27"
-},
-{
-"p": "/guides/how-to-cancel-verizon-fios",
-"t": "How to cancel Verizon Fios internet",
-"d": "2026-11-27"
-},
-{
-"p": "/guides/how-to-cancel-optimum",
-"t": "How to cancel Optimum internet",
-"d": "2026-11-27"
-},
-{
-"p": "/guides/how-to-cancel-frontier",
-"t": "How to cancel Frontier internet",
 "d": "2026-11-27"
 }
 ]
