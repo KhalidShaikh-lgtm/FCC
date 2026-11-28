@@ -1,0 +1,95 @@
+{
+ "path": "/guides/how-to-cancel-t-mobile-home-internet",
+ "title": "How to Cancel T-Mobile Home Internet: Gateway Return, Fees and Timing",
+ "description": "How to cancel T-Mobile Home Internet using T-Mobile's own support pages: the 15-day test drive, the gateway return deadline and non-return fee, final bill and restarting. Checked November 28, 2026.",
+ "h1": "How to cancel T-Mobile Home Internet",
+ "lead": "What T-Mobile's support pages say about cancelling, returning the gateway and the final bill, including where its own pages disagree.",
+ "short_answer": "T-Mobile says to contact it to cancel, that cancellations are future-dated and typically take effect at the end of your billing cycle, and that an unreturned gateway can mean a non-return fee of up to $370. Its pages give different return windows (14, 30 and 45 days), so return the gateway as soon as the label arrives.",
+ "chips": [
+  "Cancel guide",
+  "Sources listed"
+ ],
+ "crumbs": [
+  [
+   "Home",
+   "/"
+  ],
+  [
+   "Guides",
+   "/guides"
+  ],
+  [
+   "Cancel T-Mobile Home Internet",
+   "/guides/how-to-cancel-t-mobile-home-internet"
+  ]
+ ],
+ "cta_provider": "T-Mobile Home Internet",
+ "sections": [
+  {
+   "h2": "Before you cancel",
+   "body_html": "<p>T-Mobile's cancel-service page says to give it a call before you cancel. The pages we read do not mention a contract, term commitment or early termination fee for Home Internet, but they do not say there is none, so confirm on the call. If your bill went up, see <a href=\"/bills/t-mobile-bill-went-up\">why your T-Mobile bill went up</a> first, and ask for a lower rate before you leave.</p>"
+  },
+  {
+   "h2": "If you are within the 15-day test drive",
+   "body_html": "<p>T-Mobile's test-drive page says to cancel within 15 days of Home Internet service activation. For retail signups the test drive starts when the account is activated and you take the device home; for online or phone signups it starts the day you get the notice that your gateway has shipped. It is limited to one per account and needs a qualifying new line and a timely gateway return. The refund is a one-time bill credit that zeroes out Home Internet service charges, and T-Mobile says no credit applies if you continue service beyond 15 days. Any credit balance is paid out after 30 days via a Prepaid MasterCard, according to the same page.</p>"
+  },
+  {
+   "h2": "How to cancel",
+   "body_html": "<p>T-Mobile's pages say to contact it, and link to its contact page. The pages we read do not publish a dedicated cancellation phone number, so use T-Mobile's Contact Us page or the contact options in your account. Ask for the cancellation to be confirmed by email with the effective date. T-Mobile says cancellations are future-dated and typically take effect at the end of your current billing cycle, and that you are responsible for charges and usage through the end of the cycle. If you port your number to another carrier, service is billed through the end of the billing cycle. If AutoPay is on, T-Mobile says your final bill may still be charged to your saved payment method unless AutoPay is removed before the final payment processes.</p>"
+  },
+  {
+   "h2": "Returning the gateway: the deadline is unclear",
+   "body_html": "<p>T-Mobile's own pages give different deadlines. Its cancel-service page says the gateway and mesh Wi-Fi extender must be returned within 14 days. Its 15-day test-drive page and its billing page say 45 days. Its device-return page says it must receive the device within 30 days of starting the return. All say a non-return fee of up to $370 can apply. Because of the conflict, return the equipment as fast as you can. T-Mobile's cancel page says a return label is generated automatically after cancellation and emailed. Its device-return page says labels usually arrive within 24 hours and you can take the package to a UPS store. Keep the tracking receipt. T-Mobile also says returns are free of shipping and restocking charges, and that damaged equipment can mean extra charges: its billing page mentions a one-time $79 charge for excessive damage, and its return page says up to $370 for damaged or inoperable devices.</p>"
+  },
+  {
+   "h2": "Final bill and restarting",
+   "body_html": "<p>If you cancel the whole account, T-Mobile says any remaining device balances become due on the final bill. If a credit balance remains 30 days after your final bill, a refund may be issued automatically. T-Mobile says you can reactivate service within 90 days without a new credit check or activation fee, though your previous number may not be available, and that eligibility is rechecked based on network availability.</p>"
+  },
+  {
+   "h2": "Pause instead of cancelling?",
+   "body_html": "<p>T-Mobile's billing page says customers on the AWAY plan can pause service up to 90 days, twice a year, for $10 a month, using seasonal suspend in the T-Life app or on T-Mobile.com. It lists no pause option for other plans.</p>"
+  },
+  {
+   "h2": "You may not need to switch",
+   "body_html": "<p>If cost is the reason, try a call first, see our <a href=\"/guides/internet-price-increases-2026\">2026 price increase tracker</a> and the <a href=\"/guides/why-internet-bill-went-up\">why bills go up guide</a>, or <a href=\"/tools/compare-providers\">compare providers at your address</a>. If you are leaving for a different provider, set a <a href=\"/tools/promo-end-reminder\">promo-end reminder</a> for the new plan.</p>"
+  }
+ ],
+ "faq": [
+  [
+   "How do I cancel T-Mobile Home Internet?",
+   "Contact T-Mobile through the contact options in your account. Its pages say cancellations are future-dated and typically take effect at the end of the billing cycle."
+  ],
+  [
+   "How long do I have to return the T-Mobile gateway?",
+   "T-Mobile's pages say 14, 30 or 45 days depending on the page, with a non-return fee of up to $370. Return it as soon as the label arrives."
+  ],
+  [
+   "Is there a cancellation fee?",
+   "The T-Mobile pages we read do not mention an early termination fee or contract for Home Internet. Confirm when you call."
+  ],
+  [
+   "Can I restart T-Mobile Home Internet after cancelling?",
+   "T-Mobile says you can reactivate within 90 days without a new credit check or activation fee, though your number may not be available."
+  ]
+ ],
+ "sources": [
+  [
+   "T-Mobile: Cancel service",
+   "https://www.t-mobile.com/support/account/cancel-service"
+  ],
+  [
+   "T-Mobile: 15-day test drive",
+   "https://www.t-mobile.com/support/home-internet/15-day-test-drive"
+  ],
+  [
+   "T-Mobile: Return a coverage device",
+   "https://www.t-mobile.com/support/coverage/return-a-t-mobile-coverage-device"
+  ],
+  [
+   "T-Mobile: Home Internet account and billing support",
+   "https://www.t-mobile.com/support/home-internet/id-and-billing.html"
+  ]
+ ],
+ "checked": "November 28, 2026",
+ "date": "2026-11-28"
+}

@@ -1,0 +1,91 @@
+{
+ "path": "/save/lower-centurylink-bill",
+ "title": "How to Lower Your CenturyLink Bill: Modem Fee, Plan Tier and Bill Credits",
+ "description": "Ways to lower a CenturyLink internet bill: check the modem fee, your plan tier, paperless billing, and the 90-day bill-credit window. Reviewer-reported figures labelled. Checked November 28, 2026.",
+ "h1": "How to lower your CenturyLink bill",
+ "lead": "Five checks for a CenturyLink internet bill. We could not read CenturyLink's own pricing pages, so every figure here is reported by reviewers.",
+ "short_answer": "Reviewers report CenturyLink fiber at about $50 (500 Mbps) and $75 (940 Mbps) and DSL at about $55, with a modem lease reported at $10 (Reviews.org, 2025) or $15 on DSL (HighSpeedInternet.com) that you may avoid by using your own equipment. Check your tier and the equipment line, and ask about a bill credit: reviewers say you can request one within 90 days of the bill.",
+ "chips": [
+  "Lower your bill",
+  "Sources listed"
+ ],
+ "crumbs": [
+  [
+   "Home",
+   "/"
+  ],
+  [
+   "Lower your bill",
+   "/bills"
+  ],
+  [
+   "Lower your CenturyLink bill",
+   "/save/lower-centurylink-bill"
+  ]
+ ],
+ "cta_provider": "CenturyLink",
+ "sections": [
+  {
+   "h2": "1. Check which plan you pay for",
+   "body_html": "<p>HighSpeedInternet.com's deals page, modified July 2026, lists CenturyLink fiber at $50 a month for up to 500 Mbps and $75 for up to 940 Mbps, and DSL up to 140 Mbps at $55, with paperless billing required for the advertised fiber and DSL prices. Reviews.org lists $55 to $75 overall. These are reviewer figures, and HighSpeedInternet.com's own cost table is dated 2024 and 2025, so confirm on your address. If your bill is well above those numbers, look at the equipment and fee lines before you blame the plan. See <a href=\"/bills/centurylink-bill-went-up\">why your CenturyLink bill went up</a>.</p>"
+  },
+  {
+   "h2": "2. Look for a modem lease",
+   "body_html": "<p>Reviews.org (2025) says a modem lease is $10 a month (or $200 to buy it), while HighSpeedInternet.com says DSL customers who lease CenturyLink equipment see a $15 monthly fee, waived for fiber. The two sources disagree, so read your own bill. Reviews.org (2025) reports there is no extra fee to use your own Wi-Fi equipment, citing a chat with a CenturyLink representative, and that fiber customers get Wi-Fi equipment included. If you are leasing, ask whether you can return it and use your own compatible modem.</p>"
+  },
+  {
+   "h2": "3. Turn on paperless billing",
+   "body_html": "<p>HighSpeedInternet.com lists paperless billing (or prepay on DSL) as a condition of the advertised prices. Reviews.org says paying from a bank account has no fee while a card payment has a one-time $3.50 convenience fee. We found no CenturyLink-published AutoPay discount amount.</p>"
+  },
+  {
+   "h2": "4. Ask about a bill credit and other discounts",
+   "body_html": "<p>Reviews.org (2025) reports a 90-day window from when you receive your bill to request a bill credit, with approved credits arriving within two bill cycles; HighSpeedInternet.com says disputes can be raised within 90 days of being billed. Reviews.org also lists a $9.25 monthly Lifeline discount for eligible households and a $10 monthly discount for a vacation hold. Ask CenturyLink to confirm each before you rely on it.</p>"
+  },
+  {
+   "h2": "5. Do not assume a Price for Life",
+   "body_html": "<p>HighSpeedInternet.com reports CenturyLink stopped offering its Price for Life promotion in January 2024 and has been criticized for raising prices after promising it, with litigation ongoing. If you signed up for a Price for Life plan, keep the original notice and ask CenturyLink what exactly it covers. Ask CenturyLink in writing what exactly it covers.</p>"
+  },
+  {
+   "h2": "6. Call and ask for an account review",
+   "body_html": "<div class=\"call tip\"><b>What to say when you call</b>\"My CenturyLink internet bill is $[total] for [speed]. I'd like to stay, but I need a lower rate. Can you review my account, remove any equipment or fee I should not be paying, and tell me the best price for an existing customer? If not, please transfer me to retention.\"</div><p>Reviews.org advises having a competitor's offer in hand when you ask, and HighSpeedInternet.com says you can request an account review through CenturyLink's online chat. We could not read a CenturyLink-published retention route, so use the number on your bill or chat from your account. Do not count on a particular result.</p>"
+  },
+  {
+   "h2": "You may not need to switch",
+   "body_html": "<p>If a fee removal and a lower tier get you close to the advertised price, staying is simplest. If not, see <a href=\"/guides/how-to-cancel-centurylink\">how to cancel CenturyLink</a>, <a href=\"/tools/compare-providers\">compare providers at your address</a> and the <a href=\"/guides/internet-price-increases-2026\">2026 price increase tracker</a>.</p>"
+  }
+ ],
+ "faq": [
+  [
+   "How do I lower my CenturyLink bill?",
+   "Check your plan against current prices, remove any modem lease by using your own equipment, confirm paperless billing, and ask for an account review and a bill credit."
+  ],
+  [
+   "Is there a CenturyLink modem fee?",
+   "Reviewers report a lease of $10 a month (Reviews.org) or $15 on DSL (HighSpeedInternet.com), with none for fiber. Check your bill."
+  ],
+  [
+   "How long do I have to dispute a CenturyLink charge?",
+   "Reviews.org and HighSpeedInternet.com report 90 days from the bill date to request a credit."
+  ]
+ ],
+ "sources": [
+  [
+   "Reviews.org: How to lower your CenturyLink bill",
+   "https://www.reviews.org/internet-service/how-to-lower-centurylink-bill/"
+  ],
+  [
+   "HighSpeedInternet.com: What you actually pay for CenturyLink",
+   "https://highspeedinternet.com/resources/centurylink-real-costs"
+  ],
+  [
+   "HighSpeedInternet.com: CenturyLink deals",
+   "https://highspeedinternet.com/providers/centurylink/deals"
+  ],
+  [
+   "HighSpeedInternet.com: CenturyLink plans and pricing",
+   "https://www.highspeedinternet.com/providers/centurylink"
+  ]
+ ],
+ "checked": "November 28, 2026",
+ "date": "2026-11-28"
+}

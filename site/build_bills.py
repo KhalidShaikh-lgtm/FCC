@@ -212,8 +212,11 @@ B = {
 }
 
 EXTRA = {"frontier": ' · <a href="/bills/frontier-bill-went-up">Why your Frontier bill went up</a> · <a href="/guides/how-to-cancel-frontier">Cancel Frontier</a>',
-         "starlink": ' · <a href="/bills/starlink-bill-went-up">Why your Starlink bill went up</a>',
-         "centurylink": ' · <a href="/bills/centurylink-bill-went-up">Why your CenturyLink bill went up</a> · <a href="/guides/how-to-cancel-centurylink">Cancel CenturyLink</a>',
+         "starlink": ' · <a href="/bills/starlink-bill-went-up">Why your Starlink bill went up</a> · <a href="/save/lower-starlink-bill">Lower your Starlink bill</a>',
+         "verizon": ' · <a href="/save/lower-verizon-fios-bill">Lower your Verizon Fios bill</a> · <a href="/guides/how-to-cancel-verizon-fios">Cancel Verizon Fios</a>',
+         "xfinity": ' · <a href="/fees/xfinity-moving-transfer-fee">Xfinity moving fee</a> · <a href="/guides/how-to-cancel-xfinity">Cancel Xfinity</a>',
+         "t-mobile": ' · <a href="/guides/how-to-cancel-t-mobile-home-internet">Cancel T-Mobile Home Internet</a>',
+         "centurylink": ' · <a href="/bills/centurylink-bill-went-up">Why your CenturyLink bill went up</a> · <a href="/guides/how-to-cancel-centurylink">Cancel CenturyLink</a> · <a href="/save/lower-centurylink-bill">Lower your CenturyLink bill</a>',
          "optimum": ' · <a href="/save/lower-optimum-bill">Lower your Optimum bill</a> · <a href="/bills/optimum-bill-went-up">Why your Optimum bill went up</a>'}
 
 ORDER = ["xfinity", "spectrum", "att", "verizon", "t-mobile", "frontier", "cox", "optimum", "centurylink", "starlink"]
