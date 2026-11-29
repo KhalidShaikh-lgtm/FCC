@@ -136,7 +136,8 @@ WENT = {
         ("The Desk: Spectrum price adjustment, July 2024", "https://thedesk.net/2024/06/spectrum-tv-internet-fee-increase-july-2024/"),
         ("WhistleOut: Spectrum Internet 500 Mbps (introductory rates, Wi-Fi)", "https://www.whistleout.com/Internet/Providers/Charter-Spectrum/Fiber/Spectrum-Internet-500Mbps")]),
  "att": dict(slug="att-bill-went-up", name="AT&T", kw="at&t internet bill went up", save="/save/lower-att-internet-bill", bill="/bills/att",
-   short="AT&T has raised home internet prices by $5 a month in several rounds, including a reported Dec 1, 2025 increase, an August 16, 2026 increase on AT&T Fiber and AT&T Internet plans activated June 9, 2024 to July 19, 2025, and a December 1, 2026 increase of $5 on most AT&T Internet plans activated before June 2024, so a $5 jump on your bill is likely one of them.",
+   short="A $5 jump on an AT&T internet bill may match one of AT&T's dated increases: August 16, 2026 for AT&T Fiber and AT&T Internet plans activated June 9, 2024 to July 19, 2025, September 28, 2026 for Internet Air plans activated before October 2025, or December 1, 2026 for most AT&T Internet plans activated before June 2024. Plans activated outside those windows are not covered by these dates.",
+   title="AT&T Internet Up $5? Match Your Plan to the 2026 Hike", desc="$5 AT&T increases dated Aug 16, Sep 28 and Dec 1, 2026 apply by plan type and activation date. Find which one hit your bill, then compare providers.", lead="The 2026 AT&T increases below are tied to plan type and activation date, so the fastest check is your plan name and start date.",
    rows=[("Late 2024", "A $5 monthly increase on home internet plans, reported by The Verge.", "Home internet customers", "Reported"),
          ("December 1, 2025", "A $5 monthly increase on home internet plans. Customers who joined within the past year and Access from AT&T customers were reported as not affected.", "Home internet customers", "Reported (Android Authority, Oct 2025)"),
          ("June 7, 2026", "New fiber plan tiers launched. Reports put the entry plan at $50 a month, or $35 with bundle discounts, and the 1 Gig plan at $80 alone or $60 with a wireless plan. The 5 Gig plan fell from $140 to $125.", "New and switching customers", "Broadband Breakfast, HighSpeedInternet.com"),
@@ -450,7 +451,7 @@ def build_went(save):
                           "att": "AT&T Bill Went Up? Why and How to Lower It (2026)"}
         title = d.get("title") or TITLE_OVERRIDE.get(k, f"Why Did My {n} Bill Go Up? What Changed in 2026")
         save(path, page(path, title, d.get("desc") or f"Why your {n} bill went up: price increases, promotions ending, fees and lost discounts, with dates and sources. Checked {d.get('checked', CHECKED)}.",
-             f"Why did my {n} bill go up?", f"What changed on {esc(n)} bills, how to find the line that rose, and what to do about it.", body, faqs(d["faq"]),
+             f"Why did my {n} bill go up?", d.get("lead") or f"What changed on {esc(n)} bills, how to find the line that rose, and what to do about it.", body, faqs(d["faq"]),
              [("Home", SITE + "/"), ("Lower your bill", SITE + "/bills"), (f"{n} bill went up", SITE + path)], ["Bill increase", "Sources listed"], date=d.get("date"), checked=d.get("checked")))
 
 # ---------------------------------------------------------------- 2. "lower your X bill" pages
