@@ -246,7 +246,7 @@ def src_html(src):
 
 def call_cta(n):
     return ('<div class="cta"><div><h3>Want someone to check for you?</h3>'
-            f'<p>Our team can compare your {esc(n)} bill with what other providers offer at your address. The call is free. '
+            f'<p>Our team can compare your {esc(n)} bill with what other providers offer at your address. The call is free. This is YourBillCheck\'s own line, not {esc(n)} customer service. '
             'If you switch through us we may earn a commission, at no cost to you. <a href="/about" style="color:#fff">How we make money</a>.</p></div>'
             f'<a class="btn" href="tel:{PHONE_TEL}">Call {PHONE_TXT}</a></div>')
 
@@ -304,4 +304,5 @@ def build(P, page_unused, save):
          "Why is my internet bill so high?", "What pushes internet bills up, which charges you can remove, and provider-by-provider guides with sources.",
          body, faq, [("Home", SITE + "/"), ("Lower your bill", SITE + "/bills")], ["Bill guides", "10 providers"], date=DATE, checked=CHECKED, author=author.PERSON))
     author.build(save, ui.shell)
+    author.build_editorial(save, ui.shell)
     return done

@@ -61,3 +61,5 @@
 
 - 2026-11-28: Ranking drop detected (att/xfinity went-up pages out of US top 50; still indexed; Googlebot crawl OK; no manual action). Khalid chose safety brake: 10 new pages/day (5 per WRITE run). ZIP/city noindex NOT approved yet.
 - 2026-11-28: Index cleanup live (worker): all ZIP pages + non-KEEPC city pages noindex,follow; sitemap-us-XX trimmed to state + kept cities (105 kept). Backup KV worker.v64-pre-noindex.js. Queued 14 ANTI-TEMPLATE improve items.
+
+- 2026-11-29 TRUST + HOLD (Khalid: 'get the Google trust back'): publishing hold to 2026-12-13 (0 new pages; IMPROVE max 5/day, anti-template + trust only). New /editorial-policy page (AI-assisted drafting disclosed, label meanings, corrections, money). Every phone CTA now says it is YourBillCheck's own line, not the provider's (compare box, call box, footer). Footer links Editorial Policy. Xfinity 'biggest jumps of any provider' claim replaced with sourced wording; 'Our check' rows relabelled 'Our search of provider announcements'. GSC request-indexing task paused.
