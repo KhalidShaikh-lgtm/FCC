@@ -38,7 +38,7 @@ def footer(disclaimers=None):
     opts = '<option value="">Browse by State</option>' + "".join(f'<option value="{c}">{n}</option>' for c, n in STATES)
     pop = [("tx", "Texas"), ("ca", "California"), ("fl", "Florida"), ("ny", "New York"), ("il", "Illinois"), ("ga", "Georgia")]
     popl = "".join(f'<a href="/internet/{c}">{n} Internet Providers</a>' for c, n in pop)
-    disc = disclaimers or ('<p>YourBillCheck is an independent comparison and sales service. We are not affiliated with, endorsed by, or sponsored by any provider. Provider names are trademarks of their owners and are used only to identify the service.</p>'
+    disc = disclaimers or ('<p>YourBillCheck is an independent comparison and sales service. We are not affiliated with, endorsed by, or sponsored by any provider, and (888) 491-5666 is our own line, not a provider\'s customer service number. Provider names are trademarks of their owners and are used only to identify the service.</p>'
                            '<p>We may earn a commission from providers when you sign up through us. Plans, prices and availability vary by address and change without notice.</p>')
     return ('<footer class="yf" data-ybc-chrome><div class="yw"><div class="yf-cols">'
             '<div><h4>Providers</h4><a href="/compare">Compare Providers</a><a href="/providers">Provider Support Numbers</a><a href="/bills">Why Is My Bill So High?</a><a href="/moving">Moving Guides</a>'
@@ -47,7 +47,7 @@ def footer(disclaimers=None):
             f'<div><h4>Resources</h4>{popl}</div>'
             '<div><h4>Internet Tools</h4><a href="/speed-test">Internet Speed Test</a><a href="/guides/how-much-internet-speed-do-you-need">How Much Speed Do You Need?</a><a href="/help">Fix a Problem</a><a href="/help/router-red-light">Router Red Light Fixer</a>'
             '<h5>Provider speed tests</h5><span class="yf-chips"><a href="/speed-test/xfinity">Xfinity</a><a href="/speed-test/spectrum">Spectrum</a><a href="/speed-test/att">AT&amp;T</a><a href="/speed-test/verizon">Verizon</a></span></div>'
-            f'<div><h4>Connect with Us</h4><p class="yf-call"><b>Need help finding internet? Call <a href="tel:{PHONE_TEL}">{PHONE_TXT}</a></b></p><a href="/about">About</a><a href="/methodology">How We Get Our Data</a><a href="/privacy">Privacy Policy</a><a href="/terms">Terms</a></div>'
+            f'<div><h4>Connect with Us</h4><p class="yf-call"><b>Need help finding internet? Call <a href="tel:{PHONE_TEL}">{PHONE_TXT}</a></b></p><a href="/about">About</a><a href="/editorial-policy">Editorial Policy</a><a href="/methodology">How We Get Our Data</a><a href="/privacy">Privacy Policy</a><a href="/terms">Terms</a></div>'
             '</div>'
             f'<details class="yf-states"><summary>All states</summary><div>{states}</div></details>'
             f'<div class="yf-legal">{disc}<p class="yf-addr">&copy; 2026 YourBillCheck, 4550 W Buckingham Rd, Garland, TX 75042</p></div>'

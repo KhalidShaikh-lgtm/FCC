@@ -216,7 +216,7 @@ WENT["xfinity"].update(
    ("<b>$10</b>", "Often a lost Auto Pay or paperless credit. Xfinity says internet customers save $10 a month with paperless billing and automatic payments from a bank account. Xfinity's 5-year price guarantee also carries an extra $10 a month if you do not set up autopay from a stored bank account (paperless billing is also required). Legacy plans also add $10 for each 50 GB over a 1.2 TB limit.", "Xfinity"),
    ("<b>$15</b>", "We found no Xfinity-announced $15 increase. The $15 a month figure we found is the Pro Gateway upgrade price, so check for a new equipment line.", "Reported (CableTV.com)"),
    ("<b>$20 to $55</b>", "A promotion ending. Reviewers say promotional discounts of $20 to $55 a month can end after 12 months.", "Reported (HighSpeedInternet.com)"),
-   ("<b>$30</b>", "We found no Xfinity-announced $30 increase across the board. Check for an ended promotion, a new equipment line or a changed TV fee.", "Our check, Nov 27, 2026"),
+   ("<b>$30</b>", "We found no Xfinity-announced $30 increase across the board. Check for an ended promotion, a new equipment line or a changed TV fee.", "Our search of provider announcements, Nov 27, 2026"),
    ("<b>$40 to $70</b>", "Customer forum posts describe jumps of this size when a promotion or contract ended (examples in the table below).", "Customer reports")],
    "Amounts vary by plan and area. Xfinity's price guarantee locks the base internet rate, not taxes, fees or equipment."),
  script_html=_script("Xfinity", [
@@ -240,7 +240,7 @@ WENT["spectrum"].update(
    ("<b>$4</b>", "Legacy TV Essentials rose from $31 to $35.", "Cord Cutters News"),
    ("<b>$2 to $4</b>", "Earlier rounds: about $3 to $4 in July 2024 and $2 on older internet plans in June 2025.", "Yahoo Finance, The Desk"),
    ("<b>$5 to $10</b>", "A Spectrum-supplied Wi-Fi router is billed monthly. A router you own removes the line.", "Reported (HighSpeedInternet.com, WhistleOut)"),
-   ("<b>$15</b>", "We found no Spectrum-announced $15 increase. A jump this size usually means a promotion stepped up, a Wi-Fi or equipment line appeared, or a bundle credit ended.", "Our check, Nov 27, 2026"),
+   ("<b>$15</b>", "We found no Spectrum-announced $15 increase. A jump this size usually means a promotion stepped up, a Wi-Fi or equipment line appeared, or a bundle credit ended.", "Our search of provider announcements, Nov 27, 2026"),
    ("<b>$20 to $30</b>", "A promotion ending is what customers most often report, and more on TV bundles (examples in the table below).", "Customer reports")],
    "We found no announced Spectrum increase for December 2026 or January 2027. Check your bill notice, which is the final word on your amount."),
  script_html=_script("Spectrum", [
@@ -288,7 +288,7 @@ WENT["frontier"] = dict(slug="frontier-bill-went-up", name="Frontier", kw="why d
    amounts_html=_amt(["If your bill rose by", "Most likely cause", "Source"], [
         ("<b>$10 to $50</b>", "A promotion ending after about a year.", "Reported (HighSpeedInternet.com)"),
         ("<b>$10 or $15</b>", "A lost Autopay credit ($10 from a bank account, reported) or a lost Verizon mobile discount ($15, Frontier).", "Frontier; reported"),
-        ("<b>Any amount</b>", "We found no Frontier-announced residential increase in 2026. Check the notice on your bill.", "Our check, Nov 27, 2026")],
+        ("<b>Any amount</b>", "We found no Frontier-announced residential increase in 2026. Check the notice on your bill.", "Our search of provider announcements, Nov 27, 2026")],
         "Frontier says it will notify you about upcoming rate changes on your bill."),
    script_html=_script("Frontier", [
         "Say: \"My bill went from $___ to $___. Can you show me which lines changed?\"",
@@ -341,7 +341,7 @@ WENT["verizon"].update(
    ("<b>$5</b>", "Fios customers reported a $5 increase labeled as a miscellaneous charges increase in January 2025. Some subscribers also reported their Auto Pay discount was cut by $5.", "Reported (PhoneArena)"),
    ("<b>TV fees</b>", "The Fios TV broadcast fee covers local broadcast channels and can change. Check the TV section of your bill.", "Verizon billing glossary"),
    ("<b>Larger jumps</b>", "A promotion, price guarantee or bundle discount ending. A mobile-bundle or Auto Pay credit disappears if you stop using the qualifying service.", "General"),
-   ("<b>Any amount, 2026</b>", "We did not find a confirmed 2026 Fios internet price increase. Verizon's November 1, 2026 Regulatory Charge change is a wireless per-line item, not Fios internet.", "Our check, Nov 27, 2026")],
+   ("<b>Any amount, 2026</b>", "We did not find a confirmed 2026 Fios internet price increase. Verizon's November 1, 2026 Regulatory Charge change is a wireless per-line item, not Fios internet.", "Our search of provider announcements, Nov 27, 2026")],
    "Your bill and the notice that came with it are the final word on your amount."),
  script_html=_script("Verizon Fios", [
    "Say: \"My Fios bill went from $___ to $___. Which lines changed?\"",
@@ -391,7 +391,7 @@ SEEN = {
     ("TV, internet and phone bundle", "$209.88 &rarr; $221.43, then quoted $237 when the promo year ends", "QVC community forum", "https://community.qvc.com/t5/Community-Chat/My-Spectrum-Bill-Went-Up/m-p/5917505/highlight/true", "Customer report"),
     ("Promo ended", "+$30 a month (22%)", "ABC Action News (Tampa)", "https://www.tampabay28.com/money/consumer/taking-action-for-you/spectrum-raising-rates-on-almost-everyone-in-some-cases-customers-say-they-are-shocked", "Older report"),
     ("Price-guarantee plans", "Customers say bills rose during the guarantee from fees such as the broadcast TV surcharge", "The Cool Down", "https://www.thecooldown.com/?p=798828", "2026")]),
- "xfinity": ("Xfinity customers report some of the biggest jumps of any provider when a promotion or contract ends, often $40 to $70 a month, and sometimes three times the old price.",
+ "xfinity": ("In the Xfinity forum posts below, customers report jumps of $40 to $70 a month when a promotion or contract ended, in one case nearly four times the old price.",
    [("First-year promo ended", "$20 &rarr; $59", "Xfinity community forum", "https://forums.xfinity.com/conversations/billing/first-year-promotional-rate-ended-and-xfinity-internet-plan-increased-from-20-59/677ef5f3121aae71d76a3e6d", "Jan 2025"),
     ("Promo ended, no notice seen", "$25 &rarr; $95", "Xfinity community forum", "https://forums.xfinity.com/conversations/customer-service/rapid-price-increases-with-no-warning/67fd1c6389747f592311d3c0", "Apr 2025"),
     ("2-year contract ended", "$88 &rarr; $137", "Xfinity community forum", "https://forums.xfinity.com/conversations/email/extremely-frustrated-with-xfinity-service-need-immediate-resolution/688e67eca7bb62331b9757dc", "Aug 2025"),
@@ -432,7 +432,7 @@ def COMPARE(n):
             '<form id="zfForm" onsubmit="var z=this.z.value.trim();if(/^\\d{5}$/.test(z)){location.href=\'/internet/\'+z+\'#billcheck\'}return false">'
             '<input name="z" inputmode="numeric" maxlength="5" placeholder="Your ZIP code" aria-label="ZIP code"><button type="submit">Compare providers</button></form>'
             '<ul><li>Fiber, 5G home internet and cable options in one list</li><li>Your bill graded against local prices</li><li>Free, no sign-up</li></ul>'
-            '<p style="margin:10px 0 0">Prefer to talk it through? Call <a href="tel:+18884915666"><b>(888) 491-5666</b></a> and a real person compares plans at your address with you.</p></div>')
+            f'<p style="margin:10px 0 0">Prefer to talk it through? Call <a href="tel:+18884915666"><b>(888) 491-5666</b></a> and a real person compares plans at your address with you. This is YourBillCheck\'s independent comparison line, not {esc(n)} customer service.</p></div>')
 
 def build_went(save):
     for k, d in WENT.items():

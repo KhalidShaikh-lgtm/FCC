@@ -61,6 +61,12 @@ if that skill is not available, follow `seo/PLAYBOOK.md` in this repo, which is 
 - Year in titles: in the first REFRESH run of each year (and from mid-December for next-year pages), update year
   references in titles/H1s of evergreen guides to the current year, only where the content is re-verified.
 
+## PUBLISHING HOLD (2026-11-29 to 2026-12-13, decided by Khalid: "get the Google trust back")
+- WRITE runs (2:37 PM and 11:17 PM IST): publish ZERO new pages until 2026-12-13. The safety brake is in effect at 0/day: do nothing except log one line 'WRITE <date>: hold, no pages' and stop. This overrides any page count in a run prompt.
+- IMPROVE run: max 5 pages a day, ONLY the ANTI-TEMPLATE queue items and trust fixes (unique title/description/intro per provider; remove unsourced claims; every phone CTA must say it is YourBillCheck's own line, not the provider's). Do NOT add retention-first "what to say when you call" scripts; pages lead with comparing providers at your address, with staying as the honest secondary option. This overrides the IMPROVE run prompt.
+- Weekly runs: no new pages; PRUNE proposals welcome. GSC request-indexing task is paused (pointless while demoted). IndexNow/Bing pings continue.
+- Restart rule: after 2026-12-13, if billing pages are back inside the top 20 for their main queries, WRITE may resume at 5/day; otherwise keep the hold and propose merging or noindexing more pages.
+
 ## Index cleanup (2026-11-28, approved by Khalid)
 - All /internet/<ZIP> pages are noindex,follow and out of the sitemaps. City pages are noindex too EXCEPT the KEEPC list in the worker (top ~100 cities by GSC impressions + the 5 hand-written metro pages). State pages stay indexed. Pages still work for visitors.
 - Reason: ZIP pages had 10,155 impressions and 0 clicks in 28 days; city pages 15,867 / 5; the template pages most likely pulled the whole site down (bill pages fell from ~pos 7 to outside top 50 on Nov 27-28; no manual action).
