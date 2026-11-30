@@ -22,15 +22,15 @@ def table(head, rows):
 
 def cta():
     return ('<div class="cta"><div><h3>Not sure what you are paying for?</h3><p>Call us and we will go through your bill line by line and compare it with what is available at your address. '
-            'Free. If you switch through us we may earn a commission, at no cost to you. <a href="/about" style="color:#fff">How we make money</a>.</p></div>'
+            'Free. This is YourBillCheck\'s own line, not your provider\'s customer service. If you switch through us we may earn a commission, at no cost to you. <a href="/about" style="color:#fff">How we make money</a>.</p></div>'
             f'<a class="btn" href="tel:{PHONE_TEL}">Call {PHONE_TXT}</a></div>')
 
 # ---------------- fee explainers ----------------
 # slug: (name, short answer, what it is, provider rows [(provider, amount/notes)], how to avoid [..], faq [(q,a)], sources)
 FEES = {
  "broadcast-tv-fee": ("Broadcast TV fee",
-  "The Broadcast TV fee is a monthly charge cable TV providers add for carrying local channels such as ABC, CBS, NBC and FOX. It is not a government fee or tax, it is usually left out of promotional prices, and providers can raise it during a promotion.",
-  "Local stations charge TV providers for the right to carry them (retransmission fees). Instead of building that cost into the package price, many providers list it as a separate line. Xfinity says its Broadcast TV Fee is not government-mandated, is excluded from promotional and contract pricing, and can increase during a promotion with advance notice.",
+  "The Broadcast TV fee is a monthly charge cable TV providers add for carrying local channels such as ABC, CBS, NBC and FOX. It is not a government fee or tax, and providers can raise it even during a promotion.",
+  "Local stations charge TV providers for the right to carry them (retransmission fees). Instead of building that cost into the package price, many providers list it as a separate line. Xfinity says its Broadcast TV Fee is not set by the government and can change, even during a promotion or contract, with notice.",
   [("Xfinity", "Itemized on legacy TV packages; Xfinity's newer 2026 TV packages fold it into one price"),
    ("Spectrum", "Broadcast TV surcharge on TV accounts; Spectrum's offer terms have listed it at up to $21.00/mo"),
    ("Optimum", "TV broadcast fee of $9.99/mo (reported)"),
@@ -40,7 +40,7 @@ FEES = {
    "Streaming live-TV services include locals in their price, so compare the total, not the headline.",
    "Internet-only plans have no broadcast fee at all."],
   [("Is the Broadcast TV fee a government tax?", "No. It is a provider charge that recovers what local stations charge the provider. Taxes are listed separately."),
-   ("Can the Broadcast TV fee go up during my promotion?", "Yes. Providers such as Xfinity exclude it from promotional pricing and can raise it with notice."),
+   ("Can the Broadcast TV fee go up during my promotion?", "Yes. Xfinity says the fee can change even during a promotion or contract, with notice."),
    ("Can I get the Broadcast TV fee removed?", "Not while you keep a TV package that carries local channels. You can avoid it with internet-only service, an antenna, or a package that bundles the fee into one price.")],
   [("Xfinity: most common taxes, fees and surcharges", "https://www.xfinity.com/support/articles/most-common-taxes-fees-surcharges-on-your-bill"),
    ("CableTV.com: Spectrum internet and TV offer terms (broadcast surcharge)", "https://www.cabletv.com/charter/internet"),
@@ -135,19 +135,23 @@ FEES = {
 }
 
 TITLES = {}
+# Per-fee overrides (anti-template, 2026-11-30): unique meta description, H1, lead and a short "related" paragraph,
+# matched to the searches each page gets in Search Console. Pages without an entry use the generic wording.
+DESCS, H1S, LEADS, EXTRA = {}, {}, {}, {}
 
 def build_fees(save):
     for slug, (name, short, what, rows, avoid, faq, src) in FEES.items():
         others = " · ".join(f'<a href="/fees/{s}">{esc(v[0])}</a>' for s, v in FEES.items() if s != slug)
         body = (author.box(CHECKED) + f'<div class="call tip"><b>Short answer:</b> {esc(short)}</div>'
-                f"<h2>What the {esc(lc(name))} is</h2><p>{esc(what)}</p>"
+                + EXTRA.get(slug, "")
+                + f"<h2>What the {esc(lc(name))} is</h2><p>{esc(what)}</p>"
                 f"<h2>{esc(name)} by provider</h2>" + table(["Provider", "What we found"], [(f"<b>{esc(a)}</b>", esc(b)) for a, b in rows])
                 + f"<h2>How to avoid or lower it</h2><ol class=\"steps\">" + "".join(f"<li>{esc(t)}</li>" for t in avoid) + "</ol>"
                 + f'<h2>Other charges on your bill</h2><p>{others} · <a href="/fees">All fees</a> · <a href="/bills">Provider bill guides</a></p>'
                 + cta() + srcs(src))
         save(f"/fees/{slug}", ui.shell(f"/fees/{slug}", TITLES.get(slug, f"What Is the {name} on My Bill? Amounts by Provider and How to Avoid It"),
-             f"What the {lc(name)} is, what Xfinity, Spectrum, Cox, Verizon and others charge, and how to avoid it. Sources listed, checked {CHECKED}.",
-             f"What is the {lc(name)}?", esc(f"What it is, what providers charge and how to avoid it."), body, faq,
+             DESCS.get(slug, f"What the {lc(name)} is, what Xfinity, Spectrum, Cox, Verizon and others charge, and how to avoid it. Sources listed, checked {CHECKED}."),
+             H1S.get(slug, f"What is the {lc(name)}?"), esc(LEADS.get(slug, "What it is, what providers charge and how to avoid it.")), body, faq,
              [("Home", SITE + "/"), ("Lower your bill", SITE + "/bills"), ("Fees", SITE + "/fees"), (name, SITE + f"/fees/{slug}")],
              ["Fee explainer", "Sources listed"], date=DATE, checked=CHECKED, author=author.PERSON))
 

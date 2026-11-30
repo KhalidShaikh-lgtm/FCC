@@ -75,6 +75,55 @@ BE.FEES["verizon-administrative-charge"] = ("Verizon Administrative and Telco Re
    ("Android Authority: Verizon settlement and continued charge", "https://www.androidauthority.com/verizon-administrative-and-telco-recovery-charge-2024-3403672")])
 BE.TITLES["verizon-administrative-charge"] = "Verizon Administrative and Telco Recovery Charge Explained"
 
+# ---------------------------------------------------------------- per-fee overrides (anti-template, 2026-11-30)
+# Titles, descriptions, H1s and leads matched to the searches each page gets in Search Console (Nov 2026).
+# No new facts: every figure below is already on the page and in its sources.
+TRK = '<a href="/guides/internet-price-increases-2026">2026 price increase tracker</a>'
+
+BE.TITLES["xfinity-data-overage"] = "Xfinity Data Cap Overage: $10 per 50 GB, Up to $100"
+BE.DESCS["xfinity-data-overage"] = ("Over Xfinity's 1.2 TB allowance on an older plan? Each extra 50 GB costs $10, up to $100 a month. "
+                                    "How to check your usage and when unlimited costs less.")
+BE.H1S["xfinity-data-overage"] = "Xfinity data cap: what going over 1.2 TB costs"
+BE.LEADS["xfinity-data-overage"] = "On older Xfinity plans with a 1.2 TB allowance, each extra 50 GB is billed at $10, up to $100 a month."
+BE.EXTRA["xfinity-data-overage"] = ('<p>Not sure an overage is the reason your Xfinity bill changed? '
+    '<a href="/bills/xfinity-bill-went-up">Why Xfinity bills go up</a> covers promo endings and rate changes, and our '
+    + TRK + ' lists dated increases by provider.</p>')
+
+BE.TITLES["verizon-administrative-charge"] = "Admin & Telco Recovery Charge on Verizon: What It Means"
+BE.DESCS["verizon-administrative-charge"] = ("The Administrative and Telco Recovery Charge is a per-line Verizon Wireless fee, not a tax. "
+                                             "What Verizon says it covers, how it has risen and how to keep it down.")
+BE.H1S["verizon-administrative-charge"] = "Verizon's Administrative and Telco Recovery Charge: what it means"
+BE.LEADS["verizon-administrative-charge"] = "A per-line charge on Verizon wireless bills. Verizon says it is not a tax or a government fee."
+BE.EXTRA["verizon-administrative-charge"] = ('<p>Other carriers bill similar per-line charges under different names: see '
+    '<a href="/fees/recovery-and-regulatory-fees">recovery and regulatory fees</a>. For the rest of a Verizon bill, see '
+    '<a href="/bills/verizon">why a Verizon bill is high</a>; for dated price changes, our ' + TRK + '.</p>')
+
+BE.TITLES["spectrum-wifi-fee"] = "Does Spectrum Charge for the Modem? Wi-Fi Fee Explained"
+BE.DESCS["spectrum-wifi-fee"] = ("Spectrum includes the modem. The monthly charge is for its Wi-Fi router, reported at $5 to $10, "
+                                 "and Gig plans include Advanced Wi-Fi. Your own router: no fee.")
+BE.H1S["spectrum-wifi-fee"] = "Spectrum Wi-Fi fee: the modem is included, the router is billed"
+BE.LEADS["spectrum-wifi-fee"] = "Spectrum does not bill separately for the modem. The monthly line is for its Wi-Fi router, and your own router avoids it."
+BE.EXTRA["spectrum-wifi-fee"] = ('<p>If the Wi-Fi line is not the only change, see '
+    '<a href="/bills/spectrum-bill-went-up">why Spectrum bills go up</a> and '
+    '<a href="/save/lower-spectrum-bill">ways to lower a Spectrum bill</a>. Dated increases by provider are in our ' + TRK + '.</p>')
+
+BE.TITLES["data-overage-fee"] = "Data Overage Charges: Which Internet Plans Still Cap Data"
+BE.DESCS["data-overage-fee"] = ("Most large home internet providers now sell plans with unlimited data. Where caps remain, extra data is "
+                                "often billed at $10 per 50 GB. Provider list inside.")
+BE.H1S["data-overage-fee"] = "Data overage charges on home internet: who still caps data"
+BE.LEADS["data-overage-fee"] = "Most large home internet providers now list unlimited data. Capped plans often bill extra data in $10 blocks."
+BE.EXTRA["data-overage-fee"] = ('<p>On Xfinity? The exact allowance and the $100 monthly maximum are on our '
+    '<a href="/fees/xfinity-data-overage">Xfinity data cap page</a>. If your bill rose without an overage line, check our ' + TRK + '.</p>')
+
+BE.TITLES["broadcast-tv-fee"] = "Broadcast TV Fee and Broadcast Surcharge Explained"
+BE.DESCS["broadcast-tv-fee"] = ("The broadcast TV fee pays for local broadcast channels such as ABC, CBS, NBC and FOX affiliates. "
+                                "It is not a tax, and it can change even during a promotion.")
+BE.H1S["broadcast-tv-fee"] = "Broadcast TV fee: the charge for local channels on a cable bill"
+BE.LEADS["broadcast-tv-fee"] = "A provider charge for carrying local stations, often billed outside the package price. Internet-only plans do not have it."
+BE.EXTRA["broadcast-tv-fee"] = ('<p>TV bills often carry a second channel charge too: see the '
+    '<a href="/fees/regional-sports-fee">regional sports fee</a>. For other reasons a bill rises, see '
+    '<a href="/guides/why-internet-bill-went-up">why internet bills go up</a> and our ' + TRK + '.</p>')
+
 # ---------------------------------------------------------------- helpers
 def page(path, title, desc, h1, lead, body, faq, crumbs, chips, date=None, checked=None):
     return ui.shell(path, title, desc, h1, lead, body, faq, crumbs, chips, date=date or DATE, checked=checked or CHECKED, author=author.PERSON)
@@ -138,8 +187,7 @@ WENT = {
  "att": dict(slug="att-bill-went-up", name="AT&T", kw="at&t internet bill went up", save="/save/lower-att-internet-bill", bill="/bills/att",
    short="A $5 jump on an AT&T internet bill may match one of AT&T's dated increases: August 16, 2026 for AT&T Fiber and AT&T Internet plans activated June 9, 2024 to July 19, 2025, September 28, 2026 for Internet Air plans activated before October 2025, or December 1, 2026 for most AT&T Internet plans activated before June 2024. Plans activated outside those windows are not covered by these dates.",
    title="AT&T Internet Up $5? Match Your Plan to the 2026 Hike", desc="$5 AT&T increases dated Aug 16, Sep 28 and Dec 1, 2026 apply by plan type and activation date. Find which one hit your bill, then compare providers.", lead="The 2026 AT&T increases below are tied to plan type and activation date, so the fastest check is your plan name and start date.",
-   rows=[("Late 2024", "A $5 monthly increase on home internet plans, reported by The Verge.", "Home internet customers", "Reported"),
-         ("December 1, 2025", "A $5 monthly increase on home internet plans. Customers who joined within the past year and Access from AT&T customers were reported as not affected.", "Home internet customers", "Reported (Android Authority, Oct 2025)"),
+   rows=[("December 1, 2025", "A $5 monthly increase on home internet plans. Customers who joined within the past year and Access from AT&T customers were reported as not affected.", "Home internet customers", "Reported (Android Authority, Oct 2025)"),
          ("June 7, 2026", "New fiber plan tiers launched. Reports put the entry plan at $50 a month, or $35 with bundle discounts, and the 1 Gig plan at $80 alone or $60 with a wireless plan. The 5 Gig plan fell from $140 to $125.", "New and switching customers", "Broadband Breakfast, HighSpeedInternet.com"),
          ("August 16, 2026", "AT&T's support page says AT&T Fiber and AT&T Internet service goes up $5 for plans activated June 9, 2024 to July 19, 2025, and that AT&T Internet plans with Access from AT&T at $15 go up $5. It was first reported from leaked internal documents.", "Customers on those plans", "AT&T"),
          ("September 28, 2026", "AT&T says AT&T Internet Air plans activated before October 2025 went up $5 a month.", "Internet Air customers", "AT&T"),
@@ -150,7 +198,7 @@ WENT = {
    more=[("/fees/modem-router-rental-fee", "Modem and router rental"), ("/fees/xfinity-data-overage", "Data overage by provider")],
    faq=[("Why did my AT&T internet bill go up $5?", "AT&T's support page lists a $5 increase from August 16, 2026 on AT&T Fiber and AT&T Internet plans activated June 9, 2024 to July 19, 2025, and a $5 increase on December 1, 2026 for most AT&T Internet plans activated before June 2024. An earlier $5 increase from December 1, 2025 was reported by Android Authority."),
         ("Is AT&T Fiber price locked?", "AT&T has marketed price guarantees on some plans, but customers have reported increases anyway. Read the terms of the plan you signed up for and check what the guarantee covers."),
-        ("Can I get a lower AT&T bill?", "Ask about Auto Pay and paperless discounts, check whether a newer plan tier costs less, and call the loyalty department with the new-customer price you see online.")],
+        ("Can I get a lower AT&T bill?", "Ask about Auto Pay and paperless discounts, check whether a newer plan tier costs less, and call the number on your bill and ask for the price AT&T offers new customers for your speed.")],
    src=[("AT&T: details about your internet price change", "https://www.att.com/support/article/u-verse-high-speed-internet/KM1260426/"),
         ("Broadband Breakfast: AT&T launches new fiber plans (June 2026)", "https://broadbandbreakfast.com/at-t-launches-new-fiber-plans/"),
         ("HighSpeedInternet.com: AT&T changes fiber prices", "https://highspeedinternet.com/resources/att-changes-fiber-prices"),
@@ -402,9 +450,9 @@ SEEN = {
     ("Promotional package expired", "+$60 a month", "Cox community forum", "https://forums.cox.com/discussions/internet/frustrating-experience-with-cox-cable-poor-customer-service-and-misleading-offer/153810", "Customer report"),
     ("Internet-only plan, promo ended", "$69.99 &rarr; about double", "Cox community forum", "https://forums.cox.com/discussions/internet/rip-off/150683", "Customer report"),
     ("During a 3-year rate guarantee", "+$17 a month, 4 months in", "Cox community forum", "https://forums.cox.com/conversations/tv/rate-increase-complaint/693f4f85134b1d5bad8b2dc2", "Dec 2025")]),
- "att": ("AT&T customers rarely report big promo cliffs. The complaint is repeated $5 increases that add up over a few years.",
+ "att": ("Many AT&T complaints we reviewed are about repeated $5 increases that add up over a few years, rather than one large jump.",
    [("Price change on home internet", "+$5 a month", "Android Authority", "https://www.androidauthority.com/att-home-internet-price-hike-3608156", "Dec 2025"),
-    ("Plans started Jun 2024 – Jul 2025", "+$5 a month (reported from internal documents)", "GSMArena / PhoneArena", "https://www.gsmarena.com/at_t_is_raising_prices_next_month_leaked_document_reveals-news-73798.php", "Aug 2026"),
+    ("Plans started Jun 2024 – Jul 2025", "+$5 a month (reported from internal documents)", "GSMArena", "https://www.gsmarena.com/at_t_is_raising_prices_next_month_leaked_document_reveals-news-73798.php", "Aug 2026"),
     ("All increases 2022 – 2026", "$5 to $12 each time", "TalkAndroid", "https://www.talkandroid.com/528467-att-will-raise-prices/", "2026")]),
  "verizon": ("Verizon Fios customers mostly report small $5 increases that show up as a charge or a smaller discount, not a large jump.",
    [("Miscellaneous charges increase", "+$5 a month", "PhoneArena (Reddit reports)", "https://www.phonearena.com/news/Second-Verizon-price-hike-announced-in-less-than-a-month_id166996", "Jan 2025"),
@@ -444,7 +492,7 @@ def build_went(save):
                 + tbl(["When", "What changed", "Who it affects", "Source"], [(f"<b>{esc(w)}</b>", esc(x), esc(y), esc(z)) for w, x, y, z in d["rows"]])
                 + f"<h2>How to find out why your {esc(n)} bill went up</h2>" + steps([esc(s) for s in d["find"]])
                 + d.get("script_html", "") + BR.box(BR.key_from_path(path), n)
-                + f"<h2>If you would rather stay with {esc(n)}</h2><p>Switching is usually where the bigger savings are, but if you want to stay, these steps can trim the bill:</p><ol class=\"steps\">" + "".join(f"<li>{esc(t)}</li>" for t in BB.B[k]["tips"]) + "</ol>"
+                + f"<h2>If you would rather stay with {esc(n)}</h2><p>If you want to stay with {esc(n)}, these steps can trim the bill:</p><ol class=\"steps\">" + "".join(f"<li>{esc(t)}</li>" for t in BB.B[k]["tips"]) + "</ol>"
                 + f'<p><a href="#compare">Compare providers at your address first</a> · <a href="{d["save"]}">Lower your {esc(n)} bill</a> · <a href="{d["bill"]}">Full {esc(n)} fee guide</a> · <a href="/guides/internet-price-increases-2026">2026 price increase tracker</a>{d.get("extra_links", "")}</p>'
                 + f"<h2>Related charges</h2><p>{links}</p>" + LOCAL(n) + BB.call_cta(n) + src(d["src"], d.get("checked")))
         TITLE_OVERRIDE = {"spectrum": "Spectrum Bill Went Up? Why and How to Lower It (2026)",
