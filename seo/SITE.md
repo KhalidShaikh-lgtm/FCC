@@ -14,6 +14,15 @@ if that skill is not available, follow `seo/PLAYBOOK.md` in this repo, which is 
 - Never claim to be the provider or affiliated with it. Never quote a price as guaranteed.
 
 ## Where traffic is (update weekly from the GSC snapshot)
+- Nov 30, 2026 (weekly PLAN, snapshot to Nov 29, fresh data): site total Nov 23-29 = 20 clicks / 29,478 impressions, but
+  almost all of it Nov 23-26; Nov 27-29 = 1 click / 666 impressions (ranking drop + Nov 28 noindex cleanup). Previous week
+  (Nov 16-22) had almost no data (0 clicks / 611 impressions), so week-on-week is not meaningful yet.
+  Billing pages (/bills, /fees, /save, billing guides; 28 days = in practice Nov 21-29): 15 clicks, 1,602 impressions,
+  CTR 0.94%, avg position 13.3 (33 pages). Location pages (/internet, /fiber): 4 clicks, 26,302 impressions, position 37.2.
+  Top billing pages: spectrum-went-up 4 clicks/412 impr/pos 7.3; xfinity-went-up 6/376/8.5; att-went-up 3/75/7.1;
+  price-increases-2026 0/87/8.1. Billing queries that click: "why did my xfinity bill go up" (3), "spectrum price
+  increase" (1, pos 5.4), "att bill went up" (1). Calls 0, leads 0 (ev Nov 26-29: 7 ZIP checks, 1 outage report).
+  No parked town/city page produced a call.
 - Nov 24, 2026: impressions almost all on city/state/ZIP pages. Query clusters, biggest first:
   1. "internet providers in [city/state]"  2. "fiber internet in [city]"  3. "near me / at my address"
   4. brand + place ("xtream by mediacom", "xfinity delaware", "windstream jasper ga")  5. "cheap internet [place]".

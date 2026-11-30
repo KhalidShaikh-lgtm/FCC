@@ -81,11 +81,11 @@
 },
 {
 "p": "/fees/broadcast-tv-fee",
-"t": "What is the broadcast TV fee?"
+"t": "Broadcast TV fee: the charge for local channels on a cable bill"
 },
 {
 "p": "/fees/data-overage-fee",
-"t": "What is the data overage fee?"
+"t": "Data overage charges on home internet: who still caps data"
 },
 {
 "p": "/fees/installation-and-activation-fee",
@@ -105,7 +105,7 @@
 },
 {
 "p": "/fees/spectrum-wifi-fee",
-"t": "What is the spectrum Wi-Fi fee?"
+"t": "Spectrum Wi-Fi fee: the modem is included, the router is billed"
 },
 {
 "p": "/fees/unreturned-equipment-fee",
@@ -113,11 +113,11 @@
 },
 {
 "p": "/fees/verizon-administrative-charge",
-"t": "What is the verizon Administrative and Telco Recovery Charge?"
+"t": "Verizon's Administrative and Telco Recovery Charge: what it means"
 },
 {
 "p": "/fees/xfinity-data-overage",
-"t": "What is the xfinity data cap and overage charge?"
+"t": "Xfinity data cap: what going over 1.2 TB costs"
 },
 {
 "p": "/fees/xfinity-moving-transfer-fee",
