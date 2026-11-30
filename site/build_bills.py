@@ -99,10 +99,14 @@ B = {
        ("Verizon: Fios equipment return terms", "https://www.verizon.com/info/fios-reviews-awards/"),
        ("PhoneArena: Verizon Fios $5 increase", "https://www.phonearena.com/news/Second-Verizon-price-hike-announced-in-less-than-a-month_id166996")]),
  "t-mobile": dict(
+  title='T-Mobile Home Internet Bill Too High? Fees to Check',
+  desc='T-Mobile Home Internet includes the gateway at no rental fee, but taxes and fees are billed on top of the plan price. Check which charges and discounts your bill carries.',
+  lead='For T-Mobile Home Internet, equipment is usually not the issue; check taxes and fees, and whether your discounts still apply.',
+  intro='The standard 5G gateway carries no rental fee, so look at fees and at whether your discount still applies. If the jump just happened, see <a href="/bills/t-mobile-bill-went-up">why your T-Mobile bill went up</a>; to leave, see <a href="/guides/how-to-cancel-t-mobile-home-internet">how to cancel T-Mobile Home Internet</a>. You may not need to switch: if your plan is still inside its price guarantee, leaving it alone can be the right call, though taxes and fees can still rise during the guarantee.',
   short="T-Mobile 5G Home Internet has no equipment rental fee and plans carry a multi-year price guarantee, but the guarantee excludes taxes and fees, which T-Mobile has raised twice in 2026.",
   after=("T-Mobile's home internet price guarantee covers the base rate for the guarantee period; taxes and fees are excluded. "
-         "In 2026 T-Mobile raised its Regulatory Programs and Telco Recovery Fee twice, most recently from October 12, 2026. That fee is charged per line, so it lands even on price-locked plans if your account pays it."),
-  fees=[("Regulatory Programs & Telco Recovery Fee", "Per line; raised Oct 12, 2026", "No", "Not every plan pays it. Some plans were sold with taxes and fees included."),
+         "In 2026 T-Mobile raised its Regulatory Programs and Telco Recovery Fee on wireless lines twice, most recently from October 12, 2026 (reported by Droid Life: +$1.00 per voice line, +$0.50 per mobile-internet line). The reports do not say whether Home Internet lines were included, so check your own bill. Fees sit outside the price guarantee."),
+  fees=[("Regulatory Programs & Telco Recovery Fee", "Raised on wireless lines Oct 12, 2026; check your bill", "No", "Not every plan pays it. Some plans were sold with taxes and fees included."),
         ("Equipment", "$0 for the 5G gateway", "n/a", "No rental fee for the standard gateway."),
         ("AutoPay / voice-line discount", "Lost if you change plans or drop the line", "Yes", "The lowest prices need AutoPay and sometimes a voice line."),
         ("Device connection charge", "One-time at signup", "No", "Shown on the first bill with prorated charges.")],
@@ -291,7 +295,7 @@ def build(P, page_unused, save):
             + "<h2>What the charges on your bill mean</h2><table><tr><th>Charge</th><th>What it is</th></tr>"
             + "".join(f"<tr><td><b>{esc(a)}</b></td><td>{esc(b)}</td></tr>" for a, b in glossary) + "</table>"
             + "<h2>How to ask for a lower rate</h2>" + SCRIPT
-            + "<h2>When switching beats negotiating</h2><p>If your provider will not get close to the price new customers pay, and another provider serves your address, switching is usually the bigger saving. "
+            + "<h2>When switching beats negotiating</h2><p>If your provider will not get close to the price new customers pay, and another provider serves your address, switching may cost less, but compare the full price after any promotion first. "
               "Enter your ZIP code to see who reports service at your address, then compare starting prices. Keep the old service until the new one works.</p>"
             + '<p><a href="/compare">Compare providers</a> · <a href="/speed-test">Check the speed you actually get</a> · <a href="/guides/how-to-lower-your-internet-bill">How to lower your internet bill</a></p>'
             + call_cta("internet"))
@@ -299,9 +303,9 @@ def build(P, page_unused, save):
            ("Can I negotiate my internet bill?", "Yes. Ask for the retention or loyalty team and quote the price new customers get in your area. Many providers have offers for existing customers that they do not advertise."),
            ("Does a price lock mean my bill can't go up?", "No. Price locks cover the base plan rate. Taxes, regulatory and recovery fees, and equipment charges can still rise."),
            ("Is YourBillCheck free?", "Yes. The bill guides and checks are free. We may earn a commission if you switch providers through us, at no cost to you.")]
-    save("/bills", ui.shell("/bills", "Why Is My Internet Bill So High? Fees Explained and How to Lower It",
-         "Why internet bills go up and how to lower yours: promo endings, equipment and TV fees, price locks, a call script and provider-by-provider guides.",
-         "Why is my internet bill so high?", "What pushes internet bills up, which charges you can remove, and provider-by-provider guides with sources.",
+    save("/bills", ui.shell("/bills", "Internet Bill Too High? Find Your Provider's Extra Charges",
+         "Pick your provider (Xfinity, Spectrum, AT&T, Verizon, T-Mobile and more) to see which fees and ended promos raise an internet bill, and your options. Sources listed.",
+         "Why is my internet bill so high?", "Choose your provider to see the charges that usually raise the bill, with sources and the options you have.",
          body, faq, [("Home", SITE + "/"), ("Lower your bill", SITE + "/bills")], ["Bill guides", "10 providers"], date=DATE, checked=CHECKED, author=author.PERSON))
     author.build(save, ui.shell)
     author.build_editorial(save, ui.shell)

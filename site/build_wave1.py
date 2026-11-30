@@ -750,8 +750,8 @@ def build_fees_hub(save):
                 "Look each one up above. Note whether it is avoidable.", "Call and ask about each avoidable line, using our <a href=\"/bills\">call script</a>."])
             + '<p><a href="/guides/why-internet-bill-went-up">Why did my bill go up?</a> · <a href="/guides/internet-price-increases-2026">2026 price increases</a></p>'
             + BE.cta())
-    save("/fees", page("/fees", "Hidden Fees on Internet & TV Bills: The Complete List", f"Every common hidden fee on internet and TV bills, what it is, which providers charge it and whether you can avoid it. Checked {CHECKED}.",
-         "Hidden fees on internet and TV bills", "The complete list, what each fee is and which can be avoided.", body,
+    save("/fees", page("/fees", "Internet Bill Fees Explained: Common Extra Charges", f"What each extra charge on an internet or TV bill means (equipment, Wi-Fi, broadcast TV, recovery fees, overages), and whether you can avoid it. Checked {CHECKED}.",
+         "Internet bill fees explained", "What each extra charge on your bill is, which providers we have seen charge it and which you can avoid.", body,
          faqs([("What are hidden fees on an internet bill?", "Charges outside the advertised plan price: equipment and Wi-Fi rental, TV broadcast and sports fees, recovery fees, data overages, and one-time setup or non-return charges."),
                ("Which internet bill fees can I avoid?", "Equipment rental, Wi-Fi fees, overages, installation and unreturned-equipment charges are usually avoidable. TV broadcast and sports fees go away only with a different TV setup."),
                ("Are these fees taxes?", "No. Verizon, for example, says its Administrative and Telco Recovery Charge is not a governmental tax or a government-imposed fee.")]),

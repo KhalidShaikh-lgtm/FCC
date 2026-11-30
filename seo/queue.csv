@@ -241,10 +241,10 @@ id,priority,type,path,target_query,status,notes
 239,1,improve,/fees/broadcast-tv-fee,broadcast fee,improved,"ANTI-TEMPLATE + improve: pos 28, 9 impr; queries broadcast fee/surcharge. | Added 2026-11-30 PLAN | improved 2026-11-30: unique title/meta/H1/lead; promo-exclusion wording corrected to Xfinity current page. TODO: replace stale Spectrum source (cabletv.com/charter/internet now Suddenlink)"
 240,1,ctr,/guides/internet-price-increases-2026,internet price increase 2026,todo,"CTR: pos 8.1, 87 impr, 0 clicks (28d, mostly before Nov 27 drop). Unique title/meta. | Added 2026-11-30 PLAN | not before 2026-12-04"
 241,1,ctr,/guides/why-internet-bill-went-up,why did my internet bill go up,todo,"CTR: pos 8.9, 51 impr, 0 clicks. | Added 2026-11-30 PLAN | not before 2026-12-04"
-242,1,improve,/bills/t-mobile,why is my t-mobile home internet bill so high,todo,"ANTI-TEMPLATE (only /bills/<p> page without one): pos 7.6, 21 impr, 0 clicks. Unique title/meta/lead. | Added 2026-11-30 PLAN"
-243,2,ctr,/bills,internet bill too high,todo,"CTR: hub pos 6.4, 18 impr, 0 clicks. Unique title/meta. | Added 2026-11-30 PLAN"
+242,1,improve,/bills/t-mobile,why is my t-mobile home internet bill so high,improved,"ANTI-TEMPLATE (only /bills/<p> page without one): pos 7.6, 21 impr, 0 clicks. Unique title/meta/lead. | Added 2026-11-30 PLAN" | improved 2026-11-30
+243,2,ctr,/bills,internet bill too high,improved,"CTR: hub pos 6.4, 18 impr, 0 clicks. Unique title/meta. | Added 2026-11-30 PLAN" | improved 2026-11-30
 244,2,ctr,/guides/internet-promo-ended,promo rate ended how much more,todo,"CTR: pos 6.8, 17 impr, 0 clicks; queries quote Cox promo-end and bundle-credit questions. | Added 2026-11-30 PLAN | not before 2026-12-04"
 245,2,improve,/bills/fees,internet bill fees,todo,"IMPROVE: pos 22.3 (was 7.5 in Nov 27 snapshot), 6 impr. | Added 2026-11-30 PLAN"
-246,2,improve,/fees,internet bill fees explained,todo,"IMPROVE: hub pos 19.1, 8 impr. Unique intro. | Added 2026-11-30 PLAN"
+246,2,improve,/fees,internet bill fees explained,improved,"IMPROVE: hub pos 19.1, 8 impr. Unique intro. | Added 2026-11-30 PLAN" | improved 2026-11-30 (title/meta/H1/lead)
 247,2,improve,/guides/how-to-lower-your-internet-bill,how to lower internet bill,todo,"IMPROVE: pos 23, 2 impr. | Added 2026-11-30 PLAN"
 248,1,fix,/fees/data-overage-fee,data caps by provider,todo,SOURCES: Spectrum/Fios/AT&T Fiber/Frontier no-cap rows lack provider sources (fact-check 2026-11-30); add broadband-label or provider plan links; Cox row: HSI now says caps dropped. | Added 2026-11-30 PLAN
