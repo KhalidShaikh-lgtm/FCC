@@ -246,5 +246,5 @@ id,priority,type,path,target_query,status,notes
 244,2,ctr,/guides/internet-promo-ended,promo rate ended how much more,todo,"CTR: pos 6.8, 17 impr, 0 clicks; queries quote Cox promo-end and bundle-credit questions. | Added 2026-11-30 PLAN | not before 2026-12-04"
 245,2,improve,/bills/fees,internet bill fees,todo,"IMPROVE: pos 22.3 (was 7.5 in Nov 27 snapshot), 6 impr. | Added 2026-11-30 PLAN"
 246,2,improve,/fees,internet bill fees explained,improved,"IMPROVE: hub pos 19.1, 8 impr. Unique intro. | Added 2026-11-30 PLAN" | improved 2026-11-30 (title/meta/H1/lead)
-247,2,improve,/guides/how-to-lower-your-internet-bill,how to lower internet bill,todo,"IMPROVE: pos 23, 2 impr. | Added 2026-11-30 PLAN"
+247,2,improve,/guides/how-to-lower-your-internet-bill,how to lower internet bill,improved,"IMPROVE: pos 23, 2 impr. | Added 2026-11-30 PLAN" | improved 2026-12-01: unique title/meta, short answer, links to tracker/went-up/promo/fees
 248,1,fix,/fees/data-overage-fee,data caps by provider,todo,SOURCES: Spectrum/Fios/AT&T Fiber/Frontier no-cap rows lack provider sources (fact-check 2026-11-30); add broadband-label or provider plan links; Cox row: HSI now says caps dropped. | Added 2026-11-30 PLAN
