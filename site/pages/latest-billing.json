@@ -1,5 +1,20 @@
 [
 {
+"p": "/guides/internet-price-increases-2026",
+"t": "Internet price increases in 2026",
+"d": "2026-12-01"
+},
+{
+"p": "/bills/xfinity-bill-went-up",
+"t": "Why did my Xfinity bill go up?",
+"d": "2026-12-01"
+},
+{
+"p": "/bills/att-bill-went-up",
+"t": "Why did my AT&T bill go up?",
+"d": "2026-12-01"
+},
+{
 "p": "/save/lower-verizon-fios-bill",
 "t": "How to lower your Verizon Fios bill",
 "d": "2026-11-28"
@@ -42,21 +57,6 @@
 {
 "p": "/save/xfinity-retention-department",
 "t": "Xfinity retention department: what to say to lower your bill",
-"d": "2026-11-27"
-},
-{
-"p": "/save/spectrum-retention-department",
-"t": "Spectrum retention department: what to say to lower your bill",
-"d": "2026-11-27"
-},
-{
-"p": "/save/att-retention-department",
-"t": "AT&T internet retention department: what to say to lower your bill",
-"d": "2026-11-27"
-},
-{
-"p": "/guides/why-internet-bill-went-up",
-"t": "Why did my internet bill go up?",
 "d": "2026-11-27"
 }
 ]
