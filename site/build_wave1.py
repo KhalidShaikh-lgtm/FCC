@@ -124,6 +124,35 @@ BE.EXTRA["broadcast-tv-fee"] = ('<p>TV bills often carry a second channel charge
     '<a href="/fees/regional-sports-fee">regional sports fee</a>. For other reasons a bill rises, see '
     '<a href="/guides/why-internet-bill-went-up">why internet bills go up</a> and our ' + TRK + '.</p>')
 
+BE.TITLES["installation-and-activation-fee"] = "Internet Installation and Activation Fee: Can You Skip It?"
+BE.DESCS["installation-and-activation-fee"] = ("A one-time setup charge on a new internet bill, such as Spectrum's reported $65 or Verizon Fios's $99 on some offers. "
+                                               "How to avoid it.")
+BE.H1S["installation-and-activation-fee"] = "Installation and activation fee on a new internet bill: can you skip it?"
+BE.LEADS["installation-and-activation-fee"] = "A one-time setup charge that some providers waive for online orders or bundles. Ask before you book a technician."
+BE.EXTRA["installation-and-activation-fee"] = ('<p>Seeing a bigger first bill than expected? Setup charges are separate from the monthly price: see the '
+    '<a href="/fees/modem-router-rental-fee">modem and router rental fee</a>, and for later increases our ' + TRK + '. '
+    'If you are moving or switching, <a href="/fees/unreturned-equipment-fee">return rented equipment on time</a> so it does not appear on your last bill.</p>')
+
+BE.TITLES["modem-router-rental-fee"] = "Modem and Router Rental Fee: Who Charges and How to Stop It"
+BE.DESCS["modem-router-rental-fee"] = ("A monthly equipment line can add about $14 to $15 on some cable plans (reported). Which providers include the gear, "
+                                       "and how your own device can remove it.")
+BE.H1S["modem-router-rental-fee"] = "Modem and router rental fee: which internet providers charge it"
+BE.LEADS["modem-router-rental-fee"] = "Many fiber and 5G plans include the gateway, but not all. Some cable providers bill for it, and your own compatible device can remove the charge."
+BE.EXTRA["modem-router-rental-fee"] = ('<p>If you stop renting, return the old gear on time: see the '
+    '<a href="/fees/unreturned-equipment-fee">unreturned equipment fee</a>. For the Spectrum router line specifically, see the '
+    '<a href="/fees/spectrum-wifi-fee">Spectrum Wi-Fi fee</a>. A higher bill with no equipment line is covered in '
+    '<a href="/guides/why-internet-bill-went-up">why internet bills go up</a> and our ' + TRK + '.</p>')
+
+BE.TITLES["unreturned-equipment-fee"] = "Unreturned Equipment Fee: Avoid Charges of Up to $200"
+BE.DESCS["unreturned-equipment-fee"] = ("Cancelled internet and kept the modem? Providers list charges of up to $150 to $200 per unreturned device. "
+                                        "Return windows, proof to keep and how to avoid it.")
+BE.H1S["unreturned-equipment-fee"] = "Unreturned equipment fee after you cancel internet"
+BE.LEADS["unreturned-equipment-fee"] = "Rented modems and gateways stay the provider's property. Return them inside the stated window or the replacement cost can land on your final bill."
+BE.EXTRA["unreturned-equipment-fee"] = ('<p>Own your modem and want to stop paying rent? See the '
+    '<a href="/fees/modem-router-rental-fee">modem and router rental fee</a>. Weighing a switch? Compare cancellation steps in the '
+    '<a href="/guides/how-to-cancel-verizon-fios">Verizon Fios</a>, <a href="/guides/how-to-cancel-frontier">Frontier</a> and '
+    '<a href="/guides/how-to-cancel-centurylink">CenturyLink</a> guides.</p>')
+
 # ---------------------------------------------------------------- helpers
 def page(path, title, desc, h1, lead, body, faq, crumbs, chips, date=None, checked=None):
     return ui.shell(path, title, desc, h1, lead, body, faq, crumbs, chips, date=date or DATE, checked=checked or CHECKED, author=author.PERSON)
@@ -675,8 +704,8 @@ def build_guides(save):
                                            ("NerdWallet: how much is internet per month (USTelecom index)", "https://www.nerdwallet.com/blog/utilities/understanding-difference-dsl-cable-fiberoptic-internet-service/"),
                                            ("Fox 5 Atlanta: doxoINSIGHTS cable and internet report", "https://www.fox5atlanta.com/news/cable-internet-costs-2025-report")]))
     p = "/guides/average-internet-bill"
-    save(p, page(p, "Is My Internet Bill Too High? Average Internet Bill 2026", f"The average US internet bill in 2026 from several studies, why they differ, and how to tell whether yours is too high. Checked {CHECKED}.",
-         "Is my internet bill too high?", "The average internet bill in 2026, why studies disagree, and a quick check for yours.", body,
+    save(p, page(p, "Average Internet Cost 2026: $69 to $81 a Month by Study", f"US home internet averages about $69 to $81 a month for typical plans, depending on the study. Why they differ and how to check yours. Checked {CHECKED}.",
+         "Average internet bill in 2026: is yours too high?", "What studies say people pay each month, why the numbers differ, and a quick check for your own bill.", body,
          faqs([("What is the average internet bill in 2026?", "BroadbandNow put it at $81.16 a month. Other sources give about $69 to $78 depending on how they measure."),
                ("What is a normal internet bill with fees?", "Expect the plan price plus equipment, taxes and recovery fees. The total can run noticeably above the advertised price."),
                ("Which state has the cheapest internet?", "BroadbandNow found the lowest average in New Jersey at $65.43 a month and the highest in Alaska at $109.88.")]),

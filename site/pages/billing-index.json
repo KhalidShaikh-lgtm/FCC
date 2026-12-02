@@ -89,11 +89,11 @@
 },
 {
 "p": "/fees/installation-and-activation-fee",
-"t": "What is the installation and activation fees?"
+"t": "Installation and activation fee on a new internet bill: can you skip it?"
 },
 {
 "p": "/fees/modem-router-rental-fee",
-"t": "What is the modem and router rental fee?"
+"t": "Modem and router rental fee: which internet providers charge it"
 },
 {
 "p": "/fees/recovery-and-regulatory-fees",
@@ -109,7 +109,7 @@
 },
 {
 "p": "/fees/unreturned-equipment-fee",
-"t": "What is the unreturned equipment fee?"
+"t": "Unreturned equipment fee after you cancel internet"
 },
 {
 "p": "/fees/verizon-administrative-charge",
@@ -125,7 +125,7 @@
 },
 {
 "p": "/guides/average-internet-bill",
-"t": "Is my internet bill too high?"
+"t": "Average internet bill in 2026: is yours too high?"
 },
 {
 "p": "/guides/bill-negotiation-fee-worth-it",
