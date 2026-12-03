@@ -535,7 +535,11 @@ def build_went(save):
 
 # ---------------------------------------------------------------- 2. "lower your X bill" pages
 SAVE = {
- "xfinity": dict(slug="lower-xfinity-bill", name="Xfinity", went="/bills/xfinity-bill-went-up", bill="/bills/xfinity",
+ "xfinity": dict(slug="lower-xfinity-bill", name="Xfinity", went="/bills/xfinity-bill-went-up", bill="/bills/xfinity", ret="/save/xfinity-retention-department",
+   title="Lower Your Xfinity Bill: Auto Pay, Price Guarantee, Gateway",
+   desc="Xfinity has listed $10 a month off internet for paperless billing plus bank Auto Pay. What else to check on an Xfinity bill, and when comparing providers helps.",
+   lead="Start with the Xfinity-specific lines: promotion end date, the price guarantee, Auto Pay credit, gateway rental and any data allowance. Calling is optional; compare providers too.",
+   faq=("Does Xfinity's Auto Pay credit apply to every plan?", "Xfinity has said internet customers can save up to $10 a month with paperless billing and automatic payments from a bank account. Check your bill or account to see whether your plan receives it, since terms can differ by plan and date."),
    short="To lower an Xfinity bill, check your promotion end date, ask for a current plan with a price guarantee, turn on paperless billing plus bank Auto Pay for $10 a month, drop legacy TV fees, and use your own modem. If Xfinity will not move, compare other providers at your address.",
    asks=[("Move me to a current plan with a price guarantee", "Xfinity sells a 5-year price guarantee on eligible new internet plans. It locks the qualifying base monthly rate for 60 months. It does not cover taxes, fees or equipment."),
          ("Apply the Auto Pay and paperless credit", "Xfinity says internet customers save $10 a month with paperless billing and automatic payments from a bank account."),
@@ -543,12 +547,16 @@ SAVE = {
          ("Remove equipment rental", "If you rent a gateway, a compatible modem you own removes that line. Check your plan: some include the gateway."),
          ("Move me off a data allowance", "Legacy plans can have a 1.2 TB allowance with $10 per 50 GB overage. Ask for a current plan with unlimited data."),
          ("Ask about bundled mobile offers", "Xfinity has run offers with mobile lines included with internet. Ask what is available now, and what the price is when the offer ends.")],
-   alt="If Xfinity will not match what new customers pay, check which fiber and 5G home internet providers report service at your ZIP code. Fiber providers often include equipment and have fewer separate fees.",
+   alt="If Xfinity will not match what new customers pay, check which fiber and 5G home internet providers report service at your ZIP code. Check each provider's equipment and fee lines, not only the monthly price.",
    src=[("Xfinity: price changes", "https://www.xfinity.com/pricechanges/"),
         ("Xfinity: data usage and overage", "https://www.xfinity.com/support/internet/data-usage-exceed-usage"),
         ("HighSpeedInternet.com: what you actually pay for Xfinity (Jan 2026)", "https://highspeedinternet.com/resources/xfinity-real-costs"),
         ("FindCheapBroadband: Xfinity 5-year price guarantee", "https://findcheapbroadband.com/blog/xfinity-internet-price-increase-2026/")]),
- "spectrum": dict(slug="lower-spectrum-bill", name="Spectrum", went="/bills/spectrum-bill-went-up", bill="/bills/spectrum",
+ "spectrum": dict(slug="lower-spectrum-bill", name="Spectrum", went="/bills/spectrum-bill-went-up", bill="/bills/spectrum", ret="/save/spectrum-retention-department",
+   title="Lower Your Spectrum Bill: Legacy Plan, Wi-Fi Fee, Price Lock",
+   desc="Spectrum bill too high? Reported ways to lower it: legacy vs current plan, router Wi-Fi fee, price-lock terms, and when comparing may help more than calling.",
+   lead="On a Spectrum bill, three lines are worth checking first: a legacy plan rate, a Wi-Fi router fee and the price-lock terms. Then decide whether to call or compare.",
+   faq=("Do I have to pay Spectrum's Wi-Fi router fee?", "BroadbandNow reports that Spectrum charges a monthly Wi-Fi fee when you use its router, and that using your own router avoids that fee; it reports the modem as included. Check your bill, since fees change by plan and date."),
    short="To lower a Spectrum bill, ask to move from a legacy plan to a current plan, use your own router to remove the Wi-Fi fee, check the price lock on the new plan, and mention fiber or 5G home internet if they are available at your address.",
    asks=[("Move me from a legacy plan to a current plan", "Reports say the 2026 $10 increase applied to legacy Flagship, Ultra and Gig plans and not to current plans. Ask the agent to price Internet 500 or 1 Gig at your address and compare it with your legacy rate."),
          ("Confirm the price guarantee", "Spectrum has offered one-year and three-year price guarantees depending on plan and date. Ask for the length in writing and what it excludes."),
@@ -561,14 +569,18 @@ SAVE = {
         ("Yahoo Finance: Spectrum revamps internet service (price lock, $30 bundle)", "https://finance.yahoo.com/news/spectrum-plans-3-major-changes-190300141.html"),
         ("BroadbandNow: Spectrum Internet deals (Wi-Fi fee, own router)", "https://broadbandnow.com/Spectrum-Internet-deals"),
         ("HighSpeedInternet.com: what you actually pay for Spectrum", "https://highspeedinternet.com/resources/spectrum-real-costs")]),
- "att": dict(slug="lower-att-internet-bill", name="AT&T Internet", went="/bills/att-bill-went-up", bill="/bills/att",
+ "att": dict(slug="lower-att-internet-bill", name="AT&T Internet", went="/bills/att-bill-went-up", bill="/bills/att", ret="/save/att-retention-department",
+   title="Lower Your AT&T Internet Bill: Auto Pay, Fiber Tier, Bundle",
+   desc="AT&T has offered an Auto Pay discount of up to $10 a month on some plans. How to check your AT&T internet bill, fiber tier, bundle pricing, and when to switch.",
+   lead="For AT&T the first checks are Auto Pay, whether your fiber tier still fits, and bundle pricing. Compare other providers at your address if the numbers do not move.",
+   faq=("How much can AT&T Auto Pay take off an internet bill?", "AT&T has offered an Auto Pay discount on some internet plans; its support page has listed up to $10 a month, with a smaller amount for some payment methods. Amounts and timing vary by plan, so confirm on your AT&T account."),
    short="To lower an AT&T internet bill, enroll in Auto Pay and paperless billing, check whether a newer fiber tier costs less than your current plan, ask the loyalty team about the new-customer price in your area, and compare wireless bundle pricing.",
    asks=[("Apply the Auto Pay discount", "AT&T has offered up to $10 a month off for bank Auto Pay, $5 for a debit card, and $5 with the AT&T Points Plus card from Citi. AT&T says it applies within two bill periods."),
          ("Move me to the cheapest current fiber tier that covers my use", "AT&T simplified its fiber plans on June 7, 2026. Reports put the entry plan at $50 a month, or $35 with bundle discounts, so an older, faster-than-needed plan may cost more."),
          ("Price the wireless bundle", "Reports say the 1 Gig fiber plan is $80 alone and $60 with a qualifying wireless plan. Only worth it if you would keep the wireless plan anyway."),
          ("Ask the loyalty department", "Customers have reported that calling the loyalty team after a $5 increase sometimes produced a credit or lower rate."),
          ("Check data allowance", "Some AT&T Internet plans carry a 1,024 GB allowance with $10 per 50 GB overage; faster plans are unlimited.")],
-   alt="If AT&T will not budge, check which other providers report service at your address. Cable providers often have lower first-year prices, so compare the price after the promotion too.",
+   alt="If AT&T will not budge, check which other providers report service at your address. Compare the price after any promotion ends, not only the first-year price.",
    src=[("AT&T: details about your internet price change", "https://www.att.com/support/article/u-verse-high-speed-internet/KM1260426/"),
         ("Android Headlines: AT&T price increase and Auto Pay discounts", "https://www.androidheadlines.com/2025/10/att-home-internet-home-internet-price-rise-again.html"),
         ("HighSpeedInternet.com: AT&T changes fiber prices", "https://highspeedinternet.com/resources/att-changes-fiber-prices"),
@@ -600,12 +612,12 @@ def build_save(save):
                     "Check the next bill to confirm the change appeared."])
                 + "<h2>What to say</h2>" + BB.SCRIPT
                 + "<h2>If they say no</h2>" + f"<p>{esc(d['alt'])}</p>"
-                + f'<p><a href="{d["went"]}">Why did my {esc(n)} bill go up?</a> · <a href="{d["bill"]}">{esc(n)} fee guide</a> · <a href="/compare">Compare providers</a> · <a href="/guides/internet-promo-ended">When your promo ends</a></p>'
+                + f'<p><a href="{d["went"]}">Why did my {esc(n)} bill go up?</a> · <a href="{d["bill"]}">{esc(n)} fee guide</a> · <a href="/compare">Compare providers</a> · <a href="/guides/internet-promo-ended">When your promo ends</a> · <a href="/guides/internet-price-increases-2026">2026 price increase tracker</a>' + (f' · <a href="{d["ret"]}">{esc(n)} retention department</a>' if d.get("ret") else '') + '</p>'
                 + BB.call_cta(n) + src(d["src"]))
-        title = f"How to Lower Your {n} Bill: What to Ask For and What to Say"
-        save(path, page(path, title, f"How to lower your {n} bill: the discounts to ask for, a call script, and what to do if the answer is no. Sources listed, checked {CHECKED}.",
-             f"How to lower your {n} bill", f"What to ask for, what to say, and what to do if {esc(n)} will not move on price.", body,
-             faqs([(f"Can I really lower my {n} bill by calling?", f"Often. Ask for the retention or loyalty team and quote the new-customer price for your address. Offers vary, and you should confirm the price, the start date and the length in writing."),
+        title = d.get("title") or f"How to Lower Your {n} Bill: What to Ask For and What to Say"
+        save(path, page(path, title, d.get("desc") or f"How to lower your {n} bill: the discounts to ask for, a call script, and what to do if the answer is no. Sources listed, checked {CHECKED}.",
+             f"How to lower your {n} bill", d.get("lead") or f"What to ask for, what to say, and what to do if {esc(n)} will not move on price.", body,
+             faqs(([d["faq"]] if d.get("faq") else []) + [(f"Can I really lower my {n} bill by calling?", f"Sometimes. Ask for the retention or loyalty team and quote the new-customer price for your address. Offers vary, and you should confirm the price, the start date and the length in writing."),
                    (f"What is the best time to call {n}?", "Before your promotion or price guarantee ends. Set a reminder 30 to 60 days ahead."),
                    ("Is it worth switching instead?", "If another provider reports service at your address for less over the full term, including the price after any promotion, switching can save more than negotiating.")]),
              [("Home", SITE + "/"), ("Lower your bill", SITE + "/bills"), (f"Lower your {n} bill", SITE + path)], ["Lower my bill", "Sources listed"]))
