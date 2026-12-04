@@ -235,7 +235,7 @@ WENT = {
         ("Android Authority: AT&T home internet price hike, December 2025", "https://www.androidauthority.com/att-home-internet-price-hike-3608156"),
         ("AT&T: AutoPay discount", "https://www.att.com/deals/autopay-discount")]),
  "verizon": dict(slug="verizon-fios-bill-went-up", name="Verizon Fios", kw="verizon fios bill went up", save="/bills/verizon", bill="/bills/verizon",
-   short="A Verizon Fios bill usually rises because a promotion, price guarantee or discount ended, an Auto Pay credit shrank, a miscellaneous charge increased, or TV fees such as the Fios TV broadcast fee changed. We did not find a confirmed 2026 Fios internet price increase.",
+   short="A Verizon Fios bill can rise because a promotion, price guarantee or discount ended, an Auto Pay credit shrank, a miscellaneous charge increased, or TV fees such as the Fios TV broadcast fee changed. We did not find a confirmed 2026 Fios internet price increase.",
    rows=[("January 2025", "Fios customers reported a $5 increase labeled as a miscellaneous charges increase.", "Some Fios customers", "Reported"),
          ("Auto Pay credit", "Some subscribers reported their Auto Pay discount was cut by $5, which raised the bill $5.", "Some Fios customers", "Reported (PhoneArena)"),
          ("Fios TV broadcast fee", "Verizon's glossary describes it as a monthly fee charged by local programming providers for basic channels, and says it is subject to change.", "Fios TV customers", "Verizon"),
@@ -252,7 +252,7 @@ WENT = {
         ("Verizon: billing glossary (Fios TV broadcast fee)", "https://verizon.com/support/residential/account/understand-bill/billing-glossary"),
         ("Verizon: about taxes, fees and mobile surcharges", "https://www.verizon.com/support/surcharges")]),
  "cox": dict(slug="cox-bill-went-up", name="Cox", kw="why did my cox bill go up", save="/bills/cox", bill="/bills/cox",
-   short="Cox bills have gone up in 2026 from reported $5 increases on 500 Mbps and 1 Gig plans, promotions ending, and equipment and data charges. Cox is also moving into Spectrum, and existing promotions are being honored.",
+   short="Cox bills have gone up in 2026 from reported $5 increases on 500 Mbps and 1 Gig plans, promotions ending, and equipment and data charges. Cox is reportedly moving into Spectrum, and existing promotions are reported as being honored.",
    rows=[("Early 2026", "Price trackers report a $5 monthly increase on Cox's 500 Mbps and 1 Gig plans. Sources disagree on the exact tiers and totals.", "500 Mbps and 1 Gig plans", "Reported"),
          ("2026 merger with Spectrum", "As reported in September 2026, Cox customers keep their current pricing and equipment for now, existing promotions are honored, and customers are not forced onto Spectrum plans.", "All Cox customers", "CableTV.com"),
          ("Promotions", "Cox promotions end into a standard rate. Compare your current rate with the new-customer price shown for your address.", "Customers on promo plans", "General"),
@@ -311,16 +311,17 @@ WENT["xfinity"].update(
 )
 WENT["spectrum"].update(
  checked="November 27, 2026", date="2026-11-27",
- title="Spectrum Bill Went Up $10, $15 or $20? Why and How to Lower It (2026)",
- desc="Spectrum bill went up $10, $15 or $20? What the 2026 legacy-plan increase, ended promos and Wi-Fi fees mean, plus what to say when you call. Checked November 27, 2026.",
+ title="Spectrum Bill Up $10, $15 or $20? Find Out Why (2026)",
+ desc="Spectrum bill up $10, $15 or $20? Match your plan name to the reported 2026 legacy-plan rise, an ended promo or a Wi-Fi fee, then compare providers.",
+ lead="Start with your plan name: Flagship, Ultra or Gig may be hit by the reported legacy-plan increase, while a current plan name more likely points to an ended promotion or a Wi-Fi line.",
  extra_links=' · <a href="/save/spectrum-retention-department">Spectrum retention call script</a>',
  amounts_html=_amt(["If your bill rose by", "Most likely cause", "Source"], [
    ("<b>$10</b>", "Spectrum raised monthly rates $10 on legacy Flagship, Ultra and Gig internet packages in June to July 2026. Customers were notified in June. Current plans were not affected, and many legacy customers also got faster speeds.", "Cord Cutters News (Jul 29, 2026)"),
    ("<b>$4</b>", "Legacy TV Essentials rose from $31 to $35.", "Cord Cutters News"),
    ("<b>$2 to $4</b>", "Earlier rounds: about $3 to $4 in July 2024 and $2 on older internet plans in June 2025.", "Yahoo Finance, The Desk"),
    ("<b>$5 to $10</b>", "A Spectrum-supplied Wi-Fi router is billed monthly. A router you own removes the line.", "Reported (HighSpeedInternet.com, WhistleOut)"),
-   ("<b>$15</b>", "We found no Spectrum-announced $15 increase. A jump this size usually means a promotion stepped up, a Wi-Fi or equipment line appeared, or a bundle credit ended.", "Our search of provider announcements, Nov 27, 2026"),
-   ("<b>$20 to $30</b>", "A promotion ending is what customers most often report, and more on TV bundles (examples in the table below).", "Customer reports")],
+   ("<b>$15</b>", "We found no Spectrum-announced $15 increase. A jump this size can come from a promotion stepping up, a Wi-Fi or equipment line appearing, or a bundle credit ending.", "Our search of provider announcements, Nov 27, 2026"),
+   ("<b>$20 to $30</b>", "A promotion ending is a common cause, and the step-up can be larger on TV bundles (examples in the table below).", "Customer reports")],
    "We found no announced Spectrum increase for December 2026 or January 2027. Check your bill notice, which is the final word on your amount."),
  script_html=_script("Spectrum", [
    "Say: \"My bill went from $___ to $___. Which lines changed, and is my plan a legacy plan?\" Legacy plans (Flagship, Ultra, Gig) are the ones reported to have risen $10 in 2026.",
@@ -390,8 +391,9 @@ WENT["frontier"] = dict(slug="frontier-bill-went-up", name="Frontier", kw="why d
 # ---- 2026-11-27 IMPROVE run: Cox + Verizon Fios went-up pages (only claims already sourced on these pages)
 WENT["cox"].update(
  checked="November 27, 2026", date="2026-11-27",
- title="Did Cox Raise Prices in 2026? Why Your Bill Went Up",
- desc="Cox bill went up? See the reported $5 increase on 500 Mbps and 1 Gig plans, what a promo ending means, Spectrum merger notes, and what to say when you call.",
+ title="Why Did My Cox Bill Go Up? $5 Hike, Promo, Fees (2026)",
+ desc="Why did my Cox bill go up? CompareInternet reports $5 on 500 Mbps and 1 Gig plans. See promo, Panoramic Wifi and data charges, then compare providers.",
+ lead="CompareInternet reports a $5 rise on some Cox plans in 2026, but a bigger jump can trace to an ended promotion, an equipment line or data overage.",
  extra_links=' \u00b7 <a href="/guides/internet-promo-ended">When your promo ends</a> \u00b7 <a href="/guides/why-internet-bill-went-up">Why internet bills go up</a>',
  amounts_html=_amt(["If your bill rose by", "Most likely cause", "Source"], [
    ("<b>$5</b>", "Price trackers report a $5 monthly increase on Cox's 500 Mbps and 1 Gig plans in early 2026. Sources disagree on the exact tiers and totals, so treat it as reported, not confirmed by Cox.", "Reported (CompareInternet)"),
@@ -415,7 +417,8 @@ WENT["cox"]["faq"] = WENT["cox"]["faq"] + [("Did Cox raise prices in 2026?", "Pr
 WENT["verizon"].update(
  checked="November 27, 2026", date="2026-11-27",
  title="Verizon Fios Bill Went Up? Why and What to Do (2026)",
- desc="Verizon Fios bill went up $5 or more? See the common causes: ended promos, a smaller Auto Pay credit, misc. charges and TV fees, plus what to say when you call.",
+ desc="Verizon Fios bill went up $5 or more? We found no confirmed 2026 Fios internet increase. Check an ended promo, Auto Pay credit, misc. charges, TV fees.",
+ lead="We did not find a confirmed 2026 Fios internet price increase, so the line that rose is more likely a credit, a miscellaneous charge or a TV fee.",
  extra_links=' \u00b7 <a href="/guides/internet-promo-ended">When your promo ends</a> \u00b7 <a href="/guides/why-internet-bill-went-up">Why internet bills go up</a>',
  amounts_html=_amt(["If your bill rose by", "Most likely cause", "Source"], [
    ("<b>$5</b>", "Fios customers reported a $5 increase labeled as a miscellaneous charges increase in January 2025. Some subscribers also reported their Auto Pay discount was cut by $5.", "Reported (PhoneArena)"),
@@ -652,8 +655,8 @@ def build_guides(save):
     save(p, page(p, "Why Did My Internet Bill Go Up? 9 Reasons and What to Say When You Call", "Why your internet bill went up $10, $15 or more: nine common reasons, how to find yours in 5 minutes, and a call script for Xfinity, Spectrum and AT&T. Checked November 27, 2026.",
          "Why did my internet bill go up?", "Nine common reasons, and a 5-minute way to find yours.", body,
          faqs([("Why did my internet bill go up for no reason?", "There is almost always a reason on the bill: an ended promotion, a rate increase, a new fee or a lost discount. Comparing the last two bills line by line shows it."),
-               ("Can my provider raise my price during a contract?", "A promotional rate or minimum-term agreement usually protects the service price, but taxes, fees and equipment charges may still change. Read the terms of your agreement."),
-               ("How much notice do providers give?", "Providers typically note changes on the bill. Check the bill message or important information section.")]),
+               ("Can my provider raise my price during a contract?", "A promotional rate or minimum-term agreement may protect the service price, but taxes, fees and equipment charges can still change. Read the terms of your agreement."),
+               ("How much notice do providers give?", "Providers may note changes on the bill or in a separate notice. Check the bill message or important information section.")]),
          [("Home", SITE + "/"), ("Guides", SITE + "/guides"), ("Why did my internet bill go up?", SITE + p)], ["Pillar guide", "Sources listed"], date="2026-11-27", checked="November 27, 2026"))
 
     # --- 2026 price increase tracker
