@@ -243,7 +243,7 @@ id,priority,type,path,target_query,status,notes
 241,1,ctr,/guides/why-internet-bill-went-up,why did my internet bill go up,todo,"CTR: pos 8.9, 51 impr, 0 clicks. | Added 2026-11-30 PLAN | not before 2026-12-04"
 242,1,improve,/bills/t-mobile,why is my t-mobile home internet bill so high,improved,"ANTI-TEMPLATE (only /bills/<p> page without one): pos 7.6, 21 impr, 0 clicks. Unique title/meta/lead. | Added 2026-11-30 PLAN" | improved 2026-11-30
 243,2,ctr,/bills,internet bill too high,improved,"CTR: hub pos 6.4, 18 impr, 0 clicks. Unique title/meta. | Added 2026-11-30 PLAN" | improved 2026-11-30
-244,2,ctr,/guides/internet-promo-ended,promo rate ended how much more,todo,"CTR: pos 6.8, 17 impr, 0 clicks; queries quote Cox promo-end and bundle-credit questions. | Added 2026-11-30 PLAN | not before 2026-12-04"
+244,2,ctr,/guides/internet-promo-ended,promo rate ended how much more,improved,"improved 2026-12-05 | CTR: pos 6.8, 17 impr, 0 clicks; queries quote Cox promo-end and bundle-credit questions. | Added 2026-11-30 PLAN | not before 2026-12-04"
 245,2,improve,/bills/fees,internet bill fees,todo,"IMPROVE: pos 22.3 (was 7.5 in Nov 27 snapshot), 6 impr. | Added 2026-11-30 PLAN"
 246,2,improve,/fees,internet bill fees explained,improved,"IMPROVE: hub pos 19.1, 8 impr. Unique intro. | Added 2026-11-30 PLAN" | improved 2026-11-30 (title/meta/H1/lead)
 247,2,improve,/guides/how-to-lower-your-internet-bill,how to lower internet bill,improved,"IMPROVE: pos 23, 2 impr. | Added 2026-11-30 PLAN" | improved 2026-12-01: unique title/meta, short answer, links to tracker/went-up/promo/fees

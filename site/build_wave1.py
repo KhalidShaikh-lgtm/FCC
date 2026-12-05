@@ -352,10 +352,10 @@ WENT["spectrum"]["src"] = WENT["spectrum"]["src"] + [("Yahoo Finance: Spectrum p
 WENT["frontier"] = dict(slug="frontier-bill-went-up", name="Frontier", kw="why did my frontier bill go up", save="/bills/frontier", bill="/bills/frontier",
    checked="November 27, 2026", date="2026-11-27",
    title="Frontier Bill Went Up? Why It Happens and What to Do (2026)",
-   desc="Why your Frontier internet bill went up: ended promotions, price guarantee limits, equipment and payment fees, and what changed after Verizon bought Frontier. Checked November 27, 2026.",
-     short="Frontier bills usually go up when a promotional rate ends and the plan moves to the everyday rate, reported at $10 to $50 a month, or when a price guarantee ends because you changed plans. We found no Frontier price increase announced after Verizon completed its purchase on January 20, 2026; Frontier says plans stay the same for now.",
-   rows=[("January 20, 2026", "Verizon closed its acquisition of Frontier. Frontier says that for the time being its Fiber plans stay the same, you receive Frontier Fiber and Verizon Wireless bills separately, and you will get advance notice if systems merge. Plans may later standardize across Verizon's territory. We found no announced Frontier residential price increase since.", "All Frontier customers", "Frontier, Verizon filing"),
-         ("When a promotion ends", "Frontier's billing help says your service then bills at the everyday monthly rate. HighSpeedInternet.com says promotional jumps typically range from $10 to $50 a month, usually about a year in.", "Customers on promotional pricing", "Frontier; reported (HighSpeedInternet.com)"),
+   desc="Frontier bill went up? Common causes: a price lock ending, a lost $10 Autopay or $15 Verizon discount, or a fee. Frontier says plans are unchanged for now.",
+     short="Frontier bills usually go up when a promotional rate ends and the plan moves to the everyday rate, or when a price guarantee ends because you changed plans. After Verizon completed its purchase on January 20, 2026, Frontier said that for the time being its Fiber plans stay the same. Check the notice on your bill for any change.",
+   rows=[("January 20, 2026", "Verizon closed its acquisition of Frontier. Frontier says that for the time being its Fiber plans stay the same, you receive Frontier Fiber and Verizon Wireless bills separately, and you will get advance notice if systems merge. Plans may later standardize across Verizon's territory. Check your bill notice for any later change.", "All Frontier customers", "Frontier, Verizon filing"),
+         ("When a promotion ends", "Frontier's billing help says your service then bills at the everyday monthly rate. HighSpeedInternet.com reports Frontier's price locks run 3 to 5 years depending on the plan and are lost if you change plans.", "Customers on promotional pricing", "Frontier; reported (HighSpeedInternet.com)"),
          ("Price guarantee limits", "Frontier markets multi-year price locks. Reviewers report the lock can end if you change plans or drop a service from a bundle, that taxes are added on top, and that Frontier may change equipment fees. We could not read Frontier's own lock terms, so check them on your order.", "Customers with a price guarantee", "Reported (HighSpeedInternet.com)"),
          ("Payment and bill fees", "Frontier's bill guide lists a fee of up to $10 for using a Frontier agent to pay by phone, plus late and returned-payment fees. Reviewers report a $10 a month Autopay discount from a bank account ($5 by card). Frontier says a paper-bill fee can apply, but we did not find the amount.", "Customers who change how they pay", "Frontier; reported (HighSpeedInternet.com)"),
          ("Mobile discount", "Frontier says an eligible Verizon mobile plan can take $15 a month off Frontier Fiber. Losing the mobile line removes the discount.", "Customers with Verizon mobile", "Frontier")],
@@ -364,12 +364,12 @@ WENT["frontier"] = dict(slug="frontier-bill-went-up", name="Frontier", kw="why d
          "Check that Autopay and paperless billing are still on, and that any Verizon mobile discount is still applied."],
    more=[("/bills/frontier", "Frontier fees and charges"), ("/fees/modem-router-rental-fee", "Modem and router rental")],
    faq=[("Why did my Frontier bill go up?", "The most common reason is a promotion ending, so the plan moves to the everyday rate. Other causes are a price guarantee ending after a plan change, a lost Autopay or mobile discount, or an equipment or payment fee."),
-        ("Did Frontier raise prices after Verizon bought it?", "We found no announced Frontier residential price increase after the January 20, 2026 closing. Frontier says plans stay the same for now and that customers get advance notice of changes."),
+        ("Did Frontier raise prices after Verizon bought it?", "We did not confirm any Frontier residential price increase announced after the January 20, 2026 closing. Frontier says plans stay the same for now and that customers get advance notice of changes."),
         ("Can I lower my Frontier bill?", "Ask what a new customer pays at your address for the same speed, ask whether a price guarantee is available, and check your Autopay and mobile discounts. If Frontier will not move, compare other providers at your ZIP code.")],
    amounts_html=_amt(["If your bill rose by", "Most likely cause", "Source"], [
-        ("<b>$10 to $50</b>", "A promotion ending after about a year.", "Reported (HighSpeedInternet.com)"),
+        ("<b>Varies</b>", "A promotion or price lock ending. HighSpeedInternet.com reports locks of 3 to 5 years, lost if you change plans.", "Reported (HighSpeedInternet.com)"),
         ("<b>$10 or $15</b>", "A lost Autopay credit ($10 from a bank account, reported) or a lost Verizon mobile discount ($15, Frontier).", "Frontier; reported"),
-        ("<b>Any amount</b>", "We found no Frontier-announced residential increase in 2026. Check the notice on your bill.", "Our search of provider announcements, Nov 27, 2026")],
+        ("<b>Any amount</b>", "We did not confirm a Frontier-announced residential increase in 2026. Check the notice on your bill.", "Our search of provider announcements, Nov 27, 2026")],
         "Frontier says it will notify you about upcoming rate changes on your bill."),
    script_html=_script("Frontier", [
         "Say: \"My bill went from $___ to $___. Can you show me which lines changed?\"",
@@ -737,7 +737,7 @@ def build_guides(save):
                 "If the answer is no, compare other providers. Count the price after their promotion too."])
             + "<h2>How much more will I pay when my promo ends?</h2>" + tbl(["Provider", "What is reported", "Source"], [
                 ("Xfinity", "About $20 to $55 a month more when a 12-month promotion ends.", "Reported (HighSpeedInternet.com)"),
-                ("Frontier", "Promotional jumps typically $10 to $50 a month, usually about a year in.", "Reported (HighSpeedInternet.com)"),
+                ("Frontier", "Prices rise when a 3 to 5 year price lock ends, and the lock is lost if you change plans.", "Reported (HighSpeedInternet.com)"),
                 ("Cox", "About $10 to $20 a month more after a two-year promotion.", "Reported (HighSpeedInternet.com)"),
                 ("Any provider", "A bundle or Auto Pay credit ends if you drop the qualifying service, and the bill rises by that amount.", "General")])
             + '<p class="note">Amounts vary by plan and area. Your promotion end date and standard rate are on your bill or in the provider app.</p>'
@@ -745,13 +745,14 @@ def build_guides(save):
             + BB.SCRIPT
             + '<h2>Provider-specific plans</h2><p>' + " · ".join(a("/save/" + d["slug"], f"Lower your {d['name']} bill") for d in SAVE.values()) + '</p>'
             + '<p><a href="/guides/internet-price-increases-2026">2026 price increases</a> · <a href="/fees">Hidden fees explained</a> · <a href="/compare">Compare providers</a></p>'
+            + '<p>Bill already higher? Why it went up: <a href="/bills/xfinity-bill-went-up">Xfinity</a> · <a href="/bills/spectrum-bill-went-up">Spectrum</a> · <a href="/bills/cox-bill-went-up">Cox</a> · <a href="/bills/frontier-bill-went-up">Frontier</a> · <a href="/bills/centurylink-bill-went-up">CenturyLink</a> · <a href="/guides/why-internet-bill-went-up">all providers</a></p>'
             + BB.call_cta("internet") + src([("Xfinity: price changes", "https://www.xfinity.com/pricechanges/"), ("HighSpeedInternet.com: what you actually pay for Xfinity", "https://highspeedinternet.com/resources/xfinity-real-costs"),
                                            ("HighSpeedInternet.com: how much will Xfinity cost after a year", "https://www.highspeedinternet.com/resources/xfinity-cost-after-one-year"),
                                            ("WhistleOut: Spectrum Internet 500 Mbps (introductory rates)", "https://www.whistleout.com/Internet/Providers/Charter-Spectrum/Fiber/Spectrum-Internet-500Mbps")]))
     p = "/guides/internet-promo-ended"
-    save(p, page(p, "Internet Promo Ended? What You'll Pay and How to Lower It", f"Internet promo ended? See how much more reported bills rise, what a price guarantee covers, and six steps to keep your price down. Checked {CHECKED}.",
+    save(p, page(p, "Internet Promo Ended? How Much More You'll Pay (2026)", "Internet promo ended? Reported rises: Xfinity $20 to $55, Cox $10 to $20 or more a month, when Frontier price locks end, and what bundle credits cover.",
          "What to do when your internet promo ends", "Why the price jumps, and what to do before and after.", body,
-         faqs([("How much more will I pay when my internet promo ends?", "Reviewers report about $20 to $55 a month more for Xfinity and $10 to $50 for Frontier. Other providers vary, so check the standard rate on your bill."),
+         faqs([("How much more will I pay when my internet promo ends?", "Reviewers report about $20 to $55 a month more for Xfinity. Frontier price locks run 3 to 5 years and Cox adds about $10 to $20 after two years, as reported. Other providers vary, so check the standard rate on your bill."),
                ("Do bundle credits end when my promo ends?", "A bundle or Auto Pay credit ends if you stop using the qualifying service. Check your bill for the credit line and its end date."),
                ("What happens when my internet promotion ends?", "The plan moves to the provider's standard rate. Reviewers report increases of about $20 to $55 a month for Xfinity after a 12-month promotion."),
                ("Can I get a new promotion as an existing customer?", "Often, if you ask the retention team and have a competitor's price in hand. Offers vary."),
