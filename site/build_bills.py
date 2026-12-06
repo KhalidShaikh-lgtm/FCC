@@ -60,14 +60,14 @@ B = {
        ("Cord Cutters News: Spectrum $10 internet price increase", "https://cordcuttersnews.com/?p=248449"),
        ("CableTV.com: hidden costs of Spectrum", "https://www.cabletv.com/spectrum/hidden-costs")]),
  "att": dict(
-  title='AT&T Internet Bill Too High? The $5 Increases, Fiber Extras and What to Ask',
-  desc="AT&T's listed $5 internet increases (Aug 16, Sep 28 and Dec 1, 2026, by plan and activation date), optional add-ons that inflate a bill, and how to ask for a cheaper plan. Checked November 28, 2026.",
+  title='Why Is My AT&T Bill So High? $5 Increases and Add-Ons',
+  desc="AT&T's listed $5 internet increases (Aug 16, Sep 28, Dec 1, 2026, by plan and start date), optional add-ons that inflate a bill, and what to compare.",
   lead='Check whether your plan falls in one of the AT&T 2026 $5 increases, then look at add-ons and your plan tier.',
   intro='The AT&T price-change page lists $5 increases in 2026 that apply to groups of plans by the date they were activated, so a high AT&T bill often points to one of those or to an add-on you did not mean to keep. Read the line-by-line list below, then see <a href="/bills/att-bill-went-up">why your AT&amp;T bill went up</a> and the <a href="/save/att-retention-department">AT&amp;T retention call script</a>.',
   short="AT&T Fiber has no equipment fee, no data cap and no annual contract, so most AT&T increases come from company-wide price changes rather than a promo ending.",
-  after=("AT&T raised the monthly price of AT&T Fiber and AT&T Internet plans by $5 from December 1, 2025, and a further $5 increase was reported for August 2026. "
+  after=("AT&T's support page lists $5 increases dated August 16, September 28 and December 1, 2026, each applying to plans by type and activation date, after a $5 increase from December 1, 2025 that Android Authority reported. "
          "These changes apply on top of the plan you already have, so an AT&T bill can rise even when nothing on your account changes."),
-  fees=[("Company-wide price change", "+$5 (Dec 2025); +$5 more reported Aug 2026", "No", "Applies to existing plans. Ask whether a current plan or a mobile bundle lowers the total."),
+  fees=[("Company-wide price change", "+$5 per dated change (Dec 2025 reported; Aug, Sep, Dec 2026 listed by AT&T)", "No", "Applies to existing plans. Ask whether a current plan or a mobile bundle lowers the total."),
         ("Equipment", "$0 for standard equipment", "n/a", "Watch for optional upgrades such as All-Fi Pro added at checkout."),
         ("Data overage", "None on fiber", "n/a", "AT&T Fiber includes unlimited data."),
         ("Taxes and cost recovery charges", "A few dollars, varies", "No", "AT&T lists a state cost recovery charge on its fee schedule.")],
@@ -118,10 +118,10 @@ B = {
        ("Yahoo Tech: T-Mobile home internet rate lock covers base rates", "https://tech.yahoo.com/home/articles/t-mobile-tweaks-5g-home-194555478.html"),
        ("HighSpeedInternet.com: what you actually pay for T-Mobile Home Internet", "https://highspeedinternet.com/resources/t-mobile-real-costs")]),
  "frontier": dict(
-  title='Frontier Bill Too High? Guarantee, Activation, Equipment',
-  desc='Why a Frontier fiber bill can run high: a price guarantee ending, one-time activation charges and equipment not returned. Includes a call script.',
+  title='Why Is My Frontier Bill So High? Guarantee and Fees',
+  desc='A Frontier fiber bill can run high when a price guarantee ends or you change plans. See the fee table, the line items to check and when staying put is fine.',
   lead='For Frontier, check three things first: whether your price guarantee is still active, any activation charge on the order, and equipment you have not returned.',
-  intro='Frontier is now part of Verizon. If the jump was recent, see <a href="/bills/frontier-bill-went-up">why your Frontier bill went up</a>; to leave, see <a href="/guides/how-to-cancel-frontier">how to cancel Frontier</a>. You may not need to switch: if your plan is still inside its guarantee, the right move may be to leave it alone.',
+  intro='Frontier is now part of Verizon. Seeing a jump such as $15? We found no sourced Frontier figure for that exact amount, so match it to a line on your bill. If the jump was recent, see <a href="/guides/internet-price-increases-2026">the internet price increase tracker</a> and <a href="/bills/frontier-bill-went-up">why your Frontier bill went up</a>; to leave, see <a href="/guides/how-to-cancel-frontier">how to cancel Frontier</a>. You may not need to switch: if your plan is still inside its guarantee, the right move may be to leave it alone.',
   short="Frontier Fiber includes the router and sells plans with up to a 5-year price guarantee. The bill rises if a guarantee ends, if you change plans, or when equipment is not returned. Frontier is now part of Verizon.",
   after=("Frontier advertises fiber plans with up to a 5-year price guarantee and no annual contract. The guarantee can end if you change your plan or drop a service from a bundle, "
          "and Frontier reserves the right to add or change equipment fees. Some offers carry a one-time activation charge."),
@@ -156,10 +156,10 @@ B = {
        ("HighSpeedInternet.com: Cox internet review (data cap and overage)", "https://highspeedinternet.com/providers/cox/internet"),
        ("Programming Insider: what changed when Cox became Spectrum (data caps)", "https://programminginsider.com/what-changed-when-cox-internet-became-spectrum/")]),
  "optimum": dict(
-  title='Optimum Bill Too High? Old-Plan Step-Ups and $6 Fee',
+  title='Why Is My Optimum Bill So High? Step-Ups and $6 Fee',
   desc='Why an Optimum bill runs high: older plans that stepped up after 12 and 24 months, a $6.00 Network Enhancement Fee on its price list, and TV fees.',
   lead='For Optimum, the likely culprits are an older plan that stepped up after 12 and 24 months and a $6.00 Network Enhancement Fee line.',
-  intro='In 2026 Optimum began offering a 5-year price lock on its internet plans (reported), so a bill that is still high may mean you signed up before it or are paying lines the lock does not cover. If it jumped recently, read <a href="/bills/optimum-bill-went-up">why your Optimum bill went up</a>; for a call script, see <a href="/save/lower-optimum-bill">how to lower your Optimum bill</a>. If you are already on a current locked plan, you may not need to change anything.',
+  intro='In 2026 Optimum began offering a 5-year price lock on its internet plans (reported), so a bill that is still high may mean you signed up before it or are paying lines the lock does not cover. If it jumped recently, read <a href="/bills/optimum-bill-went-up">why your Optimum bill went up</a> or the <a href="/guides/internet-price-increases-2026">internet price increase tracker</a>; for a call script, see <a href="/save/lower-optimum-bill">how to lower your Optimum bill</a>. If you are already on a current locked plan, you may not need to change anything.',
   short="Optimum internet plans now carry a reported 5-year price lock and no internet equipment fee, but older plans rise after 12 and 24 months, and TV customers pay a broadcast fee and a regional sports fee.",
   after=("Optimum began offering a 5-year price lock on internet plans in 2026 (reported); after the lock, the monthly price can rise by up to $15 each year (reported). Older plans typically rose after 12 and again after 24 months. "
          "Optimum's own price list shows a $6.00 Network Enhancement Fee for customers with internet service (select offers excluded), while some review sites report it was dropped or lower, so check whether it appears on your bill."),
