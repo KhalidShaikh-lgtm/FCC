@@ -108,10 +108,10 @@ BE.EXTRA["spectrum-wifi-fee"] = ('<p>If the Wi-Fi line is not the only change, s
     '<a href="/save/lower-spectrum-bill">ways to lower a Spectrum bill</a>. Dated increases by provider are in our ' + TRK + '.</p>')
 
 BE.TITLES["data-overage-fee"] = "Data Overage Charges: Which Internet Plans Still Cap Data"
-BE.DESCS["data-overage-fee"] = ("Most large home internet providers now sell plans with unlimited data. Where caps remain, extra data is "
-                                "often billed at $10 per 50 GB. Provider list inside.")
+BE.DESCS["data-overage-fee"] = ("Spectrum and Frontier say they have no data caps; Cox still lists 1.25 TB a month with paid extra-data add-ons. "
+                                "Provider list with sources.")
 BE.H1S["data-overage-fee"] = "Data overage charges on home internet: who still caps data"
-BE.LEADS["data-overage-fee"] = "Most large home internet providers now list unlimited data. Capped plans often bill extra data in $10 blocks."
+BE.LEADS["data-overage-fee"] = "Many large home internet providers now list unlimited data. Where a cap remains, your broadband label must show it."
 BE.EXTRA["data-overage-fee"] = ('<p>On Xfinity? The exact allowance and the $100 monthly maximum are on our '
     '<a href="/fees/xfinity-data-overage">Xfinity data cap page</a>. If your bill rose without an overage line, check our ' + TRK + '.</p>')
 
@@ -217,7 +217,7 @@ WENT = {
    short="A $5 jump on an AT&T internet bill may match one of AT&T's dated increases: August 16, 2026 for AT&T Fiber and AT&T Internet plans activated June 9, 2024 to July 19, 2025, September 28, 2026 for Internet Air plans activated before October 2025, or December 1, 2026 for most AT&T Internet plans activated before June 2024. Plans activated outside those windows are not covered by these dates.",
    title="AT&T Bill Went Up $5? Which 2026 Increase Hit Your Plan", desc="AT&T lists $5 internet increases dated Aug 16, Sep 28 and Dec 1, 2026, by plan type and start date. Match yours, then decide whether to stay or compare.", lead="The 2026 AT&T increases below are tied to plan type and activation date, so the fastest check is your plan name and start date.",
    rows=[("December 1, 2025", "A $5 monthly increase on home internet plans. Customers who joined within the past year and Access from AT&T customers were reported as not affected.", "Home internet customers", "Reported (Android Authority, Oct 2025)"),
-         ("June 7, 2026", "New fiber plan tiers launched. Reports put the entry plan at $50 a month, or $35 with bundle discounts, and the 1 Gig plan at $80 alone or $60 with a wireless plan. The 5 Gig plan fell from $140 to $125.", "New and switching customers", "Broadband Breakfast, HighSpeedInternet.com"),
+         ("June 7, 2026", "New fiber plan tiers launched. Reported: the 300 Mbps entry plan at $50 a month, or $35 with a wireless bundle, and 1 Gig at $80 alone or $60 with wireless, after AutoPay discounts. The 5 Gig plan fell from $140 to $125.", "New and switching customers", "Reported (Android Authority, HighSpeedInternet.com)"),
          ("August 16, 2026", "AT&T's support page says AT&T Fiber and AT&T Internet service goes up $5 for plans activated June 9, 2024 to July 19, 2025, and that AT&T Internet plans with Access from AT&T at $15 go up $5. It was first reported from leaked internal documents.", "Customers on those plans", "AT&T"),
          ("September 28, 2026", "AT&T says AT&T Internet Air plans activated before October 2025 went up $5 a month.", "Internet Air customers", "AT&T"),
          ("December 1, 2026", "AT&T says the monthly price for most AT&T Internet plans activated before June 2024 goes up $5 a month starting December 1, 2026, phased in over one to three bill periods, so it may still be appearing on your bills. It says this does not apply to current AT&T Fiber or Internet Air plans.", "Older AT&T Internet plans", "AT&T")],
@@ -229,7 +229,9 @@ WENT = {
         ("Do I have to switch because AT&T raised my price?", "No. If your plan matches one of AT&T's dated $5 increases, the change is AT&T's listed price change, and staying may be reasonable if the new price still suits you. If you want to compare, check what other providers charge at your address and what AT&T currently charges for the same speed."),
         ("Is AT&T Fiber price locked?", "AT&T has marketed price guarantees on some plans, but customers have reported increases anyway. Read the terms of the plan you signed up for and check what the guarantee covers."),
         ("Can I get a lower AT&T bill?", "Ask about Auto Pay and paperless discounts, check whether a newer plan tier costs less, and call the number on your bill and ask for the price AT&T offers new customers for your speed.")],
-   src=[("AT&T: details about your internet price change", "https://www.att.com/support/article/u-verse-high-speed-internet/KM1260426/"),
+   src=[("AT&T: internet price changes", "https://www.att.com/internetpricechange"),
+        ("AT&T: details about your internet price change", "https://www.att.com/support/article/u-verse-high-speed-internet/KM1260426/"),
+        ("Android Authority: AT&T fiber plans shake-up (June 2026)", "https://www.androidauthority.com/att-fiber-internet-plans-shake-up-3674040/"),
         ("Broadband Breakfast: AT&T launches new fiber plans (June 2026)", "https://broadbandbreakfast.com/at-t-launches-new-fiber-plans/"),
         ("HighSpeedInternet.com: AT&T changes fiber prices", "https://highspeedinternet.com/resources/att-changes-fiber-prices"),
         ("Android Authority: AT&T price hike, August 2026", "https://www.androidauthority.com/att-price-hike-august-2026-3689162/"),
@@ -485,7 +487,7 @@ SEEN = {
     ("Promotional package expired", "+$60 a month", "Cox community forum", "https://forums.cox.com/discussions/internet/frustrating-experience-with-cox-cable-poor-customer-service-and-misleading-offer/153810", "Customer report"),
     ("Internet-only plan, promo ended", "$69.99 &rarr; about double", "Cox community forum", "https://forums.cox.com/discussions/internet/rip-off/150683", "Customer report"),
     ("During a 3-year rate guarantee", "+$17 a month, 4 months in", "Cox community forum", "https://forums.cox.com/conversations/tv/rate-increase-complaint/693f4f85134b1d5bad8b2dc2", "Dec 2025")]),
- "att": ("Many AT&T complaints we reviewed are about repeated $5 increases that add up over a few years, rather than one large jump.",
+ "att": ("News coverage shows repeated $5 AT&T increases that add up over a few years, rather than one large jump.",
    [("Price change on home internet", "+$5 a month", "Android Authority", "https://www.androidauthority.com/att-home-internet-price-hike-3608156", "Dec 2025"),
     ("Plans started Jun 2024 – Jul 2025", "+$5 a month (reported from internal documents)", "GSMArena", "https://www.gsmarena.com/at_t_is_raising_prices_next_month_leaked_document_reveals-news-73798.php", "Aug 2026"),
     ("All increases 2022 – 2026", "$5 to $12 each time", "TalkAndroid", "https://www.talkandroid.com/528467-att-will-raise-prices/", "2026")]),
@@ -502,7 +504,7 @@ def SEENBOX(k, n):
             f'<div class="seen"><h2>What {esc(n)} customers are actually seeing</h2><p>{esc(lead)}</p>'
             + tbl(["Situation", "Bill change", "Reported by", "When"],
                   [(esc(a_), f"<b>{b_}</b>", f'<a href="{u}" rel="nofollow noopener" target="_blank">{esc(c_)}</a>', esc(w)) for a_, b_, c_, u, w in rows])
-            + '<p style="margin:10px 0 0;font-size:14px;color:var(--muted)">Individual customer reports, not official prices. Your amount depends on your plan, market and promotion. <a href="#report">Report your own increase</a>.</p></div>')
+            + '<p style="margin:10px 0 0;font-size:14px;color:var(--muted)">Customer and news reports, not official prices. Your amount depends on your plan, market and promotion. <a href="#report">Report your own increase</a>.</p></div>')
 
 
 def COMPARE(n):
@@ -544,10 +546,10 @@ SAVE = {
    desc="Xfinity has listed $10 a month off internet for paperless billing plus bank Auto Pay. What else to check on an Xfinity bill, and when comparing providers helps.",
    lead="Start with the Xfinity-specific lines: promotion end date, the price guarantee, Auto Pay credit, gateway rental and any data allowance. Calling is optional; compare providers too.",
    faq=("Does Xfinity's Auto Pay credit apply to every plan?", "Xfinity has said internet customers can save up to $10 a month with paperless billing and automatic payments from a bank account. Check your bill or account to see whether your plan receives it, since terms can differ by plan and date."),
-   short="To lower an Xfinity bill, check your promotion end date, ask for a current plan with a price guarantee, turn on paperless billing plus bank Auto Pay for $10 a month, drop legacy TV fees, and use your own modem. If Xfinity will not move, compare other providers at your address.",
-   asks=[("Move me to a current plan with a price guarantee", "Xfinity sells a 5-year price guarantee on eligible new internet plans. It locks the qualifying base monthly rate for 60 months. It does not cover taxes, fees or equipment."),
+   short="To lower an Xfinity bill, check your promotion end date, ask for a current plan with a price guarantee, turn on paperless billing plus bank Auto Pay to save $10 a month, drop legacy TV fees, and use your own modem. If Xfinity will not move, compare other providers at your address.",
+   asks=[("Move me to a current plan with a price guarantee", "Xfinity lists its 5-year price guarantee for new Xfinity Internet customers, so ask whether your account can move to it. It locks the base monthly rate, which includes the Xfinity Gateway and unlimited data, for 60 months; taxes, fees and installation charges are not covered."),
          ("Apply the Auto Pay and paperless credit", "Xfinity says internet customers save $10 a month with paperless billing and automatic payments from a bank account."),
-         ("Price an all-inclusive TV package", "Xfinity's newer 2026 TV packages fold the Broadcast TV and Regional Sports fees into one price. Ask whether that costs less than your legacy package plus its separate fee lines."),
+         ("Price an all-inclusive TV package", "Xfinity's all-in TV plans, launched around the start of 2026, are reported to include major fees in one price. Ask whether that costs less than your legacy package plus its separate fee lines."),
          ("Remove equipment rental", "If you rent a gateway, a compatible modem you own removes that line. Check your plan: some include the gateway."),
          ("Move me off a data allowance", "Legacy plans can have a 1.2 TB allowance with $10 per 50 GB overage. Ask for a current plan with unlimited data."),
          ("Ask about bundled mobile offers", "Xfinity has run offers with mobile lines included with internet. Ask what is available now, and what the price is when the offer ends.")],
@@ -728,7 +730,7 @@ def build_guides(save):
          [("Home", SITE + "/"), ("Guides", SITE + "/guides"), ("Average internet bill", SITE + p)], ["Pillar guide", "Sources listed"]))
 
     # --- promo ended
-    body = (author.box(CHECKED) + short("When an internet promotion ends, the price moves to the standard rate, often $20 or more higher. Before it ends, check the date, price what new customers pay, and ask for a new promotion or a current plan with a price guarantee. If your provider will not match, compare other providers at your address.")
+    body = (author.box(CHECKED) + short("When an internet promotion ends, the price moves to the standard rate, reported at about $10 to $55 a month more depending on provider. Before it ends, check the date, price what new customers pay, and ask for a new promotion or a current plan with a price guarantee. If your provider will not match, compare other providers at your address.")
             + "<h2>What happens when a promo ends</h2><p>Promotional pricing is a discount for a set period, commonly 12 months. Afterwards the plan moves to the standard rate. Reviewers report Xfinity bills can rise by roughly $20 to $55 a month at that point. A price guarantee, such as Xfinity's 5-year guarantee, locks the base internet rate, but Xfinity says taxes, fees and equipment charges may still change.</p>"
             + "<h2>What to do, in order</h2>" + steps(["Find your end date in the provider app or on your bill. Set a reminder 30 to 60 days before.",
                 "Look up what new customers pay for your speed at your ZIP code, and screenshot the plan and price.",

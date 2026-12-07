@@ -79,25 +79,26 @@ B = {
        ("Android Authority: AT&T home internet price hike, August 2026", "https://www.androidauthority.com/att-price-hike-august-2026-3689162/"),
        ("HighSpeedInternet.com: what you actually pay for AT&T", "https://www.highspeedinternet.com/resources/att-real-costs")]),
  "verizon": dict(
-  title='Verizon Fios Bill Too High? What the Price Lock Does Not Cover',
-  desc='Fios includes the router and offers 3- to 5-year price locks, but taxes, fees and a missing Auto Pay credit can still lift the bill. Fee table and checks. Checked November 28, 2026.',
+  price='',
+  title='Why Is My Verizon Fios Bill So High? Price Lock Gaps',
+  desc='A Fios price lock covers the base rate only. Taxes, fees, a lost Auto Pay credit and TV add-ons can lift the bill; unreturned gear costs up to $375 a device.',
   lead='A Fios price lock covers the base rate, so the extra dollars come from the lines it leaves out.',
   intro='With the router included, a Fios bill that looks high usually comes down to Auto Pay not being applied, TV add-ons or fees outside the lock. For a recent increase see <a href="/bills/verizon-fios-bill-went-up">why your Verizon Fios bill went up</a> and <a href="/guides/how-to-cancel-verizon-fios">how to cancel Fios</a>.',
   short="Verizon Fios includes the router and sells plans with 3- to 5-year price locks, but the lock covers the base rate only. Taxes, fees and add-ons can still rise.",
-  after=("Current Fios plans come with a 3-, 4- or 5-year price lock depending on speed. The lock applies to the plan's base rate, not to taxes and fees, "
-         "and Fios customers have previously seen a $5 'miscellaneous charges' increase. Paying without Auto Pay also costs more each month."),
+  after=("Verizon lists a 3-year price guarantee on its 300 and 500 Mbps Fios plans and a 5-year guarantee on 1 Gig and faster. The lock applies to the plan's base rate, not to taxes and fees, "
+         "and in January 2025 Fios customers reported a $5 'miscellaneous charges' increase, with some seeing their Auto Pay discount cut by $5 instead (PhoneArena). Paying without Auto Pay also costs more each month."),
   fees=[("Price-lock exclusions (taxes and fees)", "Varies", "No", "Read the fine print: the lock is on the base rate."),
         ("Auto Pay discount lost", "Higher monthly price without Auto Pay", "Yes", "Turn on Auto Pay if the discount applies to your plan."),
         ("Router", "Included", "n/a", "Fios includes the router at no extra cost on current plans."),
-        ("Professional setup", "$99 one-time, often waived", "Usually", "Often waived online or with Mobile + Home."),
-        ("Unreturned equipment", "Charged if not returned within 30 days of cancelling", "Yes", "Return the router after cancelling.")],
+        ("Professional setup", "One-time, depends on the offer", "Sometimes", "Ask whether setup is waived before you book; offers vary."),
+        ("Unreturned equipment", "Up to $375 per device (Fios Router G3100: $175) if not returned within 30 days of disconnection", "Yes", "Return every rented device after cancelling and keep the receipt.")],
   tips=["Check that Auto Pay is on and that you are receiving the Auto Pay price.",
         "If you have Verizon mobile, ask about Mobile + Home pricing for your Fios line.",
         "Ask whether a current plan with a longer price lock costs less than your existing plan.",
         "Remove TV add-ons and extra set-top boxes you no longer use (Fios TV has its own broadcast and sports fees)."],
   src=[("Verizon: Fios plans and price lock", "https://www.verizon.com/home/internet/fios-fastest-internet"),
-       ("Verizon: Fios equipment return terms", "https://www.verizon.com/info/fios-reviews-awards/"),
-       ("PhoneArena: Verizon Fios $5 increase", "https://www.phonearena.com/news/Second-Verizon-price-hike-announced-in-less-than-a-month_id166996")]),
+       ("Verizon: equipment return and unreturned equipment fees", "https://www.verizon.com/support/consumer/equipmentreturn"),
+       ("PhoneArena: Fios customers report a $5 increase (Jan 2025)", "https://www.phonearena.com/news/Second-Verizon-price-hike-announced-in-less-than-a-month_id166996")]),
  "t-mobile": dict(
   title='T-Mobile Home Internet Bill Too High? Fees to Check',
   desc='T-Mobile Home Internet includes the gateway at no rental fee, but taxes and fees are billed on top of the plan price. Check which charges and discounts your bill carries.',
@@ -118,35 +119,39 @@ B = {
        ("Yahoo Tech: T-Mobile home internet rate lock covers base rates", "https://tech.yahoo.com/home/articles/t-mobile-tweaks-5g-home-194555478.html"),
        ("HighSpeedInternet.com: what you actually pay for T-Mobile Home Internet", "https://highspeedinternet.com/resources/t-mobile-real-costs")]),
  "frontier": dict(
+  price='',
   title='Why Is My Frontier Bill So High? Guarantee and Fees',
   desc='A Frontier fiber bill can run high when a price guarantee ends or you change plans. See the fee table, the line items to check and when staying put is fine.',
   lead='For Frontier, check three things first: whether your price guarantee is still active, any activation charge on the order, and equipment you have not returned.',
-  intro='Frontier is now part of Verizon. Seeing a jump such as $15? We found no sourced Frontier figure for that exact amount, so match it to a line on your bill. If the jump was recent, see <a href="/guides/internet-price-increases-2026">the internet price increase tracker</a> and <a href="/bills/frontier-bill-went-up">why your Frontier bill went up</a>; to leave, see <a href="/guides/how-to-cancel-frontier">how to cancel Frontier</a>. You may not need to switch: if your plan is still inside its guarantee, the right move may be to leave it alone.',
+  intro='Frontier is now part of Verizon. If the increase does not match a guarantee ending, find the exact line on your bill that changed. If the jump was recent, see <a href="/guides/internet-price-increases-2026">the internet price increase tracker</a> and <a href="/bills/frontier-bill-went-up">why your Frontier bill went up</a>; to leave, see <a href="/guides/how-to-cancel-frontier">how to cancel Frontier</a>. You may not need to switch: if your plan is still inside its guarantee, the right move may be to leave it alone.',
   short="Frontier Fiber includes the router and sells plans with up to a 5-year price guarantee. The bill rises if a guarantee ends, if you change plans, or when equipment is not returned. Frontier is now part of Verizon.",
   after=("Frontier advertises fiber plans with up to a 5-year price guarantee and no annual contract. The guarantee can end if you change your plan or drop a service from a bundle, "
          "and Frontier reserves the right to add or change equipment fees. Some offers carry a one-time activation charge."),
   fees=[("Price guarantee ending or voided", "Varies by plan", "Partly", "Changing plans can end the guarantee, so ask first."),
         ("Activation", "One-time (e.g. $85 in some offers)", "Sometimes", "Check the order summary before you confirm."),
         ("Equipment", "Router included on fiber", "n/a", "Extra devices can be leased."),
-        ("Restocking and unreturned equipment", "$50 restocking; up to $150 per unreturned device", "Yes", "Return equipment when you disconnect.")],
+        ("No Auto Pay", "$10/mo in Frontier's offer terms", "Yes", "The offer terms say the price requires Auto Pay or a $10 monthly fee applies."),
+        ("Restocking fee", "$50 per household when internet is disconnected", "No", "Frontier's offer terms apply it on disconnect even when equipment comes back."),
+        ("Unreturned equipment", "Up to $150 per device in Frontier's offer terms", "Yes", "Return every device within the window Frontier gives you and keep the receipt.")],
   tips=["Before upgrading or downgrading, ask whether the change ends your price guarantee.",
         "If you also have Verizon mobile, ask about the Frontier and Verizon mobile discount.",
         "On DSL? Ask whether Frontier Fiber now reaches your address; fiber often costs about the same for far more speed.",
-        "When you cancel, return all equipment to avoid the restocking and non-return charges."],
+        "Check that Auto Pay is on: Frontier's offer terms add $10 a month without it.",
+        "When you cancel, return all equipment to avoid the unreturned-equipment charge. A $50 restocking fee still applies when internet is disconnected."],
   src=[("Frontier: offer terms (activation, restocking, unreturned equipment)", "https://go.frontier.com/id/mccall"),
        ("Frontier: multi-year price guarantees", "https://blog.frontier.com/2026/07/stop-bill-shock-eliminate-hidden-internet-fees-with-multi-year-price-guarantees/"),
        ("HighSpeedInternet.com: what you actually pay for Frontier", "https://www.highspeedinternet.com/resources/frontier-real-costs")]),
  "cox": dict(
-  title='Cox Bill Too High? Price-Lock Endings, Panoramic Wifi Rental and Data Overage',
-  desc='What inflates a Cox internet bill: a price lock or promotion ending, Panoramic Wifi gateway rental (reported), old data-cap overage and TV surcharges. Checked November 28, 2026.',
+  title='Why Is My Cox Bill So High? Price Lock and Gateway Fee',
+  desc='What raises a Cox internet bill: a price lock ending, the $13/mo Panoramic Wifi gateway rental, extra data over 1.25 TB, and TV surcharges. Sources listed.',
   lead='For Cox the main suspects are a price lock or promotion that ended and the Panoramic Wifi gateway being billed monthly.',
   intro='Charter closed its Cox purchase on August 20, 2026, so check which brand name appears on your bill. The charges below are the ones Cox and reviewers describe. For a recent jump see <a href="/bills/cox-bill-went-up">why your Cox bill went up</a> and <a href="/guides/how-to-cancel-cox">how to cancel Cox</a>.',
-  short="Cox bills usually rise when a 12- or 24-month price lock ends and when the Panoramic Wifi gateway starts being billed. Cox has also had a 1.25 TB data cap with overage charges.",
-  after=("Many Cox plans carry a price lock of up to 24 months, with the Panoramic Wifi gateway included for that period. After it ends, the plan moves to the standard rate and the gateway can be billed monthly (reported at about $13 to $15). "
-         "Cox has had a 1.25 TB monthly data cap with $10 per extra 50 GB; a September 2026 report says caps were dropped, so check your bill for any overage line."),
+  short="Cox bills usually rise when a 12- or 24-month price lock ends and when the Panoramic Wifi gateway starts being billed. Cox's own page still lists a 1.25 TB monthly data allowance.",
+  after=("Many Cox plans carry a price lock of up to 24 months, and Cox has offered new customers Panoramic Wifi free for 24 months as a limited-time offer. After that, the plan moves to the standard rate and the gateway is billed monthly (Cox lists $13 a month; Allconnect reported the same in February 2025). "
+         "Cox's own Panoramic Wifi page still says all Cox Internet plans include 1.25 TB of data a month, with unlimited or 500 GB extra data sold as add-ons; a November 2026 report (Programming Insider) says current plans include unlimited data as of September 16, 2026, while older plans may still be capped, so check your bill for any overage line."),
   fees=[("Price lock ending", "Varies by plan", "Partly", "Ask for a loyalty offer; Cox publishes loyalty offers for existing customers."),
-        ("Panoramic Wifi gateway rental", "About $13 to $15/mo after promo (reported)", "Yes", "Buy a compatible modem and router, or ask for a rental discount."),
-        ("Data overage", "$10 per 50 GB over 1.25 TB (historical)", "Yes", "Check your plan: caps were reported dropped in Sept 2026."),
+        ("Panoramic Wifi gateway rental", "$13/mo (Cox)", "Yes, with your own equipment", "Cox does not sell the Panoramic gateway (reported); a compatible modem and router you own avoids the rental."),
+        ("Data overage or extra-data add-on", "$10 per 50 GB over 1.25 TB, max $100/mo, or a paid Unlimited / 500 GB add-on (Cox)", "Yes", "A November 2026 report says current plans include unlimited data from Sept 16, 2026; older plans may still be capped. Check your bill."),
         ("TV broadcast and sports surcharges", "Varies", "Only by changing TV service", "Apply to TV customers.")],
   tips=["Sign in at Cox and look at the loyalty offers page for deals shown only to existing customers.",
         "If you rent Panoramic Wifi after the promo, compare 12 months of rental with the cost of your own modem.",
@@ -154,6 +159,9 @@ B = {
         "Quote the new-customer price in your ZIP when you ask for a better rate."],
   src=[("Cox: loyalty offers for existing customers", "https://cox.com/residential/special-offers/loyalty-my-speed.html"),
        ("HighSpeedInternet.com: Cox internet review (data cap and overage)", "https://highspeedinternet.com/providers/cox/internet"),
+       ("Cox: about Panoramic Wifi (1.25 TB data allowance, $10 per 50 GB)", "https://cox.com/residential/internet/learn/about-panoramic-wifi.html"),
+       ("Cox: Panoramic Wifi ($13/mo rental)", "https://cox.com/residential/internet/panoramic-wifi.html"),
+       ("Allconnect: Cox Panoramic Wifi ($13/mo rental, Feb 2025)", "https://www.allconnect.com/providers/cox-communications/panoramic-wifi"),
        ("Programming Insider: what changed when Cox became Spectrum (data caps)", "https://programminginsider.com/what-changed-when-cox-internet-became-spectrum/")]),
  "optimum": dict(
   title='Why Is My Optimum Bill So High? Step-Ups and $6 Fee',
@@ -258,7 +266,7 @@ def build(P, page_unused, save):
     done = []
     for k in ORDER:
         d = B[k]; p = P.get(k, {}); n = p.get("name", k.title())
-        price = p.get("price", "")
+        price = d["price"] if "price" in d else p.get("price", "")
         body = (author.box(CHECKED) + f'<div class="call tip"><b>Short answer:</b> {esc(d["short"])}</div>'
                 + (f"<p>{d['intro']}</p>" if d.get("intro") else "") + f"<h2>What happens to your {esc(n)} bill after the promotion</h2><p>{esc(d['after'])}</p>"
                 + (f"<p>For comparison, {esc(n)}'s typical new-customer starting price we track is <b>{esc(price)}</b> (November 2026). If you pay a lot more for similar speed, you are probably on post-promotion pricing or paying add-ons.</p>" if price else "")
