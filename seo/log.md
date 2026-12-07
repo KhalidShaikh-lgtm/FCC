@@ -1,4 +1,5 @@
 # SEO run log (newest first)
+- 2026-12-07 WRITE #2 2026-12-07: hold (publishing hold to 2026-12-13, see SITE.md), no pages published, no queue changes, no fact-check run, daily GSC check skipped (done by the 2:37 PM run).
 - 2026-12-07 IMPROVE 2026-12-07: 0 pages: none eligible under the publishing hold (SITE.md, to 2026-12-13: max 5, anti-template + trust fixes only, no call scripts). Every billing page was improved within 7 days, or its queue item (249-259, 263-266) is 'not before 2026-12-10..14'; xfinity-bill-went-up (230) was done earlier today. No text changed, so no fact-check run; GSC/KV not needed. Next eligible: 2026-12-10 (266), 12-12 (264/265), 12-13 (263), 12-14 (ctr/improve 249-259).
 - 2026-12-07 WRITE 2026-12-07: hold (publishing hold to 2026-12-13, see SITE.md), no pages published, no queue changes, no fact-check run, daily GSC check skipped under hold.
 - 2026-12-07 CHECK (WEEKLY): live URL check blocked again (WebFetch PROVENANCE_REQUIRED for yourbillcheck.com, merge #123 + ~15 min). Verified on main: all 5 key changed pages carry the new text. Re-check live next run.
