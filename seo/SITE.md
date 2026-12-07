@@ -14,6 +14,16 @@ if that skill is not available, follow `seo/PLAYBOOK.md` in this repo, which is 
 - Never claim to be the provider or affiliated with it. Never quote a price as guaranteed.
 
 ## Where traffic is (update weekly from the GSC snapshot)
+- Dec 7, 2026 (weekly PLAN, snapshot Nov 8-Dec 6, fresh data): week Nov 30-Dec 6 vs Nov 23-29 (week = latest 28d minus the
+  2026-11-30 snapshot; no data exists before Nov 21). Site: 2 clicks / 231 impressions (was 20 / 29,540). Billing pages (/bills,
+  /fees, /save, /guides): 0 clicks / 48 impressions / avg position 48.7 (was 15 / 1,605 / 13.3). Location pages (/internet, /fiber):
+  ~1 click, near-zero new impressions. The Nov 27-28 demotion has NOT recovered: daily impressions 8-73 all week, avg position 48-62.
+  Only billing queries seen this week: "why did my att bill go up" (pos 44), xfinity/comcast data cap (68-73), xfinity moving
+  fee/cost (37-58), "my internet bill" (17.5). Billing-intent gap: "comcast xfinity internet cost/prices <city>" lands on city/ZIP
+  pages (queued /bills/xfinity-internet-cost). Conversions Nov 30-Dec 6: 1 call (Dec 4, from a ChatGPT link, not Google), 0 leads.
+  ZIP-check events jumped from 2/day to ~1,000-1,500/day, all "direct", one per ZIP page: almost certainly automated traffic,
+  not people; do not read them as demand. No parked town/city page produced a call.
+  SAFETY BRAKE condition met (billing avg position worsened 35 places week on week); WRITE is already at 0/day under the hold.
 - Nov 30, 2026 (weekly PLAN, snapshot to Nov 29, fresh data): site total Nov 23-29 = 20 clicks / 29,478 impressions, but
   almost all of it Nov 23-26; Nov 27-29 = 1 click / 666 impressions (ranking drop + Nov 28 noindex cleanup). Previous week
   (Nov 16-22) had almost no data (0 clicks / 611 impressions), so week-on-week is not meaningful yet.
