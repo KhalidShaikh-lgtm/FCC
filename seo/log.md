@@ -1,4 +1,5 @@
 # SEO run log (newest first)
+- 2026-12-09 WRITE #2 2026-12-09: hold (publishing hold to 2026-12-13, see SITE.md), no pages published, no queue changes, no fact-check run, daily GSC check skipped (done by the 2:37 PM run).
 - 2026-12-09 IMPROVE 2026-12-09: 0 pages: none eligible under the publishing hold (SITE.md, to 2026-12-13: max 5, anti-template + trust fixes only, no call scripts). Queue items are dated 'not before' 12-10 (266), 12-12 (264/265), 12-13 (263), 12-14 (ctr/improve 249-259); remaining todo ctr 240 (price-increases-2026) is a title/meta item deferred by the hold, and the rest were changed within 7 days. No text changed, so no fact-check run; GSC/KV not needed. Next eligible: 2026-12-10 (266).
 - 2026-12-09 WRITE 2026-12-09: hold (publishing hold to 2026-12-13, see SITE.md), no pages published, no queue changes, no fact-check run, daily GSC check skipped under hold.
 - 2026-12-08 WRITE #2 2026-12-08: hold (publishing hold to 2026-12-13, see SITE.md), no pages published, no queue changes, no fact-check run, daily GSC check skipped (done by the 2:37 PM run).
