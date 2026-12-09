@@ -1,4 +1,5 @@
 # SEO run log (newest first)
+- 2026-12-09 WRITE 2026-12-09: hold (publishing hold to 2026-12-13, see SITE.md), no pages published, no queue changes, no fact-check run, daily GSC check skipped under hold.
 - 2026-12-08 WRITE #2 2026-12-08: hold (publishing hold to 2026-12-13, see SITE.md), no pages published, no queue changes, no fact-check run, daily GSC check skipped (done by the 2:37 PM run).
 - 2026-12-08 IMPROVE 2026-12-08: 0 pages: none eligible under the publishing hold (SITE.md, to 2026-12-13: max 5, anti-template + trust fixes only, no call scripts). Pages not changed in the last 7 days (/bills, /fees, /bills/t-mobile, how-to-lower guide) already have unique titles and the own-line phone disclosure; their CTR/improve queue items (249-259) are 'not before 2026-12-14' and 263-266 are dated 12-10..13. No text changed, so no fact-check run; GSC/KV not needed. Next eligible: 2026-12-10 (266).
 - 2026-12-08 WRITE 2026-12-08: hold (publishing hold to 2026-12-13, see SITE.md), no pages published, no queue changes, no fact-check run, daily GSC check skipped under hold.
