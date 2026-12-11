@@ -632,7 +632,7 @@ def build_save(save):
 def build_guides(save):
     # --- why did my internet bill go up
     reasons = [("Your promotion ended", "Most internet plans start at a discounted price for 12 or 24 months. When it ends the plan moves to the standard rate. Xfinity reviewers report a rise of about $20 to $55 a month."),
-               ("Your provider raised prices", "Providers raise rates on existing customers, often on older plans. AT&T raised Fiber and Internet prices $5 on August 16, 2026 for plans activated June 2024 to July 2025 and says most older AT&T Internet plans rise $5 on December 1, 2026, and Spectrum raised legacy internet plans $10 in mid-2026."),
+               ("Your provider raised prices", "Providers raise rates on existing customers, often on older plans. AT&T raised Fiber and Internet prices $5 on August 16, 2026 for plans activated June 2024 to July 2025. It also says most AT&T Internet plans activated before June 2024 rise $5 starting December 1, 2026, phased in over one to three bill periods, so it may still be appearing on bills. Cord Cutters News reported a $10 increase on Spectrum legacy internet plans in mid-2026."),
                ("A price guarantee does not cover everything", "Price locks cover the base plan rate. Xfinity says taxes, fees and equipment charges may change during and after a promotion or minimum-term agreement."),
                ("Equipment or Wi-Fi fees started", "A modem, gateway, router or Wi-Fi pod is billed monthly by some providers. Spectrum bills its Wi-Fi router separately, reported at $5 to $10."),
                ("TV fees changed", "Broadcast TV and regional sports fees sit outside the package price on many TV plans and can change."),
@@ -655,7 +655,7 @@ def build_guides(save):
                                            ("HighSpeedInternet.com: what you actually pay for Xfinity", "https://highspeedinternet.com/resources/xfinity-real-costs"),
                                            ("Xfinity: data usage and overage", "https://www.xfinity.com/support/internet/data-usage-exceed-usage")], "November 27, 2026"))
     p = "/guides/why-internet-bill-went-up"
-    save(p, page(p, "Why Did My Internet Bill Go Up? 9 Reasons and What to Say When You Call", "Why your internet bill went up $10, $15 or more: nine common reasons, how to find yours in 5 minutes, and a call script for Xfinity, Spectrum and AT&T. Checked November 27, 2026.",
+    save(p, page(p, "Why Did My Internet Bill Go Up? 9 Reasons to Check", "Internet bill up $10, $15 or more? Nine common reasons, a 5-minute way to find yours, and what to do next. Checked November 27, 2026.",
          "Why did my internet bill go up?", "Nine common reasons, and a 5-minute way to find yours.", body,
          faqs([("Why did my internet bill go up for no reason?", "There is almost always a reason on the bill: an ended promotion, a rate increase, a new fee or a lost discount. Comparing the last two bills line by line shows it."),
                ("Can my provider raise my price during a contract?", "A promotional rate or minimum-term agreement may protect the service price, but taxes, fees and equipment charges can still change. Read the terms of your agreement."),
