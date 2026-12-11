@@ -1,4 +1,5 @@
 # SEO run log (newest first)
+- 2026-12-11 WRITE 2026-12-11: hold (publishing hold to 2026-12-13, see SITE.md), no pages published, no queue changes, no fact-check run, daily GSC check skipped under hold.
 - 2026-12-10 WRITE #2 2026-12-10: hold (publishing hold to 2026-12-13, see SITE.md), no pages published, no queue changes, no fact-check run, daily GSC check skipped (done by the 2:37 PM run).
 - 2026-12-10 IMPROVE 2026-12-10: 0 pages: only eligible item was queue 266 (/save/lower-xfinity-bill: add $100/mo overage cap and a TV-plan source), but WebFetch on xfinity.com (data-usage-exceed-usage, pricechanges) returned PROVENANCE_REQUIRED, so the figures could not be re-verified and nothing was changed (no unverified facts). Other billing pages: changed within 7 days or queue 'not before' 12-12..14 (hold to 12-13). No text changed, so no fact-check run; GSC/KV not needed. Retry 266 when xfinity.com is readable.
 - 2026-12-10 WRITE 2026-12-10: hold (publishing hold to 2026-12-13, see SITE.md), no pages published, no queue changes, no fact-check run, daily GSC check skipped under hold.
