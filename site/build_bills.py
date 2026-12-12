@@ -19,16 +19,16 @@ PHONE_TEL = "+18884915666"
 # ways to lower the bill, and sources. Fee row = (charge, typical amount, can you avoid it?, note)
 B = {
  "xfinity": dict(
-  title='Xfinity Bill So High? Promo Cliffs, Gateway Rental and TV Fees Line by Line',
-  desc='Where an Xfinity bill gets padded: the 12-month promo ending (reviewers report +$20 to $55), gateway rental, Broadcast TV and Regional Sports fees. A fee table and checks. Checked November 28, 2026.',
+  title='Why Is My Xfinity Bill So High? Promo, Gateway, TV Fees',
+  desc='Why an Xfinity bill can climb: a promo rate ending, gateway rental, and Broadcast TV and Regional Sports fees. A line-by-line fee table and what to check first.',
   lead='Xfinity bills are mostly a story of promotions ending and TV fees that sit outside promo pricing.',
   intro='Xfinity\'s price guarantees cover the base internet rate only, so the lines to inspect are the ones outside it: equipment (on plans that charge for it), Broadcast TV, Regional Sports and taxes. If the jump just happened, start with <a href="/bills/xfinity-bill-went-up">why your Xfinity bill went up</a>, then use the <a href="/save/xfinity-retention-department">Xfinity retention call script</a>.',
-  short="Most Xfinity bills rise for three reasons: a promotional rate ending, equipment rental, and TV fees (Broadcast TV and Regional Sports) that are not covered by promotional pricing.",
+  short="Common reasons an Xfinity bill rises include a promotional rate ending, equipment rental, and TV fees (Broadcast TV and Regional Sports) that are not covered by promotional pricing.",
   after=("Xfinity sells many plans with a 12-month promotional rate, and some newer plans with a 1-year or 5-year price guarantee. "
          "When a 12-month promo ends, reviewers report the bill can rise by roughly $20 to $55 a month. "
          "A price guarantee locks the base internet rate only: taxes, regulatory fees and equipment rental are not covered and can still go up."),
-  fees=[("Promotional rate ending", "Often +$20 to $55/mo", "Partly", "Ask for a new promotion or a guaranteed-price plan before the promo ends."),
-        ("Equipment (gateway) rental", "Separate or included, depends on plan", "Often", "Some plans include the gateway. Otherwise a compatible modem you own removes the rental line."),
+  fees=[("Promotional rate ending", "Reported +$20 to $55/mo", "Partly", "Ask for a new promotion or a guaranteed-price plan before the promo ends."),
+        ("Equipment (gateway) rental", "Separate or included, depends on plan", "Depends on plan", "Some plans include the gateway. Otherwise a compatible modem you own removes the rental line."),
         ("Broadcast TV Fee (TV customers)", "Varies by market", "Only by changing TV service", "Not government-mandated. Excluded from promo and contract pricing and can rise during a promotion, with notice."),
         ("Regional Sports Network Fee (TV)", "Varies by package", "Only by changing TV package", "Also excluded from promo pricing. Xfinity's newer 2026 TV packages fold these fees into one price."),
         ("Taxes and regulatory recovery fees", "Varies by area", "No", "Never covered by a price guarantee.")],
@@ -40,15 +40,15 @@ B = {
        ("Xfinity: price changes and TV fees", "https://www.xfinity.com/pricechanges/"),
        ("HighSpeedInternet.com: what you actually pay for Xfinity (Jan 2026)", "https://highspeedinternet.com/resources/xfinity-real-costs")]),
  "spectrum": dict(
-  title='Spectrum Bill Higher Than Expected? Advanced WiFi, Legacy Plans and the Promo End',
-  desc='Why a Spectrum internet bill climbs: the promo ending (reported +$20 to $35), Advanced WiFi billed on some plans, and a reported $10 increase on legacy plans in 2026. Checked November 28, 2026.',
+  title='Why Is My Spectrum Bill So High? Promo, WiFi, Legacy Plan',
+  desc='Why a Spectrum internet bill can climb: a promo rate ending, Advanced WiFi billed on some plans, and a reported 2026 increase on legacy plans. What to check.',
   lead='Three Spectrum-specific suspects: the end of the promotional rate, Advanced WiFi and an older legacy plan.',
   intro='Spectrum has no data caps on internet, so overage is not the cause. Check for an older plan name on your bill and an Advanced WiFi line first. For the sudden-jump version of this question see <a href="/bills/spectrum-bill-went-up">why your Spectrum bill went up</a> and the <a href="/save/spectrum-retention-department">Spectrum retention call script</a>.',
-  short="Spectrum bills usually jump when the 12-month promotion ends, when Advanced WiFi is billed separately, and on TV accounts through the Broadcast TV surcharge. Spectrum internet has no data caps.",
-  after=("Spectrum promotional prices typically last 12 months (some bundles 24). Reviewers report the smallest plan rises by about $20 a month afterwards and most other plans by about $35. "
-         "Separately, Spectrum added a $10 monthly increase on many legacy internet plans in 2026, so older plans can rise even without a promo ending."),
+  short="A Spectrum bill can jump when the 12-month promotion ends, when Advanced WiFi is billed separately, and on TV accounts through the Broadcast TV surcharge. Spectrum internet has no data caps.",
+  after=("Reviewers describe Spectrum promotional prices as lasting 12 months (some bundles 24) and report the smallest plan rises by about $20 a month afterwards and most other plans by about $35. "
+         "Separately, Cord Cutters News reported a $10 monthly increase on legacy Spectrum internet plans in 2026, so older plans can rise even without a promo ending."),
   fees=[("Promotional rate ending", "About +$20 to $35/mo", "Partly", "Ask retention for a current offer before the promo ends."),
-        ("Advanced WiFi (router)", "Billed monthly on some plans", "Yes on most plans", "The modem is included. Using your own Wi-Fi router can remove this line; some faster tiers include it."),
+        ("Advanced WiFi (router)", "Billed monthly on some plans", "On some plans", "The modem is included. Using your own Wi-Fi router can remove this line; some faster tiers include it."),
         ("Legacy plan increase (2026)", "+$10/mo reported on legacy plans", "By moving to a current plan", "Older plan names on your bill are a sign you may be paying legacy rates."),
         ("Broadcast TV surcharge (TV customers)", "Varies by market", "Only by changing TV service", "Excluded from promotional pricing."),
         ("Activation / installation", "One-time", "Sometimes", "Self-install is cheaper than a technician visit.")],
