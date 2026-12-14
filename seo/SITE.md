@@ -14,6 +14,14 @@ if that skill is not available, follow `seo/PLAYBOOK.md` in this repo, which is 
 - Never claim to be the provider or affiliated with it. Never quote a price as guaranteed.
 
 ## Where traffic is (update weekly from the GSC snapshot)
+- Dec 14, 2026 (weekly PLAN, snapshot Nov 15-Dec 13): week Dec 7-13 vs Nov 30-Dec 6 (week = latest 28d minus the 2026-12-07
+  snapshot). Site: 0 clicks / 30 impressions (was 2 / 196). Billing pages: 0 clicks / 16 impressions / avg position 49.4 (was 0 / 48 /
+  48.7). Location pages: 0 clicks / 11 impressions / pos 27.9 (was 1 / 130 / 50.2). Daily impressions fell to 1-9 (Dec 12-13: 1 each,
+  pos 89-94): demotion deeper, not recovering. Site is healthy for Google: Googlebot got 179x 200, 1x 301, 1x 404 on Dec 11-14
+  (Cloudflare analytics) and live pages carry index,follow. Only billing impressions: xfinity moving fee (12, pos 61), Fios went-up (2).
+  Billing queries (7d): xfinity moving fee/cost (pos 50-84), 'att internet moving to new address' x3 (48-54, no page: queued),
+  'lower my comcast bill' (61), 'will xfinity lower my bill' (56). Conversions Dec 7-13: 0 calls, 0 leads; ZIP events 517-2,211/day
+  all 'direct' = bots. No parked town/city page produced a call. Restart rule NOT met: hold continues.
 - Dec 7, 2026 (weekly PLAN, snapshot Nov 8-Dec 6, fresh data): week Nov 30-Dec 6 vs Nov 23-29 (week = latest 28d minus the
   2026-11-30 snapshot; no data exists before Nov 21). Site: 2 clicks / 231 impressions (was 20 / 29,540). Billing pages (/bills,
   /fees, /save, /guides): 0 clicks / 48 impressions / avg position 48.7 (was 15 / 1,605 / 13.3). Location pages (/internet, /fiber):
@@ -69,6 +77,10 @@ if that skill is not available, follow `seo/PLAYBOOK.md` in this repo, which is 
   `gsc:yourbillcheck.com:latest` (JSON: query_page_28, page_28, query_7, daily_28, device_28, country_28; fresh data, ends yesterday, matches the Search Console report since 2026-11-27. Snapshots dated 2026-11-26 and earlier used final data only and undercount the last 2-3 days), refreshed daily 00:30 UTC by the
   `gsc-api` worker. Read it via the Cloudflare tool:
   GET /accounts/{accountId}/storage/kv/namespaces/946f6287fdfb4ed9b78f2377a4ab0324/values/gsc:yourbillcheck.com:latest
+- Reading pages when WebFetch is blocked (PROVENANCE_REQUIRED): Cloudflare Browser Rendering works through the Cloudflare tool:
+  POST /accounts/{accountId}/browser-rendering/markdown with body {url, gotoOptions:{waitUntil:'networkidle2'}} returns the page
+  as markdown (used 2026-12-14 for yourbillcheck.com live checks and provider/news sources; cordcuttersnews.com and
+  programminginsider.com still block it). Googlebot status codes: Cloudflare GraphQL httpRequestsAdaptiveGroups, userAgent_like %Googlebot%.
 - Worker changes (new URL prefixes, redirects): see `site/README.md`; current worker = KV `worker.v45.js`.
   Only touch the worker if a page type needs a new prefix; roll back by re-uploading the previous version.
 

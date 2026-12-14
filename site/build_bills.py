@@ -30,13 +30,14 @@ B = {
   fees=[("Promotional rate ending", "Reported +$20 to $55/mo", "Partly", "Ask for a new promotion or a guaranteed-price plan before the promo ends."),
         ("Equipment (gateway) rental", "Separate or included, depends on plan", "Depends on plan", "Some plans include the gateway. Otherwise a compatible modem you own removes the rental line."),
         ("Broadcast TV Fee (TV customers)", "Varies by market", "Only by changing TV service", "Not government-mandated. Excluded from promo and contract pricing and can rise during a promotion, with notice."),
-        ("Regional Sports Network Fee (TV)", "Varies by package", "Only by changing TV package", "Also excluded from promo pricing. Xfinity's newer 2026 TV packages fold these fees into one price."),
+        ("Regional Sports Network Fee (TV)", "Varies by package", "Only by changing TV package", "Also excluded from promo pricing. Xfinity's national TV plans, announced December 10, 2025, include major fees in one price."),
         ("Taxes and regulatory recovery fees", "Varies by area", "No", "Never covered by a price guarantee.")],
   tips=["Find your promo or guarantee end date in the Xfinity app or on your bill, and set a reminder 30 to 60 days before it.",
-        "If you have legacy TV with separate Broadcast TV and Regional Sports fees, ask whether one of the 2026 all-inclusive TV packages costs less in total.",
+        "If you have legacy TV with separate Broadcast TV and Regional Sports fees, ask whether one of Xfinity's all-in-price TV plans (announced December 2025) costs less in total.",
         "Check whether your plan already includes the gateway before paying rental, or use a compatible modem you own.",
         "Compare the current new-customer price in your ZIP with what you pay, and quote it when you call."],
   src=[("Xfinity: most common taxes, fees and surcharges", "https://www.xfinity.com/support/articles/most-common-taxes-fees-surcharges-on-your-bill"),
+       ("Comcast press release: Xfinity national video plans (Dec 10, 2025)", "https://www.nasdaq.com/press-release/comcasts-xfinity-launches-national-video-plans-best-entertainment-experience-one"),
        ("Xfinity: price changes and TV fees", "https://www.xfinity.com/pricechanges/"),
        ("HighSpeedInternet.com: what you actually pay for Xfinity (Jan 2026)", "https://highspeedinternet.com/resources/xfinity-real-costs")]),
  "spectrum": dict(
@@ -44,11 +45,11 @@ B = {
   desc='Why a Spectrum internet bill can climb: a promo rate ending, Advanced WiFi billed on some plans, and a reported 2026 increase on legacy plans. What to check.',
   lead='Three Spectrum-specific suspects: the end of the promotional rate, Advanced WiFi and an older legacy plan.',
   intro='Spectrum has no data caps on internet, so overage is not the cause. Check for an older plan name on your bill and an Advanced WiFi line first. For the sudden-jump version of this question see <a href="/bills/spectrum-bill-went-up">why your Spectrum bill went up</a> and the <a href="/save/spectrum-retention-department">Spectrum retention call script</a>.',
-  short="A Spectrum bill can jump when the 12-month promotion ends, when Advanced WiFi is billed separately, and on TV accounts through the Broadcast TV surcharge. Spectrum internet has no data caps.",
+  short="A Spectrum bill can jump when the 12-month promotion ends, when Advanced WiFi is billed separately, and on TV accounts through the Broadcast TV surcharge.",
   after=("Reviewers describe Spectrum promotional prices as lasting 12 months (some bundles 24) and report the smallest plan rises by about $20 a month afterwards and most other plans by about $35. "
          "Separately, Cord Cutters News reported a $10 monthly increase on legacy Spectrum internet plans in 2026, so older plans can rise even without a promo ending."),
   fees=[("Promotional rate ending", "About +$20 to $35/mo", "Partly", "Ask retention for a current offer before the promo ends."),
-        ("Advanced WiFi (router)", "Billed monthly on some plans", "On some plans", "The modem is included. Using your own Wi-Fi router can remove this line; some faster tiers include it."),
+        ("Advanced WiFi (router)", "Reported as billed monthly on some plans", "On some plans", "The modem is included. Using your own Wi-Fi router can remove this line; some faster tiers include it."),
         ("Legacy plan increase (2026)", "+$10/mo reported on legacy plans", "By moving to a current plan", "Older plan names on your bill are a sign you may be paying legacy rates."),
         ("Broadcast TV surcharge (TV customers)", "Varies by market", "Only by changing TV service", "Excluded from promotional pricing."),
         ("Activation / installation", "One-time", "Sometimes", "Self-install is cheaper than a technician visit.")],
@@ -58,7 +59,7 @@ B = {
         "If you have Spectrum Mobile or could use it, ask what bundle discount applies to your internet line."],
   src=[("HighSpeedInternet.com: Spectrum cost after one year (Apr 2026)", "https://highspeedinternet.com/resources/spectrum-cost-after-one-year"),
        ("Cord Cutters News: Spectrum $10 internet price increase", "https://cordcuttersnews.com/?p=248449"),
-       ("CableTV.com: hidden costs of Spectrum", "https://www.cabletv.com/spectrum/hidden-costs")]),
+       ]),
  "att": dict(
   title='Why Is My AT&T Bill So High? $5 Increases and Add-Ons',
   desc="AT&T's listed $5 internet increases (Aug 16, Sep 28, Dec 1, 2026, by plan and start date), optional add-ons that inflate a bill, and what to compare.",
@@ -147,20 +148,19 @@ B = {
   lead='For Cox the main suspects are a price lock or promotion that ended and the Panoramic Wifi gateway being billed monthly.',
   intro='Charter closed its Cox purchase on August 20, 2026, so check which brand name appears on your bill. The charges below are the ones Cox and reviewers describe. For a recent jump see <a href="/bills/cox-bill-went-up">why your Cox bill went up</a> and <a href="/guides/how-to-cancel-cox">how to cancel Cox</a>.',
   short="Cox bills usually rise when a 12- or 24-month price lock ends and when the Panoramic Wifi gateway starts being billed. Cox's own page still lists a 1.25 TB monthly data allowance.",
-  after=("Many Cox plans carry a price lock of up to 24 months, and Cox has offered new customers Panoramic Wifi free for 24 months as a limited-time offer. After that, the plan moves to the standard rate and the gateway is billed monthly (Cox lists $13 a month; Allconnect reported the same in February 2025). "
-         "Cox's own Panoramic Wifi page still says all Cox Internet plans include 1.25 TB of data a month, with unlimited or 500 GB extra data sold as add-ons; a November 2026 report (Programming Insider) says current plans include unlimited data as of September 16, 2026, while older plans may still be capped, so check your bill for any overage line."),
-  fees=[("Price lock ending", "Varies by plan", "Partly", "Ask for a loyalty offer; Cox publishes loyalty offers for existing customers."),
-        ("Panoramic Wifi gateway rental", "$13/mo (Cox)", "Yes, with your own equipment", "Cox does not sell the Panoramic gateway (reported); a compatible modem and router you own avoids the rental."),
+  after=("Many Cox plans carry a price lock of up to 24 months, and Cox has offered new customers Panoramic Wifi free for 24 months as a limited-time offer. After that, the plan moves to the standard rate and the gateway is billed monthly (Cox values its 24-month free offer at $360, about $15 a month; Allconnect reported $13 a month in February 2025). "
+         "Cox's own data usage page still says all Cox Internet plans include 1.25 TB of data a month, with unlimited or 500 GB extra data sold as add-ons; a November 2026 report (Programming Insider) says current plans include unlimited data as of September 16, 2026, while older plans may still be capped, so check your bill for any overage line."),
+  fees=[("Price lock ending", "Varies by plan", "Partly", "Ask the retention team for an existing-customer offer; Cox's old loyalty-offers page now redirects to Spectrum plans."),
+        ("Panoramic Wifi gateway rental", "About $15/mo (Cox's $360 value over 24 months); $13/mo reported by Allconnect (Feb 2025)", "Yes, with your own equipment", "Cox does not sell the Panoramic gateway (reported); a compatible modem and router you own avoids the rental."),
         ("Data overage or extra-data add-on", "$10 per 50 GB over 1.25 TB, max $100/mo, or a paid Unlimited / 500 GB add-on (Cox)", "Yes", "A November 2026 report says current plans include unlimited data from Sept 16, 2026; older plans may still be capped. Check your bill."),
         ("TV broadcast and sports surcharges", "Varies", "Only by changing TV service", "Apply to TV customers.")],
-  tips=["Sign in at Cox and look at the loyalty offers page for deals shown only to existing customers.",
+  tips=["Sign in to your account (Cox is now branded Spectrum) and ask the retention team which existing-customer offers apply.",
         "If you rent Panoramic Wifi after the promo, compare 12 months of rental with the cost of your own modem.",
         "Look for a data overage line on recent bills; if it appears, ask whether an unlimited plan costs less in total.",
         "Quote the new-customer price in your ZIP when you ask for a better rate."],
-  src=[("Cox: loyalty offers for existing customers", "https://cox.com/residential/special-offers/loyalty-my-speed.html"),
-       ("HighSpeedInternet.com: Cox internet review (data cap and overage)", "https://highspeedinternet.com/providers/cox/internet"),
-       ("Cox: about Panoramic Wifi (1.25 TB data allowance, $10 per 50 GB)", "https://cox.com/residential/internet/learn/about-panoramic-wifi.html"),
-       ("Cox: Panoramic Wifi ($13/mo rental)", "https://cox.com/residential/internet/panoramic-wifi.html"),
+  src=[("HighSpeedInternet.com: Cox internet review", "https://highspeedinternet.com/providers/cox/internet"),
+       ("Cox: data usage (1.25 TB allowance, $10 per 50 GB, $100 max)", "https://www.cox.com/residential/internet/learn/data-usage.html"),
+       ("Cox: Panoramic Wifi (24 months free, $360 value)", "https://cox.com/residential/internet/panoramic-wifi.html"),
        ("Allconnect: Cox Panoramic Wifi ($13/mo rental, Feb 2025)", "https://www.allconnect.com/providers/cox-communications/panoramic-wifi"),
        ("Programming Insider: what changed when Cox became Spectrum (data caps)", "https://programminginsider.com/what-changed-when-cox-internet-became-spectrum/")]),
  "optimum": dict(
@@ -245,6 +245,8 @@ CHECKLIST = ["Find the date your promotion or price guarantee ends.",
              "Turn on Auto Pay and paperless billing if they lower your price.",
              "Call retention with a specific price in mind, or switch if another provider serves your address for less."]
 
+def art(n): return "an" if n[:1].upper() in "AEIOUX" else "a"
+
 def cl_html():
     return '<ol class="steps">' + "".join(f"<li>{esc(x)}</li>" for x in CHECKLIST) + "</ol>"
 
@@ -270,7 +272,7 @@ def build(P, page_unused, save):
         body = (author.box(CHECKED) + f'<div class="call tip"><b>Short answer:</b> {esc(d["short"])}</div>'
                 + (f"<p>{d['intro']}</p>" if d.get("intro") else "") + f"<h2>What happens to your {esc(n)} bill after the promotion</h2><p>{esc(d['after'])}</p>"
                 + (f"<p>For comparison, {esc(n)}'s typical new-customer starting price we track is <b>{esc(price)}</b> (November 2026). If you pay a lot more for similar speed, you are probably on post-promotion pricing or paying add-ons.</p>" if price else "")
-                + f"<h2>Charges that make a {esc(n)} bill higher</h2>" + fees_table(d["fees"])
+                + f"<h2>Charges that make {art(n)} {esc(n)} bill higher</h2>" + fees_table(d["fees"])
                 + f"<h2>How to lower your {esc(n)} bill</h2><ol class=\"steps\">" + "".join(f"<li>{esc(t)}</li>" for t in d["tips"]) + "</ol>"
                 + "<h2>Before you call: 6-point bill check</h2>" + cl_html()
                 + f"<h2>Asking {esc(n)} for a better rate</h2>" + SCRIPT
@@ -278,7 +280,7 @@ def build(P, page_unused, save):
                 + call_cta(n) + src_html(d["src"]))
         faq = [(f"Why did my {n} bill go up?", d["short"]),
                (f"Can I get {n} to lower my bill?", f"Often, yes. Call {n}, ask for the retention or loyalty team, and quote the price new customers get in your area. If they will not match it, compare other providers at your address."),
-               (f"Does a {n} price guarantee cover everything?", "No. Price guarantees and price locks cover the base plan rate. Taxes, regulatory fees and equipment charges are usually excluded and can still rise."),
+               (f"Does {art(n)} {n} price guarantee cover everything?", "No. Price guarantees and price locks cover the base plan rate. Taxes, regulatory fees and equipment charges are usually excluded and can still rise."),
                ("Is it worth buying my own modem?", "If your plan charges a monthly equipment rental, a compatible modem you own usually pays for itself within a year. Check your provider's approved device list first.")]
         title = d.get("title") or f"Why Is My {n} Bill So High? Fees, Price Increases and How to Lower It"
         desc = d.get("desc") or f"Why {n} bills go up: promo endings, equipment and TV fees, and 2026 price changes, with a fee table, a call script and sources. Checked {CHECKED}."

@@ -214,7 +214,7 @@ WENT = {
         ("The Desk: Spectrum price adjustment, July 2024", "https://thedesk.net/2024/06/spectrum-tv-internet-fee-increase-july-2024/"),
         ("WhistleOut: Spectrum Internet 500 Mbps (introductory rates, Wi-Fi)", "https://www.whistleout.com/Internet/Providers/Charter-Spectrum/Fiber/Spectrum-Internet-500Mbps")]),
  "att": dict(slug="att-bill-went-up", name="AT&T", kw="at&t internet bill went up", save="/save/lower-att-internet-bill", bill="/bills/att",
-   short="A $5 jump on an AT&T internet bill may match one of AT&T's dated increases: August 16, 2026 for AT&T Fiber and AT&T Internet plans activated June 9, 2024 to July 19, 2025, September 28, 2026 for Internet Air plans activated before October 2025, or December 1, 2026 for most AT&T Internet plans activated before June 2024. Plans activated outside those windows are not covered by these dates.",
+   short="A $5 jump on an AT&T internet bill may match one of AT&T's dated increases: August 16, 2026 for AT&T Fiber and AT&T Internet plans activated June 9, 2024 to July 19, 2025, September 28, 2026 for Internet Air plans activated before October 2025, or December 1, 2026 for most AT&T Internet plans activated before June 2024. Plans activated outside those windows are not covered by these dates. An earlier $5 rise from December 1, 2025 was reported by Android Authority.",
    title="AT&T Bill Went Up $5? Which 2026 Increase Hit Your Plan", desc="AT&T lists $5 internet increases dated Aug 16, Sep 28 and Dec 1, 2026, by plan type and start date. Match yours, then decide whether to stay or compare.", lead="The 2026 AT&T increases below are tied to plan type and activation date, so the fastest check is your plan name and start date.",
    rows=[("December 1, 2025", "A $5 monthly increase on home internet plans. Customers who joined within the past year and Access from AT&T customers were reported as not affected.", "Home internet customers", "Reported (Android Authority, Oct 2025)"),
          ("June 7, 2026", "New fiber plan tiers launched. Reported: the 300 Mbps entry plan at $50 a month, or $35 with a wireless bundle, and 1 Gig at $80 alone or $60 with wireless, after AutoPay discounts. The 5 Gig plan fell from $140 to $125.", "New and switching customers", "Reported (Android Authority, HighSpeedInternet.com)"),
@@ -549,15 +549,16 @@ SAVE = {
    short="To lower an Xfinity bill, check your promotion end date, ask for a current plan with a price guarantee, turn on paperless billing plus bank Auto Pay to save $10 a month, drop legacy TV fees, and use your own modem. If Xfinity will not move, compare other providers at your address.",
    asks=[("Move me to a current plan with a price guarantee", "Xfinity lists its 5-year price guarantee for new Xfinity Internet customers, so ask whether your account can move to it. It locks the base monthly rate, which includes the Xfinity Gateway and unlimited data, for 60 months; taxes, fees and installation charges are not covered."),
          ("Apply the Auto Pay and paperless credit", "Xfinity says internet customers save $10 a month with paperless billing and automatic payments from a bank account."),
-         ("Price an all-inclusive TV package", "Xfinity's all-in TV plans, launched around the start of 2026, are reported to include major fees in one price. Ask whether that costs less than your legacy package plus its separate fee lines."),
+         ("Price an all-inclusive TV package", "Xfinity announced its national video plans on December 10, 2025 with one all-in price that includes major fees, and $10 a month off when bundled with Xfinity Internet. Ask whether that costs less than your legacy package plus its separate fee lines."),
          ("Remove equipment rental", "If you rent a gateway, a compatible modem you own removes that line. Check your plan: some include the gateway."),
-         ("Move me off a data allowance", "Legacy plans can have a 1.2 TB allowance with $10 per 50 GB overage. Ask for a current plan with unlimited data."),
+         ("Move me off a data allowance", "Legacy plans can have a 1.2 TB allowance. Xfinity says that after one courtesy month in 12 months, overage is $10 for each 50 GB, up to $100 a month. Ask for a current plan with unlimited data."),
          ("Ask about bundled mobile offers", "Xfinity has run offers with mobile lines included with internet. Ask what is available now, and what the price is when the offer ends.")],
    alt="If Xfinity will not match what new customers pay, check which fiber and 5G home internet providers report service at your ZIP code. Check each provider's equipment and fee lines, not only the monthly price.",
    src=[("Xfinity: price changes", "https://www.xfinity.com/pricechanges/"),
         ("Xfinity: data usage and overage", "https://www.xfinity.com/support/internet/data-usage-exceed-usage"),
         ("HighSpeedInternet.com: what you actually pay for Xfinity (Jan 2026)", "https://highspeedinternet.com/resources/xfinity-real-costs"),
-        ("FindCheapBroadband: Xfinity 5-year price guarantee", "https://findcheapbroadband.com/blog/xfinity-internet-price-increase-2026/")]),
+        ("FindCheapBroadband: Xfinity 5-year price guarantee", "https://findcheapbroadband.com/blog/xfinity-internet-price-increase-2026/"),
+        ("Comcast press release: Xfinity national video plans (Dec 10, 2025)", "https://www.nasdaq.com/press-release/comcasts-xfinity-launches-national-video-plans-best-entertainment-experience-one")]),
  "spectrum": dict(slug="lower-spectrum-bill", name="Spectrum", went="/bills/spectrum-bill-went-up", bill="/bills/spectrum", ret="/save/spectrum-retention-department",
    title="Lower Your Spectrum Bill: Legacy Plan, Wi-Fi Fee, Price Lock",
    desc="Spectrum bill too high? Reported ways to lower it: legacy vs current plan, router Wi-Fi fee, price-lock terms, and when comparing may help more than calling.",
@@ -634,7 +635,7 @@ def build_guides(save):
     reasons = [("Your promotion ended", "Most internet plans start at a discounted price for 12 or 24 months. When it ends the plan moves to the standard rate. Xfinity reviewers report a rise of about $20 to $55 a month."),
                ("Your provider raised prices", "Providers raise rates on existing customers, often on older plans. AT&T raised Fiber and Internet prices $5 on August 16, 2026 for plans activated June 2024 to July 2025. It also says most AT&T Internet plans activated before June 2024 rise $5 starting December 1, 2026, phased in over one to three bill periods, so it may still be appearing on bills. Cord Cutters News reported a $10 increase on Spectrum legacy internet plans in mid-2026."),
                ("A price guarantee does not cover everything", "Price locks cover the base plan rate. Xfinity says taxes, fees and equipment charges may change during and after a promotion or minimum-term agreement."),
-               ("Equipment or Wi-Fi fees started", "A modem, gateway, router or Wi-Fi pod is billed monthly by some providers. Spectrum bills its Wi-Fi router separately, reported at $5 to $10."),
+               ("Equipment or Wi-Fi fees started", "A modem, gateway, router or Wi-Fi pod is billed monthly by some providers. Spectrum bills its Wi-Fi router separately on some plans; check your bill for the amount."),
                ("TV fees changed", "Broadcast TV and regional sports fees sit outside the package price on many TV plans and can change."),
                ("You lost a discount", "Auto Pay, paperless and bundle discounts disappear when you stop using the qualifying service. Xfinity offers $10 a month for paperless billing plus bank Auto Pay."),
                ("You went over a data cap", "Xfinity legacy plans charge $10 per 50 GB over 1.2 TB, up to $100 a month. Most large providers now offer unlimited data."),
@@ -740,8 +741,8 @@ def build_guides(save):
                 "If the answer is no, compare other providers. Count the price after their promotion too."])
             + "<h2>How much more will I pay when my promo ends?</h2>" + tbl(["Provider", "What is reported", "Source"], [
                 ("Xfinity", "About $20 to $55 a month more when a 12-month promotion ends.", "Reported (HighSpeedInternet.com)"),
-                ("Frontier", "Prices rise when a 3 to 5 year price lock ends, and the lock is lost if you change plans.", "Reported (HighSpeedInternet.com)"),
-                ("Cox", "About $10 to $20 a month more after a two-year promotion.", "Reported (HighSpeedInternet.com)"),
+                ("Frontier", "Prices rise when the price lock ends: 3 years on Fiber 200, 4 on Fiber 500, 5 on Fiber 1 Gig. The lock does not cover equipment fees and is lost if you change your plan.", "Reported (HighSpeedInternet.com)"),
+                ("Cox", "About $10 to $20 a month more after a two-year price lock.", "Reported (Reviews.org)"),
                 ("Any provider", "A bundle or Auto Pay credit ends if you drop the qualifying service, and the bill rises by that amount.", "General")])
             + '<p class="note">Amounts vary by plan and area. Your promotion end date and standard rate are on your bill or in the provider app.</p>'
             + '<p><b>You may not need to switch.</b> If the standard rate is acceptable, or one call gets it close to your old price, staying put is a fine result.</p>'
@@ -751,9 +752,10 @@ def build_guides(save):
             + '<p>Bill already higher? Why it went up: <a href="/bills/xfinity-bill-went-up">Xfinity</a> · <a href="/bills/spectrum-bill-went-up">Spectrum</a> · <a href="/bills/cox-bill-went-up">Cox</a> · <a href="/bills/frontier-bill-went-up">Frontier</a> · <a href="/bills/centurylink-bill-went-up">CenturyLink</a> · <a href="/guides/why-internet-bill-went-up">all providers</a></p>'
             + BB.call_cta("internet") + src([("Xfinity: price changes", "https://www.xfinity.com/pricechanges/"), ("HighSpeedInternet.com: what you actually pay for Xfinity", "https://highspeedinternet.com/resources/xfinity-real-costs"),
                                            ("HighSpeedInternet.com: how much will Xfinity cost after a year", "https://www.highspeedinternet.com/resources/xfinity-cost-after-one-year"),
-                                           ("WhistleOut: Spectrum Internet 500 Mbps (introductory rates)", "https://www.whistleout.com/Internet/Providers/Charter-Spectrum/Fiber/Spectrum-Internet-500Mbps")]))
+                                           ("HighSpeedInternet.com: what you actually pay for Frontier", "https://www.highspeedinternet.com/resources/frontier-real-costs"),
+                                           ("Reviews.org: Cox hidden costs", "https://www.reviews.org/internet-service/cox-hidden-costs/")]))
     p = "/guides/internet-promo-ended"
-    save(p, page(p, "Internet Promo Ended? How Much More You'll Pay (2026)", "Internet promo ended? Reported rises: Xfinity $20 to $55, Cox $10 to $20 or more a month, when Frontier price locks end, and what bundle credits cover.",
+    save(p, page(p, "Internet Promo Ended? How Much More You'll Pay (2026)", "Internet promo ended? Reported rises: Xfinity $20 to $55, Cox $10 to $20 a month, when Frontier price locks end, and what bundle credits cover.",
          "What to do when your internet promo ends", "Why the price jumps, and what to do before and after.", body,
          faqs([("How much more will I pay when my internet promo ends?", "Reviewers report about $20 to $55 a month more for Xfinity. Frontier price locks run 3 to 5 years and Cox adds about $10 to $20 after two years, as reported. Other providers vary, so check the standard rate on your bill."),
                ("Do bundle credits end when my promo ends?", "A bundle or Auto Pay credit ends if you stop using the qualifying service. Check your bill for the credit line and its end date."),
