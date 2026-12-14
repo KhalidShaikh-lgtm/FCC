@@ -314,8 +314,8 @@ WENT["xfinity"].update(
 )
 WENT["spectrum"].update(
  checked="November 27, 2026", date="2026-11-27",
- title="Spectrum Bill Up $10, $15 or $20? Find Out Why (2026)",
- desc="Spectrum bill up $10, $15 or $20? Match your plan name to the reported 2026 legacy-plan rise, an ended promo or a Wi-Fi fee, then compare providers.",
+ title="Spectrum Price Increase 2026: Bill Up $10, $15 or $20?",
+ desc="Did Spectrum raise prices in 2026? Legacy Flagship, Ultra and Gig rose $10. A $20+ jump usually means a promo ended; a $10 rise may be the Wi-Fi fee. Check.",
  lead="Start with your plan name: Flagship, Ultra or Gig may be hit by the reported legacy-plan increase, while a current plan name more likely points to an ended promotion or a Wi-Fi line.",
  extra_links=' · <a href="/save/spectrum-retention-department">Spectrum retention call script</a>',
  amounts_html=_amt(["If your bill rose by", "Most likely cause", "Source"], [
@@ -344,8 +344,11 @@ WENT["xfinity"]["src"] = WENT["xfinity"]["src"] + [("Cord Cutters News: Xfinity 
     ("CableTV.com: Xfinity hidden costs (Pro Gateway $15)", "https://www.cabletv.com/xfinity/hidden-costs"),
     ("PCWorld: threatening to cancel Comcast or Spectrum (July 2025)", "https://www.pcworld.com/article/2835433/got-comcast-or-spectrum-internet-nows-a-great-time-to-threaten-youll-cancel.html")]
 WENT["spectrum"]["faq"] = WENT["spectrum"]["faq"] + [("Does Spectrum raise prices every year?", "Recent years have each had an increase on some plans: about $3 to $4 in July 2024 (The Desk), $2 on older internet plans in June 2025 (Yahoo Finance) and $10 on legacy Flagship, Ultra and Gig plans in June to July 2026 (Cord Cutters News). We found no announced Spectrum increase for December 2026 or January 2027."),
+    ("How much does Spectrum go up after the first year?", "It depends on your offer. CableTV.com reports Spectrum price guarantees of one year for internet only, two years with a second service and three years with internet, TV and Mobile. HighSpeedInternet.com estimates Spectrum internet rises about $20 to $35 a month when the promotional price ends (third-party estimate, not Spectrum published rates). Your offer terms and bill notice show your exact rate."),
     ("Did Spectrum raise prices in 2026?", "Yes for legacy plans: Cord Cutters News reports a $10 monthly increase on legacy Flagship, Ultra and Gig internet plans in June to July 2026, and $4 on legacy TV Essentials. Current plans were not affected.")]
-WENT["spectrum"]["src"] = WENT["spectrum"]["src"] + [("Yahoo Finance: Spectrum price changes (2024, 2025 increases)", "https://finance.yahoo.com/news/spectrum-plans-3-major-changes-190300141.html"),
+WENT["spectrum"]["src"] = WENT["spectrum"]["src"] + [("CableTV.com: Spectrum multi-year price guarantee", "https://www.cabletv.com/spectrum/multi-year-price-guarantee"),
+    ("HighSpeedInternet.com: Spectrum cost after one year", "https://highspeedinternet.com/resources/spectrum-cost-after-one-year"),
+    ("Yahoo Finance: Spectrum price changes (2024, 2025 increases)", "https://finance.yahoo.com/news/spectrum-plans-3-major-changes-190300141.html"),
     ("HighSpeedInternet.com: what you actually pay for Spectrum", "https://highspeedinternet.com/resources/spectrum-real-costs"),
     ("CableTV.com: change or cancel Spectrum service", "https://www.cabletv.com/spectrum/change-or-cancel"),
     ("CableTV.com: Spectrum multi-year price guarantee", "https://www.cabletv.com/spectrum/multi-year-price-guarantee"),
@@ -695,7 +698,7 @@ def build_guides(save):
                                            ("ModemGuides: Starlink dynamic pricing (Nov 11, 2026)", "https://www.modemguides.com/blogs/modemguides-blog/starlink-dynamic-pricing"),
                                            ("TechSpot: Starlink expands surge-style pricing", "https://techspot.com/news/114484-starlink-expands-surge-style-pricing-nationwide-increases-up.html")], "December 1, 2026"))
     p = "/guides/internet-price-increases-2026"
-    save(p, page(p, "Internet Price Increases 2026: Xfinity, Spectrum, AT&T, Cox Amounts", "2026 internet price increases: Spectrum $10, AT&T $5 (Dec 1), Xfinity Dec 11 and Starlink up to 20% (both reported). Amounts and dates. Checked Dec 1, 2026.",
+    save(p, page(p, "Internet Price Increase 2026: Spectrum, AT&T, Xfinity, Cox", "2026 internet price increases: Spectrum $10, AT&T $5 (Dec 1), Xfinity Dec 11 and Starlink up to 20% (both reported). Amounts and dates. Checked Dec 1, 2026.",
          "Internet price increases in 2026", "A provider-by-provider tracker, with confirmed and reported changes labeled.", body,
          faqs([("Which internet provider raised prices the most in 2026?", "It depends on the plan. Spectrum's $10 on legacy plans is the largest confirmed monthly internet increase we found among the big providers. Starlink rate rises of 10% to 20% in some areas (reported) can be larger in dollars on its pricier plans."),
                ("Is Xfinity raising prices in December 2026?", "Xfinity says some prices will increase starting December 2026. A customer notice reported by Cord Cutters News lists TV package, Voice Premier and TV Box increases from December 11, 2026; internet plan prices are not on that list."),

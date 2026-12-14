@@ -203,7 +203,7 @@ B = {
        ("CenturyLink: switching to Quantum Fiber (unreturned equipment)", "https://www.centurylink.com/home/help/notices/move-to-quantum-fiber.html"),
        ("Utah PSC: CenturyLink voice feature increase notice, 2026", "https://pscdocs.utah.gov/telecom/26docs/26049P02/343967Att1CstmrNtc2-19-2026.pdf")]),
  "starlink": dict(
-  title='Starlink Bill Too High? Plan Prices, Kit Fee, Area Pricing',
+  title='Why Is My Starlink Bill So High? Plans, Kit Fee, Area Price',
   desc='Why a Starlink bill runs high: 2026 plan price changes, a $10 kit fee reported removed in July, and area-based pricing, plus ways to cut it.',
   lead='For Starlink, the bill depends on your tier, any kit rental fee and the pricing for your address.',
   intro='Starlink prices were reported to change several times in 2026. For the sequence of changes, see <a href="/bills/starlink-bill-went-up">why your Starlink bill went up</a>. Compare any wired or 5G home internet that reaches your address, since it may cost less; if nothing else does, moving down a tier may be the only real saving.',
