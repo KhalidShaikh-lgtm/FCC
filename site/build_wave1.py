@@ -289,8 +289,8 @@ def _script(n, steps_, outcome, route):
 WENT["att"].update(checked="December 1, 2026", date="2026-12-01")
 WENT["xfinity"].update(
  checked="December 1, 2026", date="2026-12-01",
- title="Xfinity Bill Went Up $10, $15 or $30? Why and What to Do (2026)",
- desc="Xfinity bill went up? What a $10, $15 or $30 jump usually means, the reported Dec 11, 2026 TV, voice and TV Box increases, and what to ask. Checked Dec 1, 2026.",
+ title="Comcast Xfinity Price Increase 2026: Why Your Bill Went Up",
+ desc="Comcast Xfinity price increase or a $10, $15, $30 jump? Causes, the reported Dec 11, 2026 TV, voice and TV Box increases, and what to ask. Checked Dec 1, 2026.",
  extra_links=' · <a href="/save/xfinity-retention-department">Xfinity retention call script</a> · <a href="/guides/how-to-cancel-xfinity">How to cancel Xfinity</a>',
  amounts_html=_amt(["If your bill rose by", "Most likely cause", "Source"], [
    ("<b>Any amount, from December 2026</b>", "Xfinity says \"some of our prices will increase\" starting in December 2026, without dollar amounts on its public page. Check the important information section of your bill after signing in.", "Xfinity"),
@@ -397,8 +397,8 @@ WENT["frontier"] = dict(slug="frontier-bill-went-up", name="Frontier", kw="why d
 # ---- 2026-11-27 IMPROVE run: Cox + Verizon Fios went-up pages (only claims already sourced on these pages)
 WENT["cox"].update(
  checked="November 27, 2026", date="2026-11-27",
- title="Why Did My Cox Bill Go Up? $5 Hike, Promo, Fees (2026)",
- desc="Why did my Cox bill go up? CompareInternet reports $5 on 500 Mbps and 1 Gig plans. See promo, Panoramic Wifi and data charges, then compare providers.",
+ title="Did Cox Raise Prices? Why Your Cox Bill Went Up (2026)",
+ desc="Did Cox raise prices? CompareInternet reported $5 on 500 Mbps and 1 Gig plans in early 2026. See promo, Wifi and data charges, then compare providers.",
  lead="CompareInternet reports a $5 rise on some Cox plans in 2026, but a bigger jump can trace to an ended promotion, an equipment line or data overage.",
  extra_links=' \u00b7 <a href="/guides/internet-promo-ended">When your promo ends</a> \u00b7 <a href="/guides/why-internet-bill-went-up">Why internet bills go up</a>',
  amounts_html=_amt(["If your bill rose by", "Most likely cause", "Source"], [
@@ -418,7 +418,7 @@ WENT["cox"].update(
    "Results vary and there is no guarantee of a discount. Reports from September 2026 say Cox customers keep current pricing and equipment during the Spectrum transition and existing promotions are honored, so ask the agent to confirm yours in writing.",
    "Use the chat, phone or sign-in options shown on your Cox bill or at cox.com. We did not find a Cox-published retention number, so we do not list one."),
 )
-WENT["cox"]["faq"] = WENT["cox"]["faq"] + [("Did Cox raise prices in 2026?", "Price trackers report a $5 monthly increase on 500 Mbps and 1 Gig plans in early 2026, but sources disagree on exact tiers. We found no Cox announcement of a new residential increase tied to the Spectrum merger."),
+WENT["cox"]["faq"] = WENT["cox"]["faq"] + [("Did Cox raise prices in 2026?", "Possibly on some plans. CompareInternet reports a $5 monthly increase on 500 Mbps and 1 Gig plans in early 2026, though its own table shows larger cumulative changes, so check your bill's line items. We found no Cox announcement of a new residential increase tied to the Spectrum merger."),
     ("My Cox promo rate ended. How much more will I pay?", "Reviewers report about $10 to $20 a month more after a two-year promotion. Your exact price is the standard rate for your plan, so compare it with the new-customer price at your address and ask the retention team for a current offer.")]
 WENT["verizon"].update(
  checked="November 27, 2026", date="2026-11-27",
