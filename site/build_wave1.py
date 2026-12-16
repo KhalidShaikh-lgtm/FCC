@@ -726,10 +726,11 @@ def build_guides(save):
                                            ("NerdWallet: how much is internet per month (USTelecom index)", "https://www.nerdwallet.com/blog/utilities/understanding-difference-dsl-cable-fiberoptic-internet-service/"),
                                            ("Fox 5 Atlanta: doxoINSIGHTS cable and internet report", "https://www.fox5atlanta.com/news/cable-internet-costs-2025-report")]))
     p = "/guides/average-internet-bill"
-    save(p, page(p, "Average Internet Cost 2026: $69 to $81 a Month by Study", f"US home internet averages about $69 to $81 a month for typical plans, depending on the study. Why they differ and how to check yours. Checked {CHECKED}.",
+    save(p, page(p, "Average Internet Bill in 2026: Plans Run $69 to $81 a Month", f"Average internet bill? Studies put typical plan prices at $69 to $81 a month before fees. Why they differ and how to check yours. Checked {CHECKED}.",
          "Average internet bill in 2026: is yours too high?", "What studies say people pay each month, why the numbers differ, and a quick check for your own bill.", body,
          faqs([("What is the average internet bill in 2026?", "BroadbandNow put it at $81.16 a month. Other sources give about $69 to $78 depending on how they measure."),
                ("What is a normal internet bill with fees?", "Expect the plan price plus equipment, taxes and recovery fees. The total can run noticeably above the advertised price."),
+               ("How much should I pay for internet?", "The studies above put typical plan prices at about $69 to $81 a month before fees, and gigabit plans cost more. If your plan price alone is well above that for the speed you have, it is worth a closer look. Add up the plan price and every fee line, then compare with what new customers pay (often promotional prices) at your ZIP code. If your bill rose recently, see why internet bills go up."),
                ("Which state has the cheapest internet?", "BroadbandNow found the lowest average in New Jersey at $65.43 a month and the highest in Alaska at $109.88.")]),
          [("Home", SITE + "/"), ("Guides", SITE + "/guides"), ("Average internet bill", SITE + p)], ["Pillar guide", "Sources listed"]))
 
