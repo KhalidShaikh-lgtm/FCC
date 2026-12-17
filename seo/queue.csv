@@ -271,7 +271,7 @@ id,priority,type,path,target_query,status,notes
 269,1,ctr,/bills/frontier,why is my frontier bill so high,todo,"CTR: pos 8.0, 42 impr, 0 clicks (28d). | Added 2026-12-14 PLAN"
 270,1,ctr,/bills/optimum,why is my optimum bill so high,todo,"CTR: pos 7.0, 29 impr, 0 clicks (28d). | Added 2026-12-14 PLAN"
 271,2,ctr,/bills/cox,why is my cox bill so high,todo,"CTR: pos 9.5, 24 impr, 0 clicks (28d). QC 2026-12-14 fixed gateway/data sources. | Added 2026-12-14 PLAN"
-272,2,ctr,/bills/verizon,why is my verizon bill so high,todo,"CTR: pos 8.0, 16 impr, 0 clicks. QC: add a line for 5G Home / Wireless customers, page answers Fios only. | Added 2026-12-14 PLAN"
+272,2,ctr,/bills/verizon,why is my verizon bill so high,improved,"CTR: pos 8.0, 16 impr, 0 clicks. QC: add a line for 5G Home / Wireless customers, page answers Fios only. | Added 2026-12-14 PLAN | improved 2026-12-17: scope line added (Fios only; mobile and 5G Home separate)"
 273,2,improve,/fees/data-overage-fee,data overage charges,todo,"IMPROVE: pos 28.7, 17 impr (28d). | Added 2026-12-14 PLAN"
 274,2,improve,/save/lower-xfinity-bill,lower my comcast bill,todo,"IMPROVE: 7-day queries 'lower my comcast bill' pos 61, 'will xfinity lower my bill' pos 56; add Comcast wording + direct yes/no answer. | Added 2026-12-14 PLAN"
 275,1,fees,/fees/att-moving-fee,move att internet to new address,todo,"NEW billing gap: 7-day queries 'att internet moving to new address', 'how to move att internet service to new address', 'move at&t internet to new address' pos 48-54, no AT&T moving page. AT&T-sourced fees/steps only. WRITE hold applies. | Added 2026-12-14 PLAN"
