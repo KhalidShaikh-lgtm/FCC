@@ -1,7 +1,7 @@
 {
  "path": "/fees/xfinity-moving-transfer-fee",
- "title": "Xfinity Moving Fee: What Xfinity Says You Pay to Transfer Service",
- "description": "Does Xfinity charge to move service? Xfinity's own pages say an installation or shipping fee may apply, with no dollar amount. How to move, what to ask, and what to check on your bill.",
+ "title": "Xfinity Moving Fee: Is There a Charge to Move Service?",
+ "description": "Moving with Xfinity? Its own pages say an installation or shipping fee may apply but print no amount. What to ask before you confirm and what to check.",
  "h1": "Xfinity moving and transfer fee: what to expect",
  "lead": "Xfinity's support pages say a fee may apply when you move, but they do not print an amount. Here is what they do say, and how to avoid surprises.",
  "short_answer": "Xfinity's move FAQ says that depending on the services installed at the new address, there may be an installation fee, or shipping and handling if a Getting Started Kit is shipped. Xfinity's pages we read give no dollar amount, so check the total before you confirm the move.",
@@ -64,6 +64,10 @@
    "Xfinity's move FAQ says there may be an installation fee, or shipping and handling if a Getting Started Kit is shipped, depending on the services at the new address. It gives no amount on the pages we read."
   ],
   [
+   "How much does it cost to move Xfinity service?",
+   "The Xfinity move pages we read (checked Nov 28, 2026) print no dollar amount. They say an installation fee or shipping and handling may apply, depending on the services at the new address. One customer on the Xfinity Community forum reported a $100 technician fee charged after a move; that is a single customer report, not a price Xfinity lists."
+  ],
+  [
    "How far ahead can I schedule an Xfinity move?",
    "Xfinity says it cannot schedule a transfer more than 30 days from the day you schedule it. We found no stated minimum notice."
   ],
@@ -74,6 +78,10 @@
   [
    "Does my Xfinity promotion move with me?",
    "Xfinity says previous promotional prices may not be transferable, though other promotions may be available at the new address."
+  ],
+  [
+   "Is there a way to avoid paying more after a move?",
+   "You can ask for the total of every one-time charge and the new monthly price before you confirm, and compare with what other providers offer new customers at the new address."
   ]
  ],
  "sources": [
