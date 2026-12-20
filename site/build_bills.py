@@ -102,7 +102,7 @@ B = {
        ("PhoneArena: Fios customers report a $5 increase (Jan 2025)", "https://www.phonearena.com/news/Second-Verizon-price-hike-announced-in-less-than-a-month_id166996")]),
  "t-mobile": dict(
   title='T-Mobile Home Internet Bill Too High? Fees to Check',
-  desc='T-Mobile Home Internet includes the gateway at no rental fee, but taxes and fees are billed on top of the plan price. Check which charges and discounts your bill carries.',
+  desc='T-Mobile Home Internet has no gateway rental fee, but some plans bill taxes and fees on top of the price. See which charges and discounts your bill has.',
   lead='For T-Mobile Home Internet, equipment is usually not the issue; check taxes and fees, and whether your discounts still apply.',
   intro='The standard 5G gateway carries no rental fee, so look at fees and at whether your discount still applies. If the jump just happened, see <a href="/bills/t-mobile-bill-went-up">why your T-Mobile bill went up</a>; to leave, see <a href="/guides/how-to-cancel-t-mobile-home-internet">how to cancel T-Mobile Home Internet</a>. You may not need to switch: if your plan is still inside its price guarantee, leaving it alone can be the right call, though taxes and fees can still rise during the guarantee.',
   short="T-Mobile 5G Home Internet has no equipment rental fee and plans carry a multi-year price guarantee, but the guarantee excludes taxes and fees, which T-Mobile has raised twice in 2026.",
