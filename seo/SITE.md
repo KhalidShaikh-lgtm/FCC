@@ -14,6 +14,14 @@ if that skill is not available, follow `seo/PLAYBOOK.md` in this repo, which is 
 - Never claim to be the provider or affiliated with it. Never quote a price as guaranteed.
 
 ## Where traffic is (update weekly from the GSC snapshot)
+- Dec 21, 2026 (weekly PLAN, snapshot Nov 22-Dec 20, fresh): week Dec 14-20 vs Dec 7-13 (daily_28 for site totals; billing/location
+  split = latest 28d minus the 2026-12-14 snapshot). Site: 0 clicks / 5 impressions (was 0 / 29). Billing pages: 0 clicks / ~1 impression
+  (was 0 / 16 / pos 49.4); position not meaningful on 1 impression. Location pages: 0 clicks / ~0 new impressions (was 0 / 11). Daily
+  impressions Dec 14-20: 0, 0, 2, 2, 0, 1 (pos 7), 0. query_7 has one query ('cheapest internet service in my area', parked/generic); no
+  rising billing query and no billing-intent query without a page. 28-day billing totals (15 clicks / 1,506 impr / pos 10.7) are still
+  the pre-Nov 27 data. Conversions Dec 14-20: 0 calls, 0 leads, 0 reminders; ZIP events 183-372/day all 'direct' = bots. No parked
+  town/city page produced a call. Restart rule NOT met: hold continues. Goals: Dec 15 missed; Jan 31 (300 billing clicks/week) not reachable
+  at current visibility.
 - Dec 14, 2026 (weekly PLAN, snapshot Nov 15-Dec 13): week Dec 7-13 vs Nov 30-Dec 6 (week = latest 28d minus the 2026-12-07
   snapshot). Site: 0 clicks / 30 impressions (was 2 / 196). Billing pages: 0 clicks / 16 impressions / avg position 49.4 (was 0 / 48 /
   48.7). Location pages: 0 clicks / 11 impressions / pos 27.9 (was 1 / 130 / 50.2). Daily impressions fell to 1-9 (Dec 12-13: 1 each,
