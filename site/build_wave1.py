@@ -153,8 +153,8 @@ _addfaq("data-overage-fee", ("What is a bandwidth overage charge?",
     "Your plan's broadband label must show any data allowance and what extra data costs."))
 
 BE.TITLES["installation-and-activation-fee"] = "Internet Installation and Activation Fee: Can You Skip It?"
-BE.DESCS["installation-and-activation-fee"] = ("A one-time setup charge on a new internet bill, such as Spectrum's reported $65 or Verizon Fios's $99 on some offers. "
-                                               "How to avoid it.")
+BE.DESCS["installation-and-activation-fee"] = ("Internet setup fees: Spectrum reported at $65 pro or $30 self-install, Frontier $85 activation on some offers, Fios $99 waived on some. "
+                                               "How to avoid one.")
 BE.H1S["installation-and-activation-fee"] = "Installation and activation fee on a new internet bill: can you skip it?"
 BE.LEADS["installation-and-activation-fee"] = "A one-time setup charge that some providers waive for online orders or bundles. Ask before you book a technician."
 BE.EXTRA["installation-and-activation-fee"] = ('<p>Seeing a bigger first bill than expected? Setup charges are separate from the monthly price: see the '
@@ -226,7 +226,7 @@ WENT = {
         ("Xfinity: broadcast TV and regional sports fees in new TV packages", "https://www.xfinity.com/pricechange/?linkId=110641971"),
         ("HighSpeedInternet.com: what you actually pay for Xfinity (Jan 2026)", "https://highspeedinternet.com/resources/xfinity-real-costs")]),
  "spectrum": dict(slug="spectrum-bill-went-up", name="Spectrum", kw="why did my spectrum bill go up", save="/save/lower-spectrum-bill", bill="/bills/spectrum",
-   short="The biggest Spectrum jumps come from a promotion ending: customers commonly report $20 to $30 a month more, and more on TV bundles. On top of that, Spectrum added $10 a month to legacy Flagship, Ultra and Gig internet plans from June and July 2026, and Wi-Fi equipment fees add $5 to $10. Current Spectrum plans were not part of the 2026 increase.",
+   short="A large Spectrum jump often points to a promotion ending: HighSpeedInternet.com reports internet prices rise at least $20 a month then, typically $35 on plans other than Internet Advantage. Separately, Spectrum added $10 a month to legacy Flagship, Ultra and Gig internet plans from June and July 2026, and Wi-Fi equipment fees are reported at $5 to $10. The reported 2026 increase applied to legacy plans.",
    rows=[("June to July 2026", "Spectrum confirmed a $10 monthly increase for customers on legacy Flagship, Ultra and Gig internet plans. Most of those customers also got faster speeds (Flagship 400 to 500 Mbps, Ultra 600 Mbps to Gig). Legacy TV Essentials rose $4, from $31 to $35.", "Legacy plan customers", "Cord Cutters News"),
          ("July 2024", "Spectrum raised internet prices about $3 a month, and about $4 on retired plans.", "Many internet customers", "The Desk"),
          ("Promotions", "Several Spectrum tiers are introductory rates that move to a standard rate later. CableTV.com reports Spectrum price guarantees of one to three years depending on how many services you have.", "Customers on promo plans", "WhistleOut, CableTV.com (reported)"),
@@ -343,7 +343,7 @@ WENT["xfinity"].update(
 WENT["spectrum"].update(
  checked="November 27, 2026", date="2026-11-27",
  title="Spectrum Price Increase 2026: Bill Up $10, $15 or $20?",
- desc="Did Spectrum raise prices in 2026? Legacy Flagship, Ultra and Gig rose $10. A $20+ jump usually means a promo ended; a $10 rise may be the Wi-Fi fee. Check.",
+ desc="Did Spectrum raise prices in 2026? Legacy Flagship, Ultra and Gig rose $10. A $20+ jump can mean a promo ended; a $10 rise may be the Wi-Fi fee. Check.",
  lead="Start with your plan name: Flagship, Ultra or Gig may be hit by the reported legacy-plan increase, while a current plan name more likely points to an ended promotion or a Wi-Fi line.",
  extra_links=' · <a href="/save/spectrum-retention-department">Spectrum retention call script</a>',
  amounts_html=_amt(["If your bill rose by", "Most likely cause", "Source"], [
@@ -352,7 +352,7 @@ WENT["spectrum"].update(
    ("<b>$2 to $4</b>", "Earlier rounds: about $3 to $4 in July 2024 and $2 on older internet plans in June 2025.", "Yahoo Finance, The Desk"),
    ("<b>$5 to $10</b>", "A Spectrum-supplied Wi-Fi router is billed monthly. A router you own removes the line.", "Reported (HighSpeedInternet.com, WhistleOut)"),
    ("<b>$15</b>", "We found no Spectrum-announced $15 increase. A jump this size can come from a promotion stepping up, a Wi-Fi or equipment line appearing, or a bundle credit ending.", "Our search of provider announcements, Nov 27, 2026"),
-   ("<b>$20 to $30</b>", "A promotion ending is a common cause, and the step-up can be larger on TV bundles (examples in the table below).", "Customer reports")],
+   ("<b>$20 or more</b>", "A promotion ending is a common cause. The reported step-up is $20 a month on Internet Advantage and typically $35 on other internet plans; TV bundles can rise too (examples in the table below).", "Reported (HighSpeedInternet.com)")],
    "We found no announced Spectrum increase for December 2026 or January 2027. Check your bill notice, which is the final word on your amount."),
  script_html=_script("Spectrum", [
    "Say: \"My bill went from $___ to $___. Which lines changed, and is my plan a legacy plan?\" Legacy plans (Flagship, Ultra, Gig) are the ones reported to have risen $10 in 2026.",
@@ -503,7 +503,7 @@ MINICALC = ('<style>.mc{border:2px solid var(--ink);border-radius:18px;padding:2
 
 # ---------------------------------------------------------------- real customer reports ("What customers are seeing")
 SEEN = {
- "spectrum": ("Spectrum customers mostly report jumps of $20 to $30 a month when a promotion ends, more on TV bundles. The $10 legacy-plan increase is smaller than what most people see.",
+ "spectrum": ("HighSpeedInternet.com reports that Spectrum internet prices rise at least $20 a month when a promotion ends, more than the $10 legacy-plan increase. Individual reports are below.",
    [("Promo ended (internet)", "$85 &rarr; about $105 before tax", "Reddit r/Spectrum, via The Cool Down", "https://www.thecooldown.com/?p=795341", "Sep 2026"),
     ("TV, internet and phone bundle", "$209.88 &rarr; $221.43, then quoted $237 when the promo year ends", "QVC community forum", "https://community.qvc.com/t5/Community-Chat/My-Spectrum-Bill-Went-Up/m-p/5917505/highlight/true", "Customer report"),
     ("Promo ended", "+$30 a month (22%)", "ABC Action News (Tampa)", "https://www.tampabay28.com/money/consumer/taking-action-for-you/spectrum-raising-rates-on-almost-everyone-in-some-cases-customers-say-they-are-shocked", "Older report"),
@@ -790,6 +790,7 @@ def build_guides(save):
     save(p, page(p, "Internet Promo Ended? How Much More You'll Pay (2026)", "Internet promo ended? Reported rises: Xfinity $20 to $55, Cox $10 to $20 a month, when Frontier price locks end, and what bundle credits cover.",
          "What to do when your internet promo ends", "Why the price jumps, and what to do before and after.", body,
          faqs([("How much more will I pay when my internet promo ends?", "Reviewers report about $20 to $55 a month more for Xfinity. Frontier price locks run 3 to 5 years and Cox adds about $10 to $20 after two years, as reported. Other providers vary, so check the standard rate on your bill."),
+               ("My Cox promo rate ended. How much more will I pay?", "Reviews.org reports that Cox internet plans typically go up $10 to $20 a month after their two-year price lock, depending on the plan. Your new rate is on your Cox bill."),
                ("Do bundle credits end when my promo ends?", "A bundle or Auto Pay credit ends if you stop using the qualifying service. Check your bill for the credit line and its end date."),
                ("What happens when my internet promotion ends?", "The plan moves to the provider's standard rate. Reviewers report increases of about $20 to $55 a month for Xfinity after a 12-month promotion."),
                ("Can I get a new promotion as an existing customer?", "Often, if you ask the retention team and have a competitor's price in hand. Offers vary."),
