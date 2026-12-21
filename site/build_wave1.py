@@ -18,7 +18,7 @@ TXT = BE.PHONE_TXT
 BE.FEES["spectrum-wifi-fee"] = ("Spectrum Wi-Fi fee",
   "Spectrum includes the modem but charges a monthly fee when you use a Spectrum Wi-Fi router. Reports put the fee at $5 to $10 a month depending on the plan, and it is $0 if you use your own router.",
   "Spectrum's modem is included. If you also want Spectrum to supply the Wi-Fi router, it bills that as a Wi-Fi service fee. Some higher tiers include Advanced Wi-Fi in the plan price, while lower tiers charge for it, and Wi-Fi extenders (pods) are billed separately. If you connect your own router to Spectrum's modem, no Wi-Fi fee applies.",
-  [("Standard Spectrum Wi-Fi router", "$5/mo reported (BroadbandNow, CableTV.com)"),
+  [("Standard Spectrum Wi-Fi router", "$5/mo reported (BroadbandNow)"),
    ("Advanced Wi-Fi", "$10/mo on lower tiers; included on Spectrum's Gig and 2 Gig plans (WhistleOut, 2026)"),
    ("Wi-Fi extenders (pods)", "Reported at $3 to $5/mo each depending on the date and plan"),
    ("Your own router", "No Wi-Fi fee. The modem is included.")],
@@ -29,8 +29,7 @@ BE.FEES["spectrum-wifi-fee"] = ("Spectrum Wi-Fi fee",
   [("Does Spectrum charge for a modem?", "Third-party reviews (sources below) say the modem is included and the monthly charge is for a Spectrum Wi-Fi router, reported at about $5 to $10 on some plans. If you use your own router you generally should not see that fee; confirm on your bill."),
    ("Is the Spectrum Wi-Fi fee mandatory?", "No. It applies only if you use a Spectrum-supplied Wi-Fi router. With your own router there is no Wi-Fi fee, but Spectrum support can only help with equipment it supplies."),
    ("Why did a Wi-Fi fee appear on my bill?", "Usually because the plan changed, a promotion that covered it ended, or a router or pod was added. Look at the date it first appears and call to ask what triggered it.")],
-  [("CableTV.com: hidden costs of Spectrum", "https://www.cabletv.com/spectrum/hidden-costs"),
-   ("BroadbandNow: Spectrum Internet deals (Wi-Fi fee and own router)", "https://broadbandnow.com/Spectrum-Internet-deals"),
+  [("BroadbandNow: Spectrum Internet deals (Wi-Fi fee and own router)", "https://broadbandnow.com/Spectrum-Internet-deals"),
    ("WhistleOut: Spectrum Internet 500 Mbps (Advanced Wi-Fi by tier)", "https://www.whistleout.com/Internet/Providers/Charter-Spectrum/Fiber/Spectrum-Internet-500Mbps")])
 BE.TITLES["spectrum-wifi-fee"] = "Spectrum WiFi Fee Explained: What It Is and How to Avoid It"
 
@@ -124,6 +123,34 @@ BE.LEADS["broadcast-tv-fee"] = "A provider charge for carrying local stations, o
 BE.EXTRA["broadcast-tv-fee"] = ('<p>TV bills often carry a second channel charge too: see the '
     '<a href="/fees/regional-sports-fee">regional sports fee</a>. For other reasons a bill rises, see '
     '<a href="/guides/why-internet-bill-went-up">why internet bills go up</a> and our ' + TRK + '.</p>')
+
+# IMPROVE 2026-12-21 (weekly): titles/metas/FAQs matched to 28-day GSC queries ("comcast data cap", "broadcast surcharge",
+# "bandwidth overage charges"). No new prices: every figure is already on the page and in its sources.
+def _addfaq(slug, qa):
+    f = list(BE.FEES[slug]); f[5] = list(f[5]) + [qa]; BE.FEES[slug] = tuple(f)
+BE.TITLES["xfinity-data-overage"] = "Xfinity (Comcast) Data Cap: $10 per 50 GB, Max $100"
+BE.DESCS["xfinity-data-overage"] = ("Comcast Xfinity data cap: on older plans with a 1.2 TB allowance, each extra 50 GB costs $10, up to $100 a month. "
+                                    "Xfinity says new plans include unlimited data.")
+_addfaq("xfinity-data-overage", ("Does Comcast still have a data cap?",
+    "Xfinity is Comcast's brand. Some older Xfinity plans still carry a 1.2 TB monthly allowance, with $10 for each extra 50 GB, up to $100 a month. "
+    "Xfinity says new Xfinity Internet plans include unlimited data. Your bill or the Xfinity app shows which you have."))
+BE.TITLES["broadcast-tv-fee"] = "Broadcast TV Fee (Broadcast Surcharge): What It Covers"
+BE.DESCS["broadcast-tv-fee"] = ("Also billed as a broadcast surcharge: a monthly charge for carrying local broadcast channels on cable TV bills. "
+                                "Not a government tax; it can change mid-promotion.")
+_addfaq("broadcast-tv-fee", ("Is a broadcast surcharge the same as a broadcast TV fee?",
+    "Providers use different names, such as broadcast TV fee or broadcast surcharge, for a charge that covers carrying local broadcast channels. "
+    "The name and amount depend on your provider, TV package and area, so check the line on your own bill."))
+BE.DESCS["data-overage-fee"] = ("Data overage charges explained: which home internet providers still cap data, the $10 per 50 GB blocks some still bill, "
+                                "and how to check your plan's limit.")
+BE.FEES["data-overage-fee"] = BE.FEES["data-overage-fee"][:6] + (list(BE.FEES["data-overage-fee"][6]) + [("FCC: broadband consumer labels", "https://www.fcc.gov/broadbandlabels")],)
+# QC/fact-check 2026-12-21: cabletv.com/charter/internet now shows a Suddenlink page, so the Spectrum $21.00 amount lost its source.
+_b = list(BE.FEES["broadcast-tv-fee"])
+_b[3] = [(p, "Broadcast TV surcharge on TV accounts; the amount varies by area and package") if p == "Spectrum" else (p, v) for p, v in _b[3]]
+_b[6] = [s for s in _b[6] if "cabletv.com/charter" not in s[1]]
+BE.FEES["broadcast-tv-fee"] = tuple(_b)
+_addfaq("data-overage-fee", ("What is a bandwidth overage charge?",
+    "Another name for a data overage fee: a charge for using more data than your plan's monthly allowance, often billed in blocks such as $10 per 50 GB. "
+    "Your plan's broadband label must show any data allowance and what extra data costs."))
 
 BE.TITLES["installation-and-activation-fee"] = "Internet Installation and Activation Fee: Can You Skip It?"
 BE.DESCS["installation-and-activation-fee"] = ("A one-time setup charge on a new internet bill, such as Spectrum's reported $65 or Verizon Fios's $99 on some offers. "
@@ -546,9 +573,9 @@ def build_went(save):
 # ---------------------------------------------------------------- 2. "lower your X bill" pages
 SAVE = {
  "xfinity": dict(slug="lower-xfinity-bill", name="Xfinity", went="/bills/xfinity-bill-went-up", bill="/bills/xfinity", ret="/save/xfinity-retention-department",
-   title="Lower Your Xfinity Bill: Auto Pay, Price Guarantee, Gateway",
-   desc="Xfinity has listed $10 a month off internet for paperless billing plus bank Auto Pay. What else to check on an Xfinity bill, and when comparing providers helps.",
-   lead="Start with the Xfinity-specific lines: promotion end date, the price guarantee, Auto Pay credit, gateway rental and any data allowance. Calling is optional; compare providers too.",
+   title="How to Lower Your Xfinity (Comcast) Bill: What to Check",
+   desc="Lower a Comcast Xfinity bill: $10 a month off for paperless billing plus bank Auto Pay, price guarantee plans, gateway and data lines, and when to compare.",
+   lead="Xfinity is Comcast's brand, so this applies to a Comcast bill too. Start with the Xfinity-specific lines: promotion end date, the price guarantee, Auto Pay credit, gateway rental and any data allowance. Calling is optional; compare providers too.",
    faq=("Does Xfinity's Auto Pay credit apply to every plan?", "Xfinity has said internet customers can save up to $10 a month with paperless billing and automatic payments from a bank account. Check your bill or account to see whether your plan receives it, since terms can differ by plan and date."),
    short="To lower an Xfinity bill, check your promotion end date, ask for a current plan with a price guarantee, turn on paperless billing plus bank Auto Pay to save $10 a month, drop legacy TV fees, and use your own modem. If Xfinity will not move, compare other providers at your address.",
    asks=[("Move me to a current plan with a price guarantee", "Xfinity lists its 5-year price guarantee for new Xfinity Internet customers, so ask whether your account can move to it. It locks the base monthly rate, which includes the Xfinity Gateway and unlimited data, for 60 months; taxes, fees and installation charges are not covered."),
@@ -660,7 +687,7 @@ def build_guides(save):
                                            ("HighSpeedInternet.com: what you actually pay for Xfinity", "https://highspeedinternet.com/resources/xfinity-real-costs"),
                                            ("Xfinity: data usage and overage", "https://www.xfinity.com/support/internet/data-usage-exceed-usage")], "November 27, 2026"))
     p = "/guides/why-internet-bill-went-up"
-    save(p, page(p, "Why Did My Internet Bill Go Up? 9 Reasons to Check", "Internet bill up $10, $15 or more? Nine common reasons, a 5-minute way to find yours, and what to do next. Checked November 27, 2026.",
+    save(p, page(p, "Why Did My Internet Bill Go Up? 9 Reasons to Check", "Internet bill up $10, $15 or more? Nine common reasons, from an ended promo to a new fee or lost discount, a 5-minute way to find yours, and what to do next.",
          "Why did my internet bill go up?", "Nine common reasons, and a 5-minute way to find yours.", body,
          faqs([("Why did my internet bill go up for no reason?", "There is almost always a reason on the bill: an ended promotion, a rate increase, a new fee or a lost discount. Comparing the last two bills line by line shows it."),
                ("Can my provider raise my price during a contract?", "A promotional rate or minimum-term agreement may protect the service price, but taxes, fees and equipment charges can still change. Read the terms of your agreement."),
@@ -815,7 +842,7 @@ def build_fees_hub(save):
          "Internet bill fees explained", "What each extra charge on your bill is, which providers we have seen charge it and which you can avoid.", body,
          faqs([("What are hidden fees on an internet bill?", "Charges outside the advertised plan price: equipment and Wi-Fi rental, TV broadcast and sports fees, recovery fees, data overages, and one-time setup or non-return charges."),
                ("Which internet bill fees can I avoid?", "Equipment rental, Wi-Fi fees, overages, installation and unreturned-equipment charges are usually avoidable. TV broadcast and sports fees go away only with a different TV setup."),
-               ("How do I spot hidden broadcast or regional sports fees in a TV and internet bundle quote?", "Ask for an itemized, all-in monthly price in writing and compare it with the advertised price. Any line that is not the plan price or a government tax or surcharge, such as a broadcast TV, regional sports or equipment charge, is a provider fee. The provider sets it, not the government, so count it in your real monthly price. See our <a href=\"/fees/broadcast-tv-fee\">broadcast TV fee guide</a>."),
+               ("How do I spot hidden broadcast or regional sports fees in a TV and internet bundle quote?", "Ask for an itemized, all-in monthly price in writing and compare it with the advertised price. Any line that is not the plan price or a government tax or surcharge, such as a broadcast TV, regional sports or equipment charge, is a provider fee. The provider sets it, not the government, so count it in your real monthly price. Our broadcast TV fee guide explains the most common one."),
                ("Are these fees taxes?", "No. Verizon, for example, says its Administrative and Telco Recovery Charge is not a governmental tax or a government-imposed fee.")]),
          [("Home", SITE + "/"), ("Fees", SITE + "/fees")], ["Pillar guide", "Sources listed"]))
 
