@@ -65,7 +65,7 @@ B = {
   desc="AT&T's listed $5 internet increases (Aug 16, Sep 28, Dec 1, 2026, by plan and start date), optional add-ons that inflate a bill, and what to compare.",
   lead='Check whether your plan falls in one of the AT&T 2026 $5 increases, then look at add-ons and your plan tier.',
   intro='The AT&T price-change page lists $5 increases in 2026 that apply to groups of plans by the date they were activated, so a high AT&T bill often points to one of those or to an add-on you did not mean to keep. Read the line-by-line list below, then see <a href="/bills/att-bill-went-up">why your AT&amp;T bill went up</a> and the <a href="/save/att-retention-department">AT&amp;T retention call script</a>.',
-  short="AT&T Fiber has no equipment fee, no data cap and no annual contract, so most AT&T increases come from company-wide price changes rather than a promo ending.",
+  short="AT&T says its current plans carry no equipment fee, and AT&T Fiber has no data cap and no annual contract, so most AT&T increases come from company-wide price changes rather than a promo ending.",
   after=("AT&T's support page lists $5 increases dated August 16, September 28 and December 1, 2026, each applying to plans by type and activation date, after a $5 increase from December 1, 2025 that Android Authority reported. "
          "These changes apply on top of the plan you already have, so an AT&T bill can rise even when nothing on your account changes."),
   fees=[("Company-wide price change", "+$5 per dated change (Dec 2025 reported; Aug, Sep, Dec 2026 listed by AT&T)", "No", "Applies to existing plans. Ask whether a current plan or a mobile bundle lowers the total."),
@@ -209,7 +209,7 @@ B = {
   intro='Starlink prices were reported to change several times in 2026. For the sequence of changes, see <a href="/bills/starlink-bill-went-up">why your Starlink bill went up</a>. Compare any wired or 5G home internet that reaches your address, since it may cost less; if nothing else does, moving down a tier may be the only real saving.',
   short="Starlink prices changed several times in 2026: plan prices rose in June, a $10 monthly kit rental fee was added and then reported removed, and pricing now varies by area.",
   after=("After the June 2026 changes, US residential tiers were reported at about $55 (100 Mbps), $85 (200 Mbps) and $130 (Residential Max). "
-         "A $10 monthly kit fee for rented dishes appeared in June and was reported removed for new orders in July. Starlink has also introduced area-based pricing, so the price depends on your address."),
+         "A $10 monthly kit fee for rented dishes appeared in June and was reported removed for some new orders in July. Starlink has also introduced area-based pricing, so the price depends on your address."),
   fees=[("Plan price changes", "+$5 to $10/mo reported in 2026", "No", "Starlink can change prices with notice."),
         ("Kit rental fee", "$10/mo (June 2026), reported removed July 2026", "Check your bill", "Compare with buying a dish outright from a retailer."),
         ("Area-based / demand pricing", "Varies by address", "No", "Enter your exact address on Starlink to see your price."),
@@ -230,6 +230,15 @@ EXTRA = {"frontier": ' · <a href="/bills/frontier-bill-went-up">Why your Fronti
          "t-mobile": ' · <a href="/guides/how-to-cancel-t-mobile-home-internet">Cancel T-Mobile Home Internet</a>',
          "centurylink": ' · <a href="/bills/centurylink-bill-went-up">Why your CenturyLink bill went up</a> · <a href="/guides/how-to-cancel-centurylink">Cancel CenturyLink</a> · <a href="/save/lower-centurylink-bill">Lower your CenturyLink bill</a>',
          "optimum": ' · <a href="/save/lower-optimum-bill">Lower your Optimum bill</a> · <a href="/bills/optimum-bill-went-up">Why your Optimum bill went up</a>'}
+
+# Provider-specific replacements for the generic equipment FAQ (only facts already sourced in each provider's entry above).
+FAQ4 = {
+ "att": ("Does AT&T charge for a modem or gateway?", "AT&T says the home internet plans it currently sells carry no equipment fee, but its fee schedule says some older AT&T Internet and Fiber plans may carry a monthly equipment fee of $2, $4, $7 or $10. Optional upgrades such as All-Fi Pro cost extra. Look for an equipment or upgrade line on your bill and ask AT&T about it."),
+ "optimum": ("Does Optimum charge a Network Enhancement Fee?", "Optimum's own price list shows a $6.00 a month Network Enhancement Fee for customers with internet service, select offers excluded, while some review sites report it was removed or waived on certain newer offers. Look for the line on your bill and ask Optimum about it if it appears."),
+ "starlink": ("Is the Starlink kit rental fee still on my bill?", "Starlink added a $10 a month kit rental fee in June 2026, reported to apply mainly to new residential rental orders. It was then reported removed for some new orders in July 2026. If you see a kit fee, ask Starlink whether it applies to your order."),
+ "spectrum": ("Does Spectrum charge for a modem or Wi-Fi router?", "Reviewers report that Spectrum includes the modem but bills Advanced WiFi monthly on some plans, and that some faster tiers include it. If your plan charges for Advanced WiFi, using your own Wi-Fi router can remove that line. Check your bill to see which applies to you."),
+ "cox": ("Can I avoid the Cox Panoramic Wifi rental?", "Yes. Cox says you can use your own modem and router, and reports describe its Panoramic Wifi gateway as rental only; Allconnect reported $13 a month in February 2025. Cox also says it may not support your home network unless you rent the gateway. Compare 12 months of rental with the cost of your own compatible equipment first."),
+}
 
 ORDER = ["xfinity", "spectrum", "att", "verizon", "t-mobile", "frontier", "cox", "optimum", "centurylink", "starlink"]
 
@@ -281,7 +290,7 @@ def build(P, page_unused, save):
         faq = [(f"Why did my {n} bill go up?", d["short"]),
                (f"Can I get {n} to lower my bill?", f"Often, yes. Call {n}, ask for the retention or loyalty team, and quote the price new customers get in your area. If they will not match it, compare other providers at your address."),
                (f"Does {art(n)} {n} price guarantee cover everything?", "No. Price guarantees and price locks cover the base plan rate. Taxes, regulatory fees and equipment charges are usually excluded and can still rise."),
-               ("Is it worth buying my own modem?", "If your plan charges a monthly equipment rental, a compatible modem you own usually pays for itself within a year. Check your provider's approved device list first.")]
+               FAQ4.get(k, ("Is it worth buying my own modem?", "If your plan charges a monthly equipment rental, a compatible modem you own usually pays for itself within a year. Check your provider's approved device list first."))]
         title = d.get("title") or f"Why Is My {n} Bill So High? Fees, Price Increases and How to Lower It"
         desc = d.get("desc") or f"Why {n} bills go up: promo endings, equipment and TV fees, and 2026 price changes, with a fee table, a call script and sources. Checked {CHECKED}."
         h1 = f"Why is my {n} bill so high?"
