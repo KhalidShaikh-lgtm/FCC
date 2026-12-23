@@ -184,8 +184,8 @@ B = {
        ("HighSpeedInternet.com: what you actually pay for Optimum", "https://highspeedinternet.com/resources/optimum-real-costs"),
        ("CableTV.com: Optimum price lock and fees", "https://www.cabletv.com/optimum/hidden-fees")]),
  "centurylink": dict(
-  title='CenturyLink Bill Too High? Leased Modem and Other Fees',
-  desc='Why a CenturyLink bill can run above your internet rate: leased modem and Wi-Fi equipment, phone features and other charges a price lock may not cover.',
+  title='Why Is My CenturyLink Bill So High? Modem and Fees',
+  desc='Why is my CenturyLink bill so high? See how leased modem and Wi-Fi equipment, phone features and other charges can add to your internet rate.',
   lead='For CenturyLink, the internet rate may be locked while leased equipment and phone features are not, so the total can still creep up (check your plan terms).',
   intro='The CenturyLink Price for Life notice says charges other than the internet rate, including leased equipment, are not protected. If your bill just jumped, see <a href="/bills/centurylink-bill-went-up">why your CenturyLink bill went up</a>; to leave, see <a href="/guides/how-to-cancel-centurylink">how to cancel CenturyLink</a>. If the equipment line is the only extra, your own compatible modem may fix it without switching.',
   short="CenturyLink internet is mostly priced month to month, but leased equipment and other charges are not price-protected and can rise. Its Quantum Fiber business was sold to AT&T in 2026.",
@@ -237,6 +237,7 @@ FAQ4 = {
  "optimum": ("Does Optimum charge a Network Enhancement Fee?", "Optimum's own price list shows a $6.00 a month Network Enhancement Fee for customers with internet service, select offers excluded, while some review sites report it was removed or waived on certain newer offers. Look for the line on your bill and ask Optimum about it if it appears."),
  "starlink": ("Is the Starlink kit rental fee still on my bill?", "Starlink added a $10 a month kit rental fee in June 2026, reported to apply mainly to new residential rental orders. It was then reported removed for some new orders in July 2026. If you see a kit fee, ask Starlink whether it applies to your order."),
  "spectrum": ("Does Spectrum charge for a modem or Wi-Fi router?", "Reviewers report that Spectrum includes the modem but bills Advanced WiFi monthly on some plans, and that some faster tiers include it. If your plan charges for Advanced WiFi, using your own Wi-Fi router can remove that line. Check your bill to see which applies to you."),
+ "centurylink": ("Is my CenturyLink modem rental covered by Price for Life?", "Don't assume so. CenturyLink's offer terms say leased equipment rates are subject to change, so check whether your Price for Life terms cover equipment. If your bill has an equipment line, ask CenturyLink whether you can use your own compatible modem and router. If you cancel or replace a leased modem, CenturyLink says to return it within 30 days and may charge up to $200 for unreturned equipment."),
  "cox": ("Can I avoid the Cox Panoramic Wifi rental?", "Yes. Cox says you can use your own modem and router, and reports describe its Panoramic Wifi gateway as rental only; Allconnect reported $13 a month in February 2025. Cox also says it may not support your home network unless you rent the gateway. Compare 12 months of rental with the cost of your own compatible equipment first."),
 }
 
