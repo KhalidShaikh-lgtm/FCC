@@ -33,7 +33,7 @@ a{color:var(--mint-d)}h1,h2,h3{font-family:var(--fd);line-height:1.12;letter-spa
 main{padding:34px 0 10px}
 main h2{font-size:clamp(1.5rem,2.6vw,2rem);font-weight:800;margin:44px 0 14px}main h2:first-child{margin-top:0}
 main h3{font-size:1.18rem;font-weight:700;margin:26px 0 8px}
-main p{margin:0 0 14px;max-width:760px}main ul,main ol{max-width:760px;padding-left:22px}main li{margin:6px 0}
+main p{margin:0 0 14px;max-width:760px;overflow-wrap:anywhere}main ul,main ol{max-width:760px;padding-left:22px}main li{margin:6px 0}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin:18px 0}
 .card{display:block;background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px;text-decoration:none;color:var(--ink);box-shadow:0 1px 2px rgba(15,34,51,.04);transition:.15s}
 a.card:hover{border-color:var(--mint);box-shadow:0 12px 28px -14px rgba(10,143,106,.45);transform:translateY(-2px)}
@@ -69,7 +69,7 @@ summary:after{content:"+";float:right;color:var(--mint-d);font-size:22px;line-he
 
 NAV = [("/speed-test", "Speed Test"), ("/help", "Troubleshoot"), ("/moving", "Moving"), ("/compare", "Compare ISPs"), ("/providers", "Support Numbers"), ("/guides", "Guides")]
 
-MBAR = ('<div class="mbar"><a class="mb-call" href="tel:+18884915666"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Call for a lower price</a><a class="mb-zip" href="/#zipfinder">My ZIP</a></div>')
+MBAR = ('<div class="mbar"><a class="mb-call" href="tel:+18884915666"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Call YourBillCheck</a><a class="mb-zip" href="/#zipfinder">My ZIP</a></div>')
 XCSS = ('.mbar{display:none}@media (max-width:760px){.mbar{display:flex;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:50;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:#fff;border-top:1px solid var(--line);box-shadow:0 -6px 20px rgba(15,34,51,.08)}'
         '.mbar a{display:flex;align-items:center;justify-content:center;gap:8px;min-height:48px;border-radius:12px;font-weight:800;text-decoration:none}'
         '.mb-call{flex:1;background:#ffd84d;color:var(--ink)}.mb-zip{padding:0 16px;border:1px solid var(--ink);color:var(--ink)}body{padding-bottom:76px}'

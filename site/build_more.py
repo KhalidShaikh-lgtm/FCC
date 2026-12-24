@@ -58,7 +58,7 @@ def build(save):
     chks = "".join(f'<label class="chk"><input type="checkbox" value="{k}"> {esc(v)}</label>' for k, v in Q)
     provs = '<option value="">Not sure / any</option>' + "".join(f'<option>{w}</option>' for w in ["Xfinity", "Spectrum", "AT&T", "Cox", "Optimum"])
     body = ('<div class="tool"><b>Does anyone in your home get any of these?</b>' + chks +
-            '<span class="fld">Which provider serves you (if you know)?</span><select id="pv">' + provs + '</select>'
+            '<label class="fld" for="pv">Which provider serves you (if you know)?</label><select id="pv">' + provs + '</select>'
             '<p><button class="btn" id="go" type="button">Show programs I may qualify for</button></p><div class="res" id="out"></div></div>'
             '<p class="hint">Programs and prices change. Each provider confirms eligibility and may ask for documents. If you are 65 or older, many programs accept SSI. '
             'Not sure which providers serve you? Use the <a href="/tools/internet-availability-checker">availability checker</a>.</p>'
@@ -77,8 +77,8 @@ def build(save):
 
     # 2 new-mover setup tool
     p = "/tools/moving-internet-setup"
-    body = ('<div class="tool"><span class="fld">New address ZIP code</span><input id="zz" class="w" inputmode="numeric" maxlength="5" placeholder="e.g. 30301">'
-            '<span class="fld">Move-in date</span><input id="md" class="w" type="date"><p><button class="btn" id="go" type="button">Build my plan</button></p><div class="res" id="out"></div></div>'
+    body = ('<div class="tool"><label class="fld" for="zz">New address ZIP code</label><input id="zz" class="w" inputmode="numeric" maxlength="5" placeholder="e.g. 30301">'
+            '<label class="fld" for="md">Move-in date</label><input id="md" class="w" type="date"><p><button class="btn" id="go" type="button">Build my plan</button></p><div class="res" id="out"></div></div>'
             '<p>More help: <a href="/moving">moving guides</a> · <a href="/moving/transfer-internet-to-new-address">transfer internet to a new address</a> · <a href="/help/move-internet-service">move your service</a></p>'
             '<div class="cta"><div><h3>Let us set up internet at your new place</h3><p>Call ' + PHONE + ' and we will check providers at your new address and book the install.</p></div><a class="btn alt" href="tel:+18884915666">Call (888) 491-5666</a></div>')
     js = ('<script>(function(){' + BF.CORE +
@@ -100,10 +100,10 @@ def build(save):
     # 3 bundle savings calculator
     p = "/tools/bundle-savings-calculator"
     body = ('<div class="tool"><b>What you pay now ($/month)</b><div class="row" style="display:flex;gap:16px;flex-wrap:wrap">'
-            + "".join(f'<div><span class="fld">{esc(n)}</span><input id="{k}" class="w" type="number" min="0" step="0.01" placeholder="0"></div>' for n, k in [("Home internet", "ci"), ("Mobile (all lines)", "cm"), ("TV", "ct"), ("Home phone", "cp")]) +
-            '</div><b>Bundle quote you are considering ($/month)</b><div style="display:flex;gap:16px;flex-wrap:wrap"><div><span class="fld">Bundle price</span><input id="bp" class="w" type="number" min="0" step="0.01" placeholder="e.g. 110"></div>'
-            '<div><span class="fld">Months the bundle price lasts</span><input id="bm" class="w" type="number" min="1" value="12"></div><div><span class="fld">Price after that ($/month)</span><input id="ba" class="w" type="number" min="0" step="0.01" placeholder="e.g. 150"></div>'
-            '<div><span class="fld">One-time costs (install, phones, fees)</span><input id="bo" class="w" type="number" min="0" step="0.01" placeholder="0"></div></div>'
+            + "".join(f'<div><label class="fld" for="{k}">{esc(n)}</label><input id="{k}" class="w" type="number" min="0" step="0.01" placeholder="0"></div>' for n, k in [("Home internet", "ci"), ("Mobile (all lines)", "cm"), ("TV", "ct"), ("Home phone", "cp")]) +
+            '</div><b>Bundle quote you are considering ($/month)</b><div style="display:flex;gap:16px;flex-wrap:wrap"><div><label class="fld" for="bp">Bundle price</label><input id="bp" class="w" type="number" min="0" step="0.01" placeholder="e.g. 110"></div>'
+            '<div><label class="fld" for="bm">Months the bundle price lasts</label><input id="bm" class="w" type="number" min="1" value="12"></div><div><label class="fld" for="ba">Price after that ($/month)</label><input id="ba" class="w" type="number" min="0" step="0.01" placeholder="e.g. 150"></div>'
+            '<div><label class="fld" for="bo">One-time costs (install, phones, fees)</label><input id="bo" class="w" type="number" min="0" step="0.01" placeholder="0"></div></div>'
             '<p><button class="btn" id="go" type="button">Compare over 2 years</button></p><div class="res" id="out"></div></div>'
             '<p>Internet and mobile bundles from cable and fiber companies can cut the total, but the saving often depends on AutoPay, a promo period and keeping every service. '
             'Ask for the price after the promo in writing. See the <a href="/tools/promo-price-calculator">promo price calculator</a>.</p>'
@@ -124,12 +124,12 @@ def build(save):
                "at the number I entered, about my internet, TV and mobile services. Consent is not a condition of any purchase. Message and data rates may apply. Reply STOP to opt out. See our Privacy Policy and Terms.")
     provs = "".join(f"<option>{w}</option>" for w in ["Xfinity", "Spectrum", "AT&T", "Verizon", "Cox", "T-Mobile", "Frontier", "Optimum", "CenturyLink", "Other"])
     body = ('<div class="tool"><p>Promo prices usually jump when they end. Tell us when yours ends and a specialist will call you about 30 days before, with options to keep your price down.</p>'
-            '<span class="fld">First name</span><input id="fn" class="w" autocomplete="given-name">'
-            '<span class="fld">Mobile number</span><input id="ph" class="w" type="tel" inputmode="tel" autocomplete="tel" placeholder="(555) 123-4567">'
-            '<span class="fld">ZIP code</span><input id="zz" class="w" inputmode="numeric" maxlength="5">'
-            '<span class="fld">Current provider</span><select id="pv">' + provs + '</select>'
-            '<span class="fld">When does your promo price end?</span><input id="pe" class="w" type="month">'
-            '<span class="fld">Current monthly bill ($, optional)</span><input id="mb" class="w" type="number" min="0" step="0.01">'
+            '<label class="fld" for="fn">First name</label><input id="fn" class="w" autocomplete="given-name">'
+            '<label class="fld" for="ph">Mobile number</label><input id="ph" class="w" type="tel" inputmode="tel" autocomplete="tel" placeholder="(555) 123-4567">'
+            '<label class="fld" for="zz">ZIP code</label><input id="zz" class="w" inputmode="numeric" maxlength="5">'
+            '<label class="fld" for="pv">Current provider</label><select id="pv">' + provs + '</select>'
+            '<label class="fld" for="pe">When does your promo price end?</label><input id="pe" class="w" type="month">'
+            '<label class="fld" for="mb">Current monthly bill ($, optional)</label><input id="mb" class="w" type="number" min="0" step="0.01">'
             '<div style="position:absolute;left:-9999px" aria-hidden="true"><input id="web" tabindex="-1" autocomplete="off"></div>'
             '<label class="chk" style="font-size:13px;color:var(--muted);align-items:flex-start"><input type="checkbox" id="cs" style="margin-top:3px"> <span id="ct">' + esc(consent) + '</span></label>'
             '<p><button class="btn" id="go" type="button">Remind me</button></p><p id="msg"></p></div>'

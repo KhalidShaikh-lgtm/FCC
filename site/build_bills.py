@@ -223,6 +223,7 @@ B = {
        ("Notebookcheck: Starlink dynamic pricing by region", "https://notebookcheck.net/Starlink-intros-dynamic-prices-of-up-to-156-a-month.1440188.0.html")]),
 }
 
+NO_GUIDES = {"starlink"}  # no /speed-test/<k> or /moving/<k> page exists for these
 EXTRA = {"frontier": ' · <a href="/bills/frontier-bill-went-up">Why your Frontier bill went up</a> · <a href="/guides/how-to-cancel-frontier">Cancel Frontier</a>',
          "starlink": ' · <a href="/bills/starlink-bill-went-up">Why your Starlink bill went up</a> · <a href="/save/lower-starlink-bill">Lower your Starlink bill</a>',
          "verizon": ' · <a href="/save/lower-verizon-fios-bill">Lower your Verizon Fios bill</a> · <a href="/guides/how-to-cancel-verizon-fios">Cancel Verizon Fios</a>',
@@ -286,7 +287,7 @@ def build(P, page_unused, save):
                 + f"<h2>How to lower your {esc(n)} bill</h2><ol class=\"steps\">" + "".join(f"<li>{esc(t)}</li>" for t in d["tips"]) + "</ol>"
                 + "<h2>Before you call: 6-point bill check</h2>" + cl_html()
                 + f"<h2>Asking {esc(n)} for a better rate</h2>" + SCRIPT
-                + f'<h2>More {esc(n)} help</h2><p><a href="/providers/{k}">{esc(n)} customer service numbers</a> · <a href="/speed-test/{k}">{esc(n)} speed test</a> · <a href="/moving/{k}">Moving {esc(n)} service</a> · <a href="/bills">All bill guides</a>' + EXTRA.get(k, "") + '</p>'
+                + f'<h2>More {esc(n)} help</h2><p><a href="/providers/{k}">{esc(n)} customer service numbers</a>' + ("" if k in NO_GUIDES else f' · <a href="/speed-test/{k}">{esc(n)} speed test</a> · <a href="/moving/{k}">Moving {esc(n)} service</a>') + f' · <a href="/bills">All bill guides</a>' + EXTRA.get(k, "") + '</p>'
                 + call_cta(n) + src_html(d["src"]))
         faq = [(f"Why did my {n} bill go up?", d["short"]),
                (f"Can I get {n} to lower my bill?", f"Often, yes. Call {n}, ask for the retention or loyalty team, and quote the price new customers get in your area. If they will not match it, compare other providers at your address."),

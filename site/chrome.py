@@ -27,7 +27,7 @@ def header(active=""):
             '<button type="button" class="yh-burger" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>'
             f'<nav class="yh-nav" aria-label="Main">{dd}<a class="yh-l" href="/bills">Lower Your Bill</a><a class="yh-l" href="/moving">Moving</a></nav>'
             f'<div class="yh-right"><a class="yh-call" href="tel:{PHONE_TEL}">{PHONE}<span>{PHONE_TXT}</span></a>'
-            f'<button type="button" class="yh-search" aria-expanded="false">{GLASS}<span>Search</span></button></div>'
+            f'<button type="button" class="yh-search" aria-label="Search by ZIP code" aria-expanded="false">{GLASS}<span>Search</span></button></div>'
             '</div>'
             '<div class="yh-sp"><div class="yw"><form class="yh-zf" onsubmit="var z=this.z.value.trim();if(/^\\d{5}$/.test(z)){location.href=\'/internet/\'+z}else{this.z.focus()}return false">'
             '<label for="yhz">Find internet providers by ZIP code</label><div><input id="yhz" name="z" inputmode="numeric" maxlength="5" placeholder="Enter ZIP code" autocomplete="postal-code"><button type="submit">Search providers</button></div></form></div></div>'
@@ -92,6 +92,13 @@ CSS = """
 .yh-zf div{display:flex;gap:10px;flex-wrap:wrap}
 .yh-zf input{flex:1;min-width:200px;max-width:340px;padding:13px 14px;border:1.5px solid #cfd8e1;border-radius:10px;font:600 17px Figtree,system-ui,sans-serif}
 .yh-zf button{background:#0a8f6a;color:#fff;border:0;border-radius:10px;padding:13px 20px;font:800 16px Figtree,system-ui,sans-serif;cursor:pointer}
+@media(min-width:961px) and (max-width:1240px){
+ .yh-row{gap:12px}.yh-nav{gap:0}.yh-right{gap:4px}
+ .yh-logo{font-size:21px;gap:8px}
+ .yh-b,.yh-l{font-size:15.5px;padding:12px 8px;gap:5px}
+ .yh-call{padding:10px 8px}
+ .yh-search{padding:12px 13px}.yh-search span{display:none}
+}
 @media(max-width:960px){
  .yh-row{min-height:64px;flex-wrap:wrap;gap:0;padding-top:8px;padding-bottom:8px}
  .yh-burger{display:flex}

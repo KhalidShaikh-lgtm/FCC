@@ -9,7 +9,7 @@ def crumbs(*items):
 def zipcta():
     return ('<div class="cta"><h3>Moving? See who serves your new address</h3><p>Enter the ZIP code of your new home to compare providers, speeds and support numbers.</p>'
             '<form onsubmit="var z=this.z.value.trim();if(/^\\d{5}$/.test(z)){location.href=\'/internet/\'+z}else{alert(\'Enter a 5-digit ZIP code\')}return false">'
-            '<input name="z" inputmode="numeric" maxlength="5" placeholder="New ZIP code" style="padding:12px 14px;border:0;border-radius:12px;font:600 16px inherit;width:170px"> '
+            '<input name="z" aria-label="ZIP code of your new home" inputmode="numeric" maxlength="5" placeholder="New ZIP code" style="padding:12px 14px;border:0;border-radius:12px;font:600 16px inherit;width:170px"> '
             '<button class="btn alt" type="submit">See providers</button></form></div>')
 
 TIMELINE = [

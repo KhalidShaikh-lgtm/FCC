@@ -15,7 +15,7 @@ ST = {k: set() for k in FCCNAME}
 TC = {k: collections.Counter() for k in FCCNAME}
 DOWN = {k: 0 for k in FCCNAME}
 allz = set()
-for f in glob.glob("/home/claude/zd/*-zips.json"):
+for f in sorted(glob.glob(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "zipdata", "out", "*-zips.json"))):
     st = os.path.basename(f)[:2].upper()
     d = json.load(open(f)); B = d["b"]
     inv = {v: k for k, v in FCCNAME.items()}
@@ -28,6 +28,7 @@ for f in glob.glob("/home/claude/zd/*-zips.json"):
             if (k, z, p[1]) not in seen:
                 TC[k][TECH.get(p[1], "other")] += 1; seen.add((k, z, p[1]))
 TOTAL = len(allz)
+if not TOTAL: raise SystemExit("No ZIP data found in zipdata/out: run the FCC workflow or check out the full repo")
 
 def spd(m): return (f"{m/1000:g} Gbps" if m >= 1000 else f"{m} Mbps")
 
@@ -433,7 +434,7 @@ canvas#spark{width:100%;height:70px;display:block;margin-top:14px;position:relat
   <div class="can" id="can"></div>
  <div id="pf" style="margin:16px auto;max-width:520px;text-align:center"><label for="pm" style="font-weight:700">What download speed do you pay for?</label><br><input id="pm" type="number" min="1" placeholder="e.g. 500" style="padding:10px 12px;border:1px solid var(--line);border-radius:10px;width:140px;font:inherit"> Mbps <button class="btn" id="pc" type="button" style="padding:10px 16px">Compare</button><p id="pr" style="margin:10px 0 0"></p></div>
   <div class="acts"><button class="btn" id="again" type="button">Test again</button><button class="btn alt" id="share" type="button" style="border:1.5px solid var(--line)">Copy result</button></div>
-  <form id="zf" style="margin-top:20px;text-align:center" onsubmit="var z=document.getElementById('zi').value.trim();if(/^\\d{5}$/.test(z)){location.href='/internet/'+z}else{alert('Enter a 5-digit ZIP code')}return false"><p style="margin:0 auto 8px;max-width:none"><b>Want faster or cheaper internet?</b> See who serves your address.</p><input id="zi" inputmode="numeric" maxlength="5" placeholder="Your ZIP code" style="padding:12px 14px;border:1.5px solid var(--line);border-radius:12px;font:600 16px var(--fb);width:170px"> <button class="btn" type="submit">See providers</button></form>
+  <form id="zf" style="margin-top:20px;text-align:center" onsubmit="var z=document.getElementById('zi').value.trim();if(/^\\d{5}$/.test(z)){location.href='/internet/'+z}else{alert('Enter a 5-digit ZIP code')}return false"><p style="margin:0 auto 8px;max-width:none"><b>Want faster or cheaper internet?</b> See who serves your address.</p><input id="zi" aria-label="ZIP code" inputmode="numeric" maxlength="5" placeholder="Your ZIP code" style="padding:12px 14px;border:1.5px solid var(--line);border-radius:12px;font:600 16px var(--fb);width:170px"> <button class="btn" type="submit">See providers</button></form>
  </div>
  <div class="hist" id="hist"></div>
  <noscript><p>The speed test needs JavaScript.</p></noscript>
@@ -502,14 +503,16 @@ save("/speed-test", page("/speed-test", "Free Internet Speed Test | YourBillChec
      ST_BODY + ST_EXTRA, faq, [("Home", SITE + "/"), ("Speed test", SITE + "/speed-test")]))
 
 # ---------- provider speed test pages ----------
+import build_help
 for _k in ["att","xfinity","spectrum","verizon","frontier","cox","optimum","centurylink","t-mobile"]:
     _p = P.get(_k)
     if not _p: continue
     _n = _p["name"]
+    _lights = f' and the <a href="/help/{_k}/lights">lights guide</a>' if build_help.PROV.get(_k, {}).get("tables") else ""
     _plans = ("<h2>Compare with your " + _n + " plan</h2><table><tr><th>Plan</th><th>Speed</th><th>Promo price</th></tr>" + "".join(f"<tr><td>{a}</td><td>{b}</td><td>{c}</td></tr>" for a, b, c in _p["plans"]) + "</table><p class=\"note\">" + _p.get("note","") + "</p>") if _p.get("plans") else ""
     _sup = "".join(f"<li>{a}: <b>{b}</b></li>" for a, b, c in _p["support"])
     _body = ST_BODY + f"""<p>This test measures your connection, so it works for any provider. Compare the result with the speed on your {_n} bill. Wi-Fi often shows less than a wired connection.</p>{_plans}
-<h2>Slower than your {_n} plan?</h2><ol class="steps"><li>Restart your {_n} modem or gateway.</li><li>Test again with a computer plugged in by Ethernet.</li><li>See <a href="/help/{_k}">{_n} troubleshooting</a> and the <a href="/help/{_k}/lights">lights guide</a> if there is one.</li><li>Still slow? Call {_n}:<ul>{_sup}</ul></li></ol>
+<h2>Slower than your {_n} plan?</h2><ol class="steps"><li>Restart your {_n} modem or gateway.</li><li>Test again with a computer plugged in by Ethernet.</li><li>See <a href="/help/{_k}">{_n} troubleshooting</a>{_lights}.</li><li>Still slow? Call {_n}:<ul>{_sup}</ul></li></ol>
 <p><a href="/speed-test">General speed test</a> · <a href="/moving/{_k}">Moving {_n} service</a> · <a href="/providers/{_k}">{_n} support numbers</a></p>"""
     _faq = [(f"How do I test my {_n} internet speed?", f"Press GO on this page with a device connected to your {_n} network, ideally by Ethernet, and compare the result with your plan."),
             (f"Why is my {_n} speed slower than advertised?", "Wi-Fi, distance from the router, busy devices and peak hours all reduce speed. Test by cable to see the line speed."),
