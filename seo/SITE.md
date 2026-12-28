@@ -14,6 +14,16 @@ if that skill is not available, follow `seo/PLAYBOOK.md` in this repo, which is 
 - Never claim to be the provider or affiliated with it. Never quote a price as guaranteed.
 
 ## Where traffic is (update weekly from the GSC snapshot)
+- Dec 28, 2026 (weekly PLAN, snapshot Nov 29-Dec 27, fresh): week Dec 21-27 vs Dec 14-20 (daily_28): site 0 clicks / 7 impressions
+  (was 0 / 5). The 28-day window no longer holds any pre-Nov 27 data, so it is now a clean demoted baseline: billing pages 0 clicks /
+  76 impressions / pos 48.3 (17 pages); location pages 2 clicks / 316 impressions / pos 49.3. The 2026-12-21 snapshot's billing 15 / 1,670 /
+  14.7 included Nov 22-26 data, so it is not a like-for-like comparison and a per-page weekly split is not derivable. Daily impressions
+  Dec 21-27: 1, 2, 1, 0, 2, 1, 0. Billing queries (28d): Xfinity moving fee/cost cluster (~29 impr, pos 37-84), 'why did my att bill go up'
+  (5, pos 44), xfinity/comcast data cap (5, pos 68-73), 'lower my comcast bill' variants (pos 56-67), 'federal subscriber line and access
+  recovery charge' (2, pos 98.5, FAQ added Dec 28), 'why is t mobile so expensive' (2, pos 54). query_7: 'centurylink' (pos 50), two
+  parked/generic. No rising billing query; no billing-intent query without a page. Conversions Dec 21-27: 0 calls, 0 leads, 0 reminders;
+  ZIP events 177-302/day, all but 1 'direct' = bots. No parked town/city page produced a call. Restart rule NOT met: hold continues.
+  Goals: Dec 15 missed; Jan 31 (300 billing clicks/week) not reachable; Feb 28 (calls + leads weekly) at risk.
 - Dec 21, 2026 (weekly PLAN, snapshot Nov 22-Dec 20, fresh): week Dec 14-20 vs Dec 7-13 (daily_28 for site totals; billing/location
   split = latest 28d minus the 2026-12-14 snapshot). Site: 0 clicks / 5 impressions (was 0 / 29). Billing pages: 0 clicks / ~1 impression
   (was 0 / 16 / pos 49.4); position not meaningful on 1 impression. Location pages: 0 clicks / ~0 new impressions (was 0 / 11). Daily
