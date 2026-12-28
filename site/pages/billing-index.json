@@ -44,12 +44,20 @@
 "t": "Why did my Optimum bill go up?"
 },
 {
+"p": "/bills/read-xfinity-bill",
+"t": "How to read your Xfinity bill, line by line"
+},
+{
 "p": "/bills/spectrum",
 "t": "Why is my Spectrum bill so high?"
 },
 {
 "p": "/bills/spectrum-bill-went-up",
 "t": "Why did my Spectrum bill go up?"
+},
+{
+"p": "/bills/spectrum-promo-ending",
+"t": "Spectrum promo ending: what happens to your price after 12 months"
 },
 {
 "p": "/bills/starlink",

@@ -22,7 +22,7 @@ B = {
   title='Why Is My Xfinity Bill So High? Promo, Gateway, TV Fees',
   desc='Why an Xfinity bill can climb: a promo rate ending, gateway rental, and Broadcast TV and Regional Sports fees. A line-by-line fee table and what to check first.',
   lead='Xfinity bills are mostly a story of promotions ending and TV fees that sit outside promo pricing.',
-  intro='Xfinity\'s price guarantees cover the base internet rate only, so the lines to inspect are the ones outside it: equipment (on plans that charge for it), Broadcast TV, Regional Sports and taxes. If the jump just happened, start with <a href="/bills/xfinity-bill-went-up">why your Xfinity bill went up</a>, then use the <a href="/save/xfinity-retention-department">Xfinity retention call script</a>.',
+  intro='Xfinity\'s price guarantees cover the base internet rate only, so the lines to inspect are the ones outside it: equipment (on plans that charge for it), Broadcast TV, Regional Sports and taxes. If the jump just happened, start with <a href="/bills/xfinity-bill-went-up">why your Xfinity bill went up</a>, then use the <a href="/save/xfinity-retention-department">Xfinity retention call script</a>. To decode each line, see <a href="/bills/read-xfinity-bill">how to read your Xfinity bill</a>.',
   short="Common reasons an Xfinity bill rises include a promotional rate ending, equipment rental, and TV fees (Broadcast TV and Regional Sports) that are not covered by promotional pricing.",
   after=("Xfinity sells many plans with a 12-month promotional rate, and some newer plans with a 1-year or 5-year price guarantee. "
          "When a 12-month promo ends, reviewers report the bill can rise by roughly $20 to $55 a month. "
@@ -44,7 +44,7 @@ B = {
   title='Why Is My Spectrum Bill So High? Promo, WiFi, Legacy Plan',
   desc='Why a Spectrum internet bill can climb: a promo rate ending, Advanced WiFi billed on some plans, and a reported 2026 increase on legacy plans. What to check.',
   lead='Three Spectrum-specific suspects: the end of the promotional rate, Advanced WiFi and an older legacy plan.',
-  intro='Spectrum has no data caps on internet, so overage is not the cause. Check for an older plan name on your bill and an Advanced WiFi line first. For the sudden-jump version of this question see <a href="/bills/spectrum-bill-went-up">why your Spectrum bill went up</a> and the <a href="/save/spectrum-retention-department">Spectrum retention call script</a>.',
+  intro='Spectrum has no data caps on internet, so overage is not the cause. Check for an older plan name on your bill and an Advanced WiFi line first. For the sudden-jump version of this question see <a href="/bills/spectrum-bill-went-up">why your Spectrum bill went up</a> and the <a href="/save/spectrum-retention-department">Spectrum retention call script</a>. If a promotion is about to end, see <a href="/bills/spectrum-promo-ending">what Spectrum bills become after the promo</a>.',
   short="A Spectrum bill can jump when the 12-month promotion ends, when Advanced WiFi is billed separately, and on TV accounts through the Broadcast TV surcharge.",
   after=("Reviewers describe Spectrum promotional prices as lasting 12 months (some bundles 24) and report the smallest plan rises by about $20 a month afterwards and most other plans by about $35. "
          "Separately, Cord Cutters News reported a $10 monthly increase on legacy Spectrum internet plans in 2026, so older plans can rise even without a promo ending."),
