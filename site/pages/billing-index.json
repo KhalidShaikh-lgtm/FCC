@@ -32,6 +32,10 @@
 "t": "Why did my Frontier bill go up?"
 },
 {
+"p": "/bills/mediacom-bill-went-up",
+"t": "Why did my Mediacom bill go up?"
+},
+{
 "p": "/bills/optimum",
 "t": "Why is my Optimum bill so high?"
 },
@@ -202,6 +206,10 @@
 {
 "p": "/save/lower-cox-bill",
 "t": "How to lower your Cox bill"
+},
+{
+"p": "/save/lower-mediacom-bill",
+"t": "How to lower your Mediacom bill"
 },
 {
 "p": "/save/lower-optimum-bill",

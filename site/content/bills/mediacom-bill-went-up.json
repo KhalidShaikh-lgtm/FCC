@@ -1,0 +1,134 @@
+{
+ "path": "/bills/mediacom-bill-went-up",
+ "title": "Why Did My Mediacom Bill Go Up? Promo End, Equipment and Fees",
+ "description": "Mediacom internet bill higher? Check first whether a promo ended: reported promo and standard prices differ by $35 to $60 a month by tier. What to check and what to say. Checked December 28, 2026.",
+ "h1": "Why did my Mediacom bill go up?",
+ "lead": "A promotional price ending is one likely cause, and we found no Mediacom rate announcement. Here is how to check which one hit you.",
+ "short_answer": "HighSpeedInternet.com reported in August 2026 that Mediacom promo prices of $30 to $95 a month rise to standard prices of $65 to $150 when the 2 to 5 year promo ends, plus equipment lease fees. We found no Mediacom-published internet price-increase notice for 2026. Compare your bill with your rate card and call 855-633-4226.",
+ "chips": [
+  "Why it went up",
+  "Sources listed"
+ ],
+ "crumbs": [
+  [
+   "Home",
+   "/"
+  ],
+  [
+   "Lower your bill",
+   "/bills"
+  ],
+  [
+   "Why your Mediacom bill went up",
+   "/bills/mediacom-bill-went-up"
+  ]
+ ],
+ "cta_provider": "Mediacom",
+ "sections": [
+  {
+   "h2": "Check first: did your promo end?",
+   "body_html": "<p>Mediacom says its pricing \"may be subject to promotional rates\" and that fees for equipment rental, installation and early termination may apply (Mediacom's broadband disclosure page, last updated February 20, 2026). Mediacom's Internet 2 Gig and Xtream Connect offer terms say the price applies only while you keep every service and piece of equipment in the package; cancel one item and then-current standard rates apply. So a bill that jumps with no letter can be the end of a promo or a package change.</p>"
+  },
+  {
+   "h2": "Reported promo vs standard prices",
+   "body_html": "<p>HighSpeedInternet.com (August 14, 2026) lists these figures for new customers. They are third-party figures, not a Mediacom rate card, and Mediacom can change them at any time. The difference column is our arithmetic from the reported numbers; HighSpeedInternet.com's own text says the increase is \"between $35 and $55\", which does not match its 1 Gig figures.</p>",
+   "table": {
+    "head": [
+     "Plan",
+     "Reported promo",
+     "Promo length",
+     "Reported standard price",
+     "Difference"
+    ],
+    "rows": [
+     [
+      "Internet 300",
+      "$30/mo",
+      "2 years",
+      "$65/mo",
+      "+$35"
+     ],
+     [
+      "Internet 1 Gig",
+      "$50/mo",
+      "3 years",
+      "$110/mo",
+      "+$60"
+     ],
+     [
+      "Internet 2 Gig",
+      "$70/mo",
+      "3 years",
+      "$120/mo",
+      "+$50"
+     ],
+     [
+      "Internet 5 Gig",
+      "$95/mo",
+      "5 years",
+      "$150/mo",
+      "+$55"
+     ]
+    ]
+   }
+  },
+  {
+   "h2": "Equipment and one-time charges",
+   "body_html": "<p>HighSpeedInternet.com attributes these to Mediacom's 2026 rate card: Advanced WiFi 6 $10 a month, Advanced WiFi 6 Plus $15, Advanced WiFi 7 $15, and $10 for each additional WiFi 7 device. It also reports a $25 activation fee and up to $75 for installation, and says the advertised promo prices already include a $10 AutoPay and paperless discount, so losing it adds $10 a month. Mediacom's own page says you can lease a modem or buy your own; a purchased modem must be DOCSIS 3.0 or 3.1 or on Mediacom's compatible list. If your promo has ended and you see a lease line, ask about using your own modem. During a promo, equipment is usually part of the package, and removing it can end the promo price. Ask first.</p>"
+  },
+  {
+   "h2": "Data overage: only on some plans",
+   "body_html": "<p>Mediacom's additional terms list Internet 300, 1 Gig and 2 Gig as unlimited with no usage fee, and list a slowdown (up to 50% on some plans) above very high monthly usage. Bolt fixed wireless plans (2,000 GB) and some grandfathered plans can have caps (for example 400 GB) and \"$10 for each additional whole or partial block of 50 GB\". If an extra $10 or $20 appeared, check whether you are on a capped plan.</p>"
+  },
+  {
+   "h2": "What to say when you call",
+   "body_html": "<p>Mediacom's disclosure page lists customer service at 1-855-633-4226, open 24 hours a day, 7 days a week. We found no separate retention number. Say:</p><ol class=\"steps\"><li><b>Name the change.</b> \"My bill went from $___ to $___. Did a promotion end?\"</li><li><b>Ask for today's price.</b> \"What does a new customer pay for my speed at my address? Is there a lower tier or a new promotion I qualify for?\"</li><li><b>Ask about credits.</b> \"Is the AutoPay and paperless discount applied? If I use my own modem, would that end any promotion I have?\"</li><li><b>Ask for it in writing.</b> Get the new price, how long it lasts and the date it changes.</li></ol><p>We cannot promise Mediacom will lower your price; offers vary by address. If you qualify for a program such as SNAP, Medicaid or Lifeline, Mediacom's Xtream Connect plan is a low-cost option with a 5-year price lock. It is for new subscribers with no Mediacom balance, so current customers may not qualify; ask (see the Mediacom page below).</p>"
+  },
+  {
+   "h2": "You may not need to switch",
+   "body_html": "<p>If a lower tier and a corrected equipment line get you near what you expected, staying is the simplest choice. If not, check which providers serve your address on our <a href=\"/guides/internet-price-increases-2026\">2026 internet price increases tracker</a> and the guide <a href=\"/guides/why-internet-bill-went-up\">why your internet bill went up</a>. See also <a href=\"/save/lower-mediacom-bill\">how to lower your Mediacom bill</a>. Ask Mediacom about any early termination fee before you cancel.</p>"
+  }
+ ],
+ "faq": [
+  [
+   "Did Mediacom raise internet prices in 2026?",
+   "We found no Mediacom-published internet price-increase notice for 2026. The increases HighSpeedInternet.com describes are the gap between promo and standard prices. A December 2025 local news item (Crittenden Press) covered TV surcharge and package increases from January 1, 2026 in Marion, Kentucky, not internet."
+  ],
+  [
+   "How do I reach Mediacom about my bill?",
+   "Mediacom's disclosure page lists customer service at 1-855-633-4226, available 24 hours a day, and a customer portal contact form."
+  ],
+  [
+   "Does Mediacom have data caps?",
+   "Mediacom's terms list its current Internet 300, 1 Gig and 2 Gig plans as unlimited with no usage fee. Bolt fixed wireless and some grandfathered plans can carry caps, with a $10 charge per additional 50 GB block."
+  ]
+ ],
+ "sources": [
+  [
+   "HighSpeedInternet.com: What do you actually pay for Mediacom Internet? (Aug 14, 2026)",
+   "https://www.highspeedinternet.com/resources/mediacom-real-costs"
+  ],
+  [
+   "Mediacom: Internet and broadband disclosures (updated Feb 20, 2026)",
+   "https://mediacomcable.com/legal/internet-broadband-disclosures"
+  ],
+  [
+   "Mediacom: Additional terms and conditions",
+   "https://mediacomcable.com/legal/additional-terms-and-conditions"
+  ],
+  [
+   "Mediacom: Xtream Connect",
+   "https://mediacomcable.com/xtream-connect"
+  ],
+  [
+   "Mediacom: Internet 2 Gig offer",
+   "https://mediacomcable.com/landing/2gig-internet"
+  ],
+  [
+   "Crittenden Press: Mediacom prices going up in 2026 (Dec 23, 2025)",
+   "https://crittendenpress.blogspot.com/2025/12/mediacom-prices-going-up-in-2026.html"
+  ]
+ ],
+ "checked": "December 28, 2026",
+ "date": "2026-12-28"
+}
