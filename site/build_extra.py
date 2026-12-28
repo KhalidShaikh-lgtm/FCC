@@ -31,7 +31,7 @@ FEES = {
  "broadcast-tv-fee": ("Broadcast TV fee",
   "The Broadcast TV fee is a monthly charge cable TV providers add for carrying local channels such as ABC, CBS, NBC and FOX. It is not a government fee or tax, and providers can raise it even during a promotion.",
   "Local stations charge TV providers for the right to carry them (retransmission fees). Instead of building that cost into the package price, many providers list it as a separate line. Xfinity says its Broadcast TV Fee is not set by the government and can change, even during a promotion or contract, with notice.",
-  [("Xfinity", "Itemized on legacy TV packages; Xfinity's newer 2026 TV packages fold it into one price"),
+  [("Xfinity", "Itemized on many TV packages; some newer packages may include it in the price (check your bill)"),
    ("Spectrum", "Broadcast TV surcharge on TV accounts; Spectrum's offer terms have listed it at up to $21.00/mo"),
    ("Optimum", "TV broadcast fee of $9.99/mo (reported)"),
    ("Verizon Fios TV", "Broadcast TV fee on Fios TV bills")],

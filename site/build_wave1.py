@@ -69,8 +69,10 @@ BE.FEES["verizon-administrative-charge"] = ("Verizon Administrative and Telco Re
    "Remove lines or devices you do not use; the charge is per line."],
   [("Is the Administrative and Telco Recovery Charge a tax?", "No. Verizon says it is not a governmental tax or a government-imposed fee."),
    ("Can I get it removed?", "Not as a separate item. It applies to every line, so the practical way to lower it is to cancel lines you do not use or compare carriers' all-in prices."),
+   ("Is the Federal Subscriber Line and Access Recovery Charge the same thing?", "No. That line is a home phone (landline) charge. Verizon's billing glossary describes the federal subscriber line charge as an FCC-authorized surcharge billed on each local telephone line, and the federal access recovery charge as a surcharge that helps the carrier cover the costs of federal, state and local regulations. The Administrative and Telco Recovery Charge is a separate per-line charge on Verizon wireless bills. If you see a subscriber line charge but have no home phone line, ask Verizon which line it is billed on."),
    ("Did Verizon settle a lawsuit over this charge?", "Verizon agreed to a settlement of a lawsuit over how the administrative fee was disclosed and said it denied wrongdoing. It also said it will keep charging the fee and may raise it.")],
   [("Verizon: about taxes, fees and mobile surcharges", "https://www.verizon.com/support/surcharges"),
+   ("Verizon: billing glossary (subscriber line and access recovery charges)", "https://www.verizon.com/support/consumer/account/understand-bill/billing-glossary"),
    ("Android Authority: Verizon administrative charge rises $0.20 per line (Dec 2024)", "https://www.androidauthority.com/verizon-admin-fee-increase-3505347"),
    ("Android Authority: Verizon settlement and continued charge", "https://www.androidauthority.com/verizon-administrative-and-telco-recovery-charge-2024-3403672")])
 BE.TITLES["verizon-administrative-charge"] = "Verizon Administrative and Telco Recovery Charge Explained"
@@ -90,8 +92,8 @@ BE.EXTRA["xfinity-data-overage"] = ('<p>Not sure an overage is the reason your X
     + TRK + ' lists dated increases by provider.</p>')
 
 BE.TITLES["verizon-administrative-charge"] = "Admin & Telco Recovery Charge on Verizon: What It Means"
-BE.DESCS["verizon-administrative-charge"] = ("The Administrative and Telco Recovery Charge is a per-line Verizon Wireless fee, not a tax. "
-                                             "What Verizon says it covers, how it has risen and how to keep it down.")
+BE.DESCS["verizon-administrative-charge"] = ("Verizon's Admin and Telco Recovery Charge is a per-line wireless fee, not a tax. What it covers, "
+                                             "how it differs from the home phone access recovery charge.")
 BE.H1S["verizon-administrative-charge"] = "Verizon's Administrative and Telco Recovery Charge: what it means"
 BE.LEADS["verizon-administrative-charge"] = "A per-line charge on Verizon wireless bills. Verizon says it is not a tax or a government fee."
 BE.EXTRA["verizon-administrative-charge"] = ('<p>Other carriers bill similar per-line charges under different names: see '
@@ -226,8 +228,8 @@ WENT = {
         ("Xfinity: broadcast TV and regional sports fees in new TV packages", "https://www.xfinity.com/pricechange/?linkId=110641971"),
         ("HighSpeedInternet.com: what you actually pay for Xfinity (Jan 2026)", "https://highspeedinternet.com/resources/xfinity-real-costs")]),
  "spectrum": dict(slug="spectrum-bill-went-up", name="Spectrum", kw="why did my spectrum bill go up", save="/save/lower-spectrum-bill", bill="/bills/spectrum",
-   short="A large Spectrum jump often points to a promotion ending: HighSpeedInternet.com reports internet prices rise at least $20 a month then, typically $35 on plans other than Internet Advantage. Separately, Spectrum added $10 a month to legacy Flagship, Ultra and Gig internet plans from June and July 2026, and Wi-Fi equipment fees are reported at $5 to $10. The reported 2026 increase applied to legacy plans.",
-   rows=[("June to July 2026", "Spectrum confirmed a $10 monthly increase for customers on legacy Flagship, Ultra and Gig internet plans. Most of those customers also got faster speeds (Flagship 400 to 500 Mbps, Ultra 600 Mbps to Gig). Legacy TV Essentials rose $4, from $31 to $35.", "Legacy plan customers", "Cord Cutters News"),
+   short="A large Spectrum jump often points to a promotion ending: HighSpeedInternet.com reports internet prices rise at least $20 a month then, typically $35 on plans other than Internet Advantage. Separately, Cord Cutters News reports Spectrum added $10 a month to legacy Flagship, Ultra and Gig internet plans from June and July 2026, and Wi-Fi equipment fees are reported at $5 to $10. The reported 2026 increase applied to legacy plans.",
+   rows=[("June to July 2026", "Cord Cutters News reports Spectrum confirmed a $10 monthly increase for customers on legacy Flagship, Ultra and Gig internet plans. Most of those customers also got faster speeds (Flagship 400 to 500 Mbps, Ultra 600 Mbps to Gig). Legacy TV Essentials rose $4, from $31 to $35.", "Legacy plan customers", "Cord Cutters News"),
          ("July 2024", "Spectrum raised internet prices about $3 a month, and about $4 on retired plans.", "Many internet customers", "The Desk"),
          ("Promotions", "Several Spectrum tiers are introductory rates that move to a standard rate later. CableTV.com reports Spectrum price guarantees of one to three years depending on how many services you have.", "Customers on promo plans", "WhistleOut, CableTV.com (reported)"),
          ("Wi-Fi equipment", "A Spectrum-supplied Wi-Fi router is billed monthly, reported at $5 to $10 depending on the plan, and Wi-Fi pods are billed separately.", "Customers using Spectrum Wi-Fi", "CableTV.com, WhistleOut")],
@@ -235,7 +237,7 @@ WENT = {
          "Look for a bill message or notice. The June 2026 changes were communicated to customers before they took effect.",
          "Look for lines named Wi-Fi, Advanced Wi-Fi or Wi-Fi pod and note when they first appeared."],
    more=[("/fees/spectrum-wifi-fee", "Spectrum Wi-Fi fee"), ("/fees/broadcast-tv-fee", "Broadcast TV fee"), ("/fees/modem-router-rental-fee", "Modem and router rental")],
-   faq=[("Why did my Spectrum bill go up $10?", "If you are on a legacy Flagship, Ultra or Gig internet plan, Spectrum confirmed a $10 increase reported from June and July 2026. Check your plan name and bill notice."),
+   faq=[("Why did my Spectrum bill go up $10?", "If you are on a legacy Flagship, Ultra or Gig internet plan, Cord Cutters News reports Spectrum confirmed a $10 increase reported from June and July 2026. Check your plan name and bill notice."),
         ("Can I avoid the Spectrum increase?", "Reports say current Spectrum plans were not part of the 2026 increase, so ask the agent to price a current plan at your address and compare it with your legacy rate."),
         ("Does Spectrum charge for the modem?", "Spectrum's modem is included. The Wi-Fi router is billed separately if you use Spectrum's, and not at all if you use your own.")],
    src=[("Cord Cutters News: another big price hike for Spectrum customers", "https://cordcuttersnews.com/another-big-price-hike-is-coming-to-spectrum-customers/"),
@@ -314,7 +316,8 @@ def _script(n, steps_, outcome, route):
             f'<p><b>You may not need to switch.</b> If the new price is acceptable, or the call gets your bill back close to the old amount, staying put is a fine result. Only switch if it clearly saves money after the promotion ends. '
             f'More on this: <a href="/guides/internet-price-increases-2026">2026 price increase tracker</a> · <a href="/guides/why-internet-bill-went-up">why bills go up</a> · <a href="/guides/do-bill-negotiation-services-work">do negotiation services work?</a></p>')
 
-WENT["att"].update(checked="December 1, 2026", date="2026-12-01")
+WENT["att"].update(checked="December 1, 2026", date="2026-12-01",
+ extra_links=' \u00b7 <a href="/save/att-retention-department">AT&amp;T retention call script</a> \u00b7 <a href="/guides/how-to-cancel-att">How to cancel AT&amp;T</a>')
 WENT["xfinity"].update(
  checked="December 1, 2026", date="2026-12-01",
  title="Comcast Xfinity Price Increase 2026: Why Your Bill Went Up",
@@ -379,7 +382,6 @@ WENT["spectrum"]["src"] = WENT["spectrum"]["src"] + [("CableTV.com: Spectrum mul
     ("Yahoo Finance: Spectrum price changes (2024, 2025 increases)", "https://finance.yahoo.com/news/spectrum-plans-3-major-changes-190300141.html"),
     ("HighSpeedInternet.com: what you actually pay for Spectrum", "https://highspeedinternet.com/resources/spectrum-real-costs"),
     ("CableTV.com: change or cancel Spectrum service", "https://www.cabletv.com/spectrum/change-or-cancel"),
-    ("CableTV.com: Spectrum multi-year price guarantee", "https://www.cabletv.com/spectrum/multi-year-price-guarantee"),
     ("PCWorld: threatening to cancel Comcast or Spectrum (July 2025)", "https://www.pcworld.com/article/2835433/got-comcast-or-spectrum-internet-nows-a-great-time-to-threaten-youll-cancel.html")]
 
 # ---- Frontier went-up page (new)
@@ -450,7 +452,7 @@ WENT["cox"]["faq"] = WENT["cox"]["faq"] + [("Did Cox raise prices in 2026?", "Po
     ("My Cox promo rate ended. How much more will I pay?", "Reviewers report about $10 to $20 a month more after a two-year promotion. Your exact price is the standard rate for your plan, so compare it with the new-customer price at your address and ask the retention team for a current offer.")]
 WENT["verizon"].update(
  checked="November 27, 2026", date="2026-11-27",
- title="Verizon Fios Bill Went Up? Why and What to Do (2026)",
+ title="Verizon Fios Bill Went Up $5? Why and What to Do (2026)",
  desc="Verizon Fios bill went up $5 or more? We found no confirmed 2026 Fios internet increase. Check an ended promo, Auto Pay credit, misc. charges, TV fees.",
  lead="We did not find a confirmed 2026 Fios internet price increase, so the line that rose is more likely a credit, a miscellaneous charge or a TV fee.",
  extra_links=' \u00b7 <a href="/guides/internet-promo-ended">When your promo ends</a> \u00b7 <a href="/guides/why-internet-bill-went-up">Why internet bills go up</a>',
@@ -626,13 +628,18 @@ SAVE = {
  "cox": dict(slug="lower-cox-bill", name="Cox", went="/bills/cox-bill-went-up", bill="/bills/cox",
    short="To lower a Cox bill, compare your rate with the new-customer price for your address, ask about equipment and data charges, and ask what changes as Cox moves into Spectrum. Existing promotions are reported to be honored.",
    asks=[("Quote the new-customer price", "Cox, like most cable providers, offers lower prices to new customers. Look up the price for your address and quote it to the retention team."),
-         ("Remove equipment rental", "Cox's Panoramic Wifi equipment rental is reported at $15 a month (HighSpeedInternet.com). A compatible modem and router you own can replace it."),
-         ("Check the data allowance", "Cox plans have historically had a 1,280 GB allowance with $10 per extra 50 GB. Ask whether yours does, and what unlimited costs."),
+         ("Remove equipment rental", "Allconnect reported the Cox Panoramic Wifi gateway rental at $13 a month (February 2025). Cox says you can use your own modem and router, though it will not support your home network unless you rent its gateway."),
+         ("Check the data allowance", "Cox's data page lists a 1.25 TB allowance with $10 per extra 50 GB, up to $100 a month, on capped plans. A November 2026 Programming Insider report says current plans include unlimited data from September 16, 2026, but Cox's own data page still lists the 1.25 TB allowance, so ask whether yours is still capped."),
          ("Ask about the Spectrum transition", "Reports in September 2026 say Cox customers keep current pricing and equipment for now, are not forced onto Spectrum plans, and can call Spectrum to switch. Ask for the price both ways before deciding."),
          ("Keep your promotion terms", "Reports say existing promotions and commitments will be honored. Ask for your end date in writing.")],
    alt="If Cox will not move on price, compare fiber and 5G home internet where available. Check each provider's price after the promotion ends.",
+   title="Lower Your Cox Bill: What to Ask For and What to Say",
+   desc="How to lower a Cox bill: quote the new-customer price, ask about the gateway rental (reported at $13/mo), check data charges and what the Spectrum move changes.",
    src=[("CableTV.com: Cox-Spectrum merger and prices", "https://www.cabletv.com/news/cox-spectrum-merger-will-price-increase"),
-        ("CableTV.com: internet provider data caps", "https://www.cabletv.com/internet/brand-data-caps"),
+        ("Cox: data usage (1.25 TB allowance, $10 per 50 GB, $100 max)", "https://www.cox.com/residential/internet/learn/data-usage.html"),
+        ("Allconnect: Cox Panoramic Wifi ($13/mo rental, Feb 2025)", "https://www.allconnect.com/providers/cox-communications/panoramic-wifi"),
+        ("Cox: Panoramic Wifi (own equipment and support)", "https://cox.com/residential/internet/panoramic-wifi.html"),
+        ("Programming Insider: what changed when Cox became Spectrum (data caps)", "https://programminginsider.com/what-changed-when-cox-internet-became-spectrum/"),
         ("CompareInternet: internet price increase 2026 tracker", "https://www.compareinternet.com/blog/internet-price-increase-2026/")]),
 }
 
@@ -706,7 +713,7 @@ def build_guides(save):
              ("Verizon Wireless", "Regulatory Charge $0.21 to $0.26 per voice line. We found no confirmed Fios internet increase in 2026.", "Nov 1, 2026", "Provider page"),
              ("Starlink", "Plan prices rose in June 2026; kit rental fee added and reported removed; area-based pricing.", "June to July 2026", "Reported"),
              ("Starlink", "Area-based pricing widened: Residential customers in at least eight states told their rate rises 10% to 20%, for example one customer reported Residential Max going from $130 to $156. New customers in some cities, such as Boston, San Francisco and New York, were reportedly offered lower prices. Starlink has not announced the change in a press release or blog post; it has explained area-based pricing in customer notices and on a support page.", "Late Oct to Nov 2026", "Reported (ModemGuides, TechSpot, citing PCMag)"),
-             ("CenturyLink", "Voice feature charges raised by up to $2 in some states.", "2026", "State filing")]
+             ("CenturyLink", "Voice feature charges raised by up to $2 in Utah from March 1, 2026 (other states may vary).", "2026", "State filing")]
     body = (author.box("December 1, 2026") + short("In 2026 the clearest confirmed increases were Spectrum's $10 on legacy internet plans and AT&T's $5 on Fiber and Internet, the latest on most AT&T Internet plans activated before June 2024, from December 1, 2026 (phased in over one to three bills). Xfinity's December 11 changes, as reported, cover TV, voice and TV boxes; the reported notice does not list internet plan prices. Starlink raised some area prices 10% to 20% (reported). We label confirmed and reported changes.")
             + "<h2>Provider-by-provider tracker</h2>"
             + tbl(["Provider", "What changed", "When", "How we know"], [(f"<b>{esc(w)}</b>", esc(x), esc(y), esc(z)) for w, x, y, z in trows])
@@ -828,7 +835,7 @@ def build_fees_hub(save):
             ("Recovery and regulatory fees", "Wireless and others", "Provider-set recovery charges outside the plan price.", "Rarely", "recovery-and-regulatory-fees"),
             ("Installation and activation", "New service", "One-time setup charges.", "Often waived", "installation-and-activation-fee"),
             ("Unreturned equipment", "After cancelling", "Charged if rented gear is not returned on time.", "Yes, by returning it", "unreturned-equipment-fee")]
-    extra = [("Late payment fee", "Reported at $8.95 for Spectrum and $13 for Xfinity (CableTV.com).", "Yes, with Auto Pay or a reminder"),
+    extra = [("Late payment fee", "Charged when a payment arrives after the due date. Amounts vary by provider; check your provider's fee schedule.", "Yes, with Auto Pay or a reminder"),
              ("Paper bill fee", "Some providers charge or withhold a discount for paper billing.", "Yes, go paperless")]
     body = (author.box(CHECKED) + short("Most surprise charges on an internet or TV bill are provider fees, not taxes: TV broadcast and sports fees, equipment and Wi-Fi rental, recovery fees, data overages, and one-time setup or non-return charges. Many can be avoided or negotiated, and a few cannot.")
             + "<h2>The complete list</h2>"
@@ -838,7 +845,11 @@ def build_fees_hub(save):
             + "<h2>How to check your own bill</h2>" + steps(["Put your last bill next to the plan price you were quoted.", "Circle every line that is not the plan price or a tax.",
                 "Look each one up above. Note whether it is avoidable.", "Call and ask about each avoidable line, using our <a href=\"/bills\">call script</a>."])
             + '<p><a href="/guides/why-internet-bill-went-up">Why did my bill go up?</a> · <a href="/guides/internet-price-increases-2026">2026 price increases</a></p>'
-            + BE.cta())
+            + BE.cta()
+            + BE.srcs([("Xfinity: most common taxes, fees and surcharges", "https://www.xfinity.com/support/articles/most-common-taxes-fees-surcharges-on-your-bill"),
+                       ("Xfinity: data usage and overage charges", "https://www.xfinity.com/support/internet/data-usage-exceed-usage"),
+                       ("BroadbandNow: Spectrum Internet deals (Wi-Fi fee and own router)", "https://broadbandnow.com/Spectrum-Internet-deals"),
+                       ("Verizon: about taxes, fees and mobile surcharges", "https://www.verizon.com/support/surcharges")], CHECKED))
     save("/fees", page("/fees", "Internet Bill Fees Explained: Common Extra Charges", "What each extra charge on an internet or TV bill means (equipment, Wi-Fi, broadcast TV, recovery fees, overages) and which ones you may be able to avoid.",
          "Internet bill fees explained", "What each extra charge on your bill is, which providers we have seen charge it and which you can avoid.", body,
          faqs([("What are hidden fees on an internet bill?", "Charges outside the advertised plan price: equipment and Wi-Fi rental, TV broadcast and sports fees, recovery fees, data overages, and one-time setup or non-return charges."),

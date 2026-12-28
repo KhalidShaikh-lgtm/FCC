@@ -101,7 +101,7 @@ B = {
        ("Verizon: equipment return and unreturned equipment fees", "https://www.verizon.com/support/consumer/equipmentreturn"),
        ("PhoneArena: Fios customers report a $5 increase (Jan 2025)", "https://www.phonearena.com/news/Second-Verizon-price-hike-announced-in-less-than-a-month_id166996")]),
  "t-mobile": dict(
-  title='T-Mobile Home Internet Bill Too High? Fees to Check',
+  title='Why Is T-Mobile Home Internet So Expensive? Fees to Check',
   desc='T-Mobile Home Internet has no gateway rental fee, but some plans bill taxes and fees on top of the price. See which charges and discounts your bill has.',
   lead='For T-Mobile Home Internet, equipment is usually not the issue; check taxes and fees, and whether your discounts still apply.',
   intro='The standard 5G gateway carries no rental fee, so look at fees and at whether your discount still applies. If the jump just happened, see <a href="/bills/t-mobile-bill-went-up">why your T-Mobile bill went up</a>; to leave, see <a href="/guides/how-to-cancel-t-mobile-home-internet">how to cancel T-Mobile Home Internet</a>. You may not need to switch: if your plan is still inside its price guarantee, leaving it alone can be the right call, though taxes and fees can still rise during the guarantee.',
@@ -146,7 +146,7 @@ B = {
   title='Why Is My Cox Bill So High? Price Lock and Gateway Fee',
   desc='What raises a Cox internet bill: a price lock ending, the $13/mo Panoramic Wifi gateway rental, extra data over 1.25 TB, and TV surcharges. Sources listed.',
   lead='For Cox the main suspects are a price lock or promotion that ended and the Panoramic Wifi gateway being billed monthly.',
-  intro='Charter closed its Cox purchase on August 20, 2026, so check which brand name appears on your bill. The charges below are the ones Cox and reviewers describe. For a recent jump see <a href="/bills/cox-bill-went-up">why your Cox bill went up</a> and <a href="/guides/how-to-cancel-cox">how to cancel Cox</a>.',
+  intro='Charter has completed its purchase of Cox (reported), so check which brand name appears on your bill. The charges below are the ones Cox and reviewers describe. For a recent jump see <a href="/bills/cox-bill-went-up">why your Cox bill went up</a> and <a href="/guides/how-to-cancel-cox">how to cancel Cox</a>.',
   short="Cox bills usually rise when a 12- or 24-month price lock ends and when the Panoramic Wifi gateway starts being billed. Cox's own page still lists a 1.25 TB monthly data allowance.",
   after=("Many Cox plans carry a price lock of up to 24 months, and Cox has offered new customers Panoramic Wifi free for 24 months as a limited-time offer. After that, the plan moves to the standard rate and the gateway is billed monthly (Cox values its 24-month free offer at $360, about $15 a month; Allconnect reported $13 a month in February 2025). "
          "Cox's own data usage page still says all Cox Internet plans include 1.25 TB of data a month, with unlimited or 500 GB extra data sold as add-ons; a November 2026 report (Programming Insider) says current plans include unlimited data as of September 16, 2026, while older plans may still be capped, so check your bill for any overage line."),
@@ -188,13 +188,13 @@ B = {
   desc='Why is my CenturyLink bill so high? See how leased modem and Wi-Fi equipment, phone features and other charges can add to your internet rate.',
   lead='For CenturyLink, the internet rate may be locked while leased equipment and phone features are not, so the total can still creep up (check your plan terms).',
   intro='The CenturyLink Price for Life notice says charges other than the internet rate, including leased equipment, are not protected. If your bill just jumped, see <a href="/bills/centurylink-bill-went-up">why your CenturyLink bill went up</a>; to leave, see <a href="/guides/how-to-cancel-centurylink">how to cancel CenturyLink</a>. If the equipment line is the only extra, your own compatible modem may fix it without switching.',
-  short="CenturyLink internet is mostly priced month to month, but leased equipment and other charges are not price-protected and can rise. Its Quantum Fiber business was sold to AT&T in 2026.",
+  short="CenturyLink internet is mostly priced month to month, but leased equipment and other charges are not price-protected and can rise. Its Quantum Fiber business was reported sold to AT&T in 2026.",
   after=("CenturyLink and Quantum Fiber have offered 'Price for Life' on the internet rate. CenturyLink says other rates, fees and charges on the account, including leased equipment, are not protected and may increase. "
          "Leased modem and Wi-Fi equipment has been billed at about $15 a month in Quantum Fiber offers."),
   fees=[("Leased modem / Wi-Fi", "About $15/mo when leased", "Yes", "You can use your own compatible modem and router."),
         ("Charges outside Price for Life", "Varies", "No", "Equipment and phone features are not protected."),
         ("Unreturned equipment", "Up to $200 per leased item", "Yes", "Return the old modem within 30 days when you switch or cancel."),
-        ("Phone (voice) features", "Raised by up to $2 in some states, 2026", "Yes", "Remove phone features you do not use.")],
+        ("Phone (voice) features", "Raised by up to $2 in Utah from March 1, 2026 (other states may vary)", "Yes", "Remove phone features you do not use.")],
   tips=["Check whether you are leasing a modem; your own compatible modem removes that line.",
         "On DSL? Ask whether fiber is now available at your address. It is often similar money for far more speed.",
         "Remove home phone features you no longer use.",
@@ -224,10 +224,10 @@ B = {
 }
 
 EXTRA = {"frontier": ' · <a href="/bills/frontier-bill-went-up">Why your Frontier bill went up</a> · <a href="/guides/how-to-cancel-frontier">Cancel Frontier</a>',
-         "starlink": ' · <a href="/bills/starlink-bill-went-up">Why your Starlink bill went up</a> · <a href="/save/lower-starlink-bill">Lower your Starlink bill</a>',
+         "starlink": ' · <a href="/bills/starlink-bill-went-up">Why your Starlink bill went up</a> · <a href="/save/lower-starlink-bill">Lower your Starlink bill</a> · <a href="/guides/amazon-leo-vs-starlink">Amazon Leo vs Starlink</a>',
          "verizon": ' · <a href="/save/lower-verizon-fios-bill">Lower your Verizon Fios bill</a> · <a href="/guides/how-to-cancel-verizon-fios">Cancel Verizon Fios</a>',
          "xfinity": ' · <a href="/fees/xfinity-moving-transfer-fee">Xfinity moving fee</a> · <a href="/guides/how-to-cancel-xfinity">Cancel Xfinity</a>',
-         "t-mobile": ' · <a href="/guides/how-to-cancel-t-mobile-home-internet">Cancel T-Mobile Home Internet</a>',
+         "t-mobile": ' · <a href="/bills/t-mobile-bill-went-up">Why your T-Mobile bill went up</a> · <a href="/guides/how-to-cancel-t-mobile-home-internet">Cancel T-Mobile Home Internet</a> · <a href="/guides/internet-price-increases-2026">2026 price increase tracker</a>',
          "centurylink": ' · <a href="/bills/centurylink-bill-went-up">Why your CenturyLink bill went up</a> · <a href="/guides/how-to-cancel-centurylink">Cancel CenturyLink</a> · <a href="/save/lower-centurylink-bill">Lower your CenturyLink bill</a>',
          "optimum": ' · <a href="/save/lower-optimum-bill">Lower your Optimum bill</a> · <a href="/bills/optimum-bill-went-up">Why your Optimum bill went up</a>'}
 
@@ -238,8 +238,11 @@ FAQ4 = {
  "starlink": ("Is the Starlink kit rental fee still on my bill?", "Starlink added a $10 a month kit rental fee in June 2026, reported to apply mainly to new residential rental orders. It was then reported removed for some new orders in July 2026. If you see a kit fee, ask Starlink whether it applies to your order."),
  "spectrum": ("Does Spectrum charge for a modem or Wi-Fi router?", "Reviewers report that Spectrum includes the modem but bills Advanced WiFi monthly on some plans, and that some faster tiers include it. If your plan charges for Advanced WiFi, using your own Wi-Fi router can remove that line. Check your bill to see which applies to you."),
  "centurylink": ("Is my CenturyLink modem rental covered by Price for Life?", "Don't assume so. CenturyLink's offer terms say leased equipment rates are subject to change, so check whether your Price for Life terms cover equipment. If your bill has an equipment line, ask CenturyLink whether you can use your own compatible modem and router. If you cancel or replace a leased modem, CenturyLink says to return it within 30 days and may charge up to $200 for unreturned equipment."),
+ "t-mobile": ("Do I pay a rental fee for the T-Mobile 5G gateway?", "No monthly rental for the standard 5G gateway, so buying your own modem does not apply here. If your bill is higher than your plan price, look at taxes and fees (some plans bill them on top, and they sit outside the price guarantee), a lost AutoPay discount, and any one-time device connection charge on your first bill (some plans)."),
  "cox": ("Can I avoid the Cox Panoramic Wifi rental?", "Yes. Cox says you can use your own modem and router, and reports describe its Panoramic Wifi gateway as rental only; Allconnect reported $13 a month in February 2025. Cox also says it may not support your home network unless you rent the gateway. Compare 12 months of rental with the cost of your own compatible equipment first."),
 }
+
+FAQ3 = {"t-mobile": "No. T-Mobile's home internet price guarantee covers the base rate for the guarantee period. Taxes and fees are excluded and can still rise during the guarantee."}
 
 ORDER = ["xfinity", "spectrum", "att", "verizon", "t-mobile", "frontier", "cox", "optimum", "centurylink", "starlink"]
 
@@ -290,7 +293,7 @@ def build(P, page_unused, save):
                 + call_cta(n) + src_html(d["src"]))
         faq = [(f"Why did my {n} bill go up?", d["short"]),
                (f"Can I get {n} to lower my bill?", f"Often, yes. Call {n}, ask for the retention or loyalty team, and quote the price new customers get in your area. If they will not match it, compare other providers at your address."),
-               (f"Does {art(n)} {n} price guarantee cover everything?", "No. Price guarantees and price locks cover the base plan rate. Taxes, regulatory fees and equipment charges are usually excluded and can still rise."),
+               (f"Does {art(n)} {n} price guarantee cover everything?", FAQ3.get(k, "No. Price guarantees and price locks cover the base plan rate. Taxes, regulatory fees and equipment charges are usually excluded and can still rise.")),
                FAQ4.get(k, ("Is it worth buying my own modem?", "If your plan charges a monthly equipment rental, a compatible modem you own usually pays for itself within a year. Check your provider's approved device list first."))]
         title = d.get("title") or f"Why Is My {n} Bill So High? Fees, Price Increases and How to Lower It"
         desc = d.get("desc") or f"Why {n} bills go up: promo endings, equipment and TV fees, and 2026 price changes, with a fee table, a call script and sources. Checked {CHECKED}."
