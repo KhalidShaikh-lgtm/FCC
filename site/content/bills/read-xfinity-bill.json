@@ -1,0 +1,122 @@
+{
+ "path": "/bills/read-xfinity-bill",
+ "title": "How to Read Your Xfinity Bill, Line by Line (2026 Layout)",
+ "description": "Xfinity bill confusing? Each section of the 2026 bill layout explained: Your bill at a glance, partial charges, My Xfinity services, taxes and fees, and which lines to question. Checked December 28, 2026.",
+ "h1": "How to read your Xfinity bill, line by line",
+ "lead": "Xfinity's guide describes three main pages. Here is what each section means, which lines can change your total, and what to ask about.",
+ "short_answer": "Page 1 of an Xfinity bill shows the total: previous balance, payments, regular monthly charges, one-time charges, taxes, fees and other charges, and the amount due. Page 3 lists each service, add-on, equipment item and fee. If the total rose, compare page 3 with last month's bill line by line.",
+ "chips": [
+  "Bill guide",
+  "Sources listed"
+ ],
+ "crumbs": [
+  [
+   "Home",
+   "/"
+  ],
+  [
+   "Lower your bill",
+   "/bills"
+  ],
+  [
+   "How to read your Xfinity bill",
+   "/bills/read-xfinity-bill"
+  ]
+ ],
+ "cta_provider": "Xfinity",
+ "sections": [
+  {
+   "h2": "Page 1: the totals",
+   "body_html": "<p>Xfinity's bill guide (published November 6, 2026, updated November 10, 2026) describes page 1 as the overview. The sections that matter for the amount you owe:</p><ul><li><b>Billing Date and Service From:</b> the date the bill is viewable and mailed, and the billing period it covers. A payment or change made after the billing date shows on the next bill.</li><li><b>Your bill at a glance:</b> Previous balance, Payment, Balance forward, Partial charges, Regular monthly charges, One-time charges, Taxes, fees and other charges, New charges and Amount due. Credit balance and Past due balance appear only when they apply.</li><li><b>Your bill explained:</b> what changed compared with earlier bills, and any discounts.</li></ul><p>Xfinity says Amount due is the total owed as of the print date, including any unpaid balance. So a high Amount due can be an old balance carried forward, not a price change.</p>"
+  },
+  {
+   "h2": "Page 3: where each charge is listed",
+   "body_html": "<p>The billing details page breaks the total into the lines you can question:</p>",
+   "table": {
+    "head": [
+     "Section on the bill",
+     "What Xfinity says it shows",
+     "What to check"
+    ],
+    "rows": [
+     [
+      "My Xfinity services",
+      "Monthly recurring service charges, including promotional discounts and when they end",
+      "The end date of any promotion. This is where the bill shows when a promotional discount ends. Also check the Broadcast TV and Regional Sports Network fees, which Xfinity says appear in this section."
+     ],
+     [
+      "What's included",
+      "TV channel count, internet speed and voice service",
+      "That the speed and services match what you ordered."
+     ],
+     [
+      "StreamStore",
+      "Paid streaming services such as StreamSaver, Peacock and Netflix, premium channels and Subscription on Demand",
+      "Add-ons you may not use. Check each one is still wanted."
+     ],
+     [
+      "Add ons",
+      "Extras such as DVR",
+      "Anything you no longer want."
+     ],
+     [
+      "Equipment & services",
+      "Items such as rented TV boxes",
+      "Rented equipment you could return or replace with your own where allowed."
+     ],
+     [
+      "Taxes, fees and other charges",
+      "Fees linked to specific products and services; they may vary by area",
+      "The regulatory and franchise lines described below."
+     ]
+    ]
+   }
+  },
+  {
+   "h2": "If you changed service mid-month: partial charges",
+   "body_html": "<p>Xfinity's guide says a mid-period change can produce a partial-charge line for the earlier period and regular monthly charges for the current one. Its example shows a partial-charge credit of -$29.91. So after a mid-period change, one bill can show both a partial charge and the regular monthly charge. Check the next bill to confirm it matches your new plan, and ask for the start and end dates on each partial line. Xfinity's guide shows this detail on an alternate page 3.</p>"
+  },
+  {
+   "h2": "Taxes, fees and other charges Xfinity lists",
+   "body_html": "<p>Xfinity's page on common taxes, fees and surcharges (published July 15, 2026, updated August 31, 2026) says they can vary by where you live and change when laws change. Items it lists include:</p><ul><li><b>Broadcast TV fee and Regional Sports Network fee:</b> Xfinity says these help cover carriage costs and are not government-set, and shows them in the My Xfinity Services section.</li><li><b>Regulatory cost recovery:</b> helps cover certain federal, state and local regulatory costs for Voice and TV. Xfinity says it is not a government fee or tax.</li><li><b>Federal Universal Service Fund:</b> may change each quarter. Xfinity says it is not a tax.</li><li><b>Franchise fee:</b> a local government charge for use of public spaces.</li><li><b>Equipment rental fee:</b> may be included in the price or covered by a promotion. Xfinity says that when a promotion ends, it applies.</li><li><b>Late fee:</b> charged if you miss your due date and do not pay your full balance by the end of the next bill cycle.</li></ul><p>It also lists local items, for example up to 5% on TV and streaming that some Illinois cities charge, and a 10.25% amusement tax that Chicago charges on paid TV and streaming.</p>"
+  },
+  {
+   "h2": "When the total went up: a 5-minute check",
+   "body_html": "<ol><li>Open last month's bill and this month's side by side, page 3 first.</li><li>Look at My Xfinity services for a promotion that ended, a line that changed, or a new Broadcast TV or Regional Sports fee.</li><li>Check Equipment & services and StreamStore for new items.</li><li>Check Taxes, fees and other charges for a new or larger line.</li><li>On page 1, check Previous balance and Partial charges before blaming a price change.</li></ol><p>If a service line itself rose, read <a href=\"/bills/xfinity-bill-went-up\">why your Xfinity bill went up</a>. For reasons the total runs high, see <a href=\"/bills/xfinity\">why an Xfinity bill is so high</a>, and for data charges see <a href=\"/fees/xfinity-data-overage\">Xfinity data overage</a>. Dated increases are in our <a href=\"/guides/internet-price-increases-2026\">2026 price increase tracker</a>.</p>"
+  },
+  {
+   "h2": "What to say when you call",
+   "body_html": "<div class=\"call tip\"><b>Script:</b> \"I am looking at the My Xfinity services section of my bill. Which line changed since last month, and why? When does my promotion or price guarantee end, and what will the price be after? Is there a current plan or offer that costs less for the same speed, and does moving to it change my guarantee?\"</div><p>Xfinity's bill guide lists the Xfinity app, Xfinity Assistant, the online Support Center, chat and social, phone and in-store as ways to get help, but publishes no phone number in that article. Use the number on your own bill. More: <a href=\"/save/lower-xfinity-bill\">how to lower your Xfinity bill</a> and the <a href=\"/save/xfinity-retention-department\">Xfinity retention script</a>.</p><p>You may not need to switch. Sometimes one removed add-on or a returned rental box fixes the line you were surprised by. If the price after your promotion is still too high and a lower offer is not available, compare providers at your address.</p>"
+  }
+ ],
+ "faq": [
+  [
+   "Why is my Amount due higher than my monthly price?",
+   "Xfinity says Amount due is the total owed as of the print date, including any unpaid balance. It also includes taxes, fees and other charges, which an advertised price may leave out. Check Previous balance and Partial charges on page 1."
+  ],
+  [
+   "What is a partial charge on my Xfinity bill?",
+   "Xfinity says it is a charge or credit for a service you added or removed in the middle of a billing period, shown with start and end dates."
+  ],
+  [
+   "Are the Broadcast TV and Regional Sports fees taxes?",
+   "Xfinity says they help cover carriage costs and are not government-set. It shows them in My Xfinity Services."
+  ],
+  [
+   "Where do I see when my Xfinity promotion ends?",
+   "Xfinity says the My Xfinity services section lists recurring charges, including promotional discounts and when they end."
+  ]
+ ],
+ "sources": [
+  [
+   "Xfinity: understand your bill (new bill design), published Nov 6, 2026, updated Nov 10, 2026",
+   "https://www.xfinity.com/support/articles/new-bill-design"
+  ],
+  [
+   "Xfinity: most common taxes, fees and surcharges on your bill, updated Aug 31, 2026",
+   "https://www.xfinity.com/support/articles/most-common-taxes-fees-surcharges-on-your-bill"
+  ]
+ ],
+ "checked": "December 28, 2026",
+ "date": "2026-12-28"
+}

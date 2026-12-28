@@ -5,6 +5,16 @@
 "d": "2026-12-28"
 },
 {
+"p": "/bills/spectrum-promo-ending",
+"t": "Spectrum promo ending: what happens to your price after 12 months",
+"d": "2026-12-28"
+},
+{
+"p": "/bills/read-xfinity-bill",
+"t": "How to read your Xfinity bill, line by line",
+"d": "2026-12-28"
+},
+{
 "p": "/bills/mediacom-bill-went-up",
 "t": "Why did my Mediacom bill go up?",
 "d": "2026-12-28"
@@ -47,16 +57,6 @@
 {
 "p": "/guides/how-to-cancel-t-mobile-home-internet",
 "t": "How to cancel T-Mobile Home Internet",
-"d": "2026-11-28"
-},
-{
-"p": "/guides/how-to-cancel-centurylink",
-"t": "How to cancel CenturyLink internet",
-"d": "2026-11-28"
-},
-{
-"p": "/fees/xfinity-moving-transfer-fee",
-"t": "Xfinity moving and transfer fee: what to expect",
 "d": "2026-11-28"
 }
 ]
