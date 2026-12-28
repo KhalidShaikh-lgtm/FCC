@@ -43,7 +43,7 @@ BE.FEES["xfinity-data-overage"] = ("Xfinity data cap and overage charge",
    ("AT&T Internet", "Some plans 1,024 GB with $10 per 50 GB; unlimited on faster plans"),
    ("Spectrum, Verizon Fios, Frontier, Optimum", "No data caps")],
   ["Look at the Internet section of your bill for a usage charge, and in the Xfinity app for data usage.",
-   "If you went over once, ask about the courtesy month: Xfinity does not charge the first time you exceed the allowance.",
+   "If this is the first time you went over in 12 months, ask about the courtesy month: Xfinity says its current policy is not to charge the first time you exceed the allowance in a 12-month period, and that policy can change.",
    "If you go over most months, compare three or more $10 blocks against the unlimited add-on or a current plan.",
    "Ask for a move to a current unlimited plan rather than paying for the add-on. It may cost the same or less."],
   [("Does Xfinity still have data caps?", "Reports in 2026 say current Xfinity internet plans include unlimited data, but older plans can still carry a 1.2 TB allowance. Your bill shows which you have."),
@@ -89,7 +89,14 @@ BE.H1S["xfinity-data-overage"] = "Xfinity data cap: what going over 1.2 TB costs
 BE.LEADS["xfinity-data-overage"] = "On older Xfinity plans with a 1.2 TB allowance, each extra 50 GB is billed at $10, up to $100 a month."
 BE.EXTRA["xfinity-data-overage"] = ('<p>Not sure an overage is the reason your Xfinity bill changed? '
     '<a href="/bills/xfinity-bill-went-up">Why Xfinity bills go up</a> covers promo endings and rate changes, and our '
-    + TRK + ' lists dated increases by provider.</p>')
+    + TRK + ' lists dated increases by provider.</p>'
+    '<div class="call tip"><b>What to say when you call</b>"I see a data usage charge on my bill. Is my plan one with a 1.2 TB allowance? '
+    'Can you move me to a current plan with unlimited data? What is my total monthly price, with taxes, before and after the change, '
+    'and does it affect my promotion or price guarantee?"</div>'
+    '<p>You may not need to switch providers or buy the add-on. If this is the first time you went over in 12 months, ask about the courtesy month; Xfinity says its current policy is not to charge it, though that can change. If you only go over now and then, '
+    'one or two $10 blocks in a month cost less than the add-on, which reviewers report at about $30 a month. At three blocks the cost is about the same, and above that the add-on is cheaper. More call scripts: '
+    '<a href="/save/lower-xfinity-bill">how to lower your Xfinity bill</a> and the '
+    '<a href="/save/xfinity-retention-department">Xfinity retention script</a>.</p>')
 
 BE.TITLES["verizon-administrative-charge"] = "Admin & Telco Recovery Charge on Verizon: What It Means"
 BE.DESCS["verizon-administrative-charge"] = ("Verizon's Admin and Telco Recovery Charge is a per-line wireless fee, not a tax. What it covers, "
@@ -136,6 +143,9 @@ BE.DESCS["xfinity-data-overage"] = ("Comcast Xfinity data cap: on older plans wi
 _addfaq("xfinity-data-overage", ("Does Comcast still have a data cap?",
     "Xfinity is Comcast's brand. Some older Xfinity plans still carry a 1.2 TB monthly allowance, with $10 for each extra 50 GB, up to $100 a month. "
     "Xfinity says new Xfinity Internet plans include unlimited data. Your bill or the Xfinity app shows which you have."))
+_addfaq("xfinity-data-overage", ("Is a data overage why my Xfinity bill went up $10 or more?",
+    "It can be, but only if your plan has a 1.2 TB allowance and you went over it. Xfinity's support page says each extra 50 GB costs $10, up to $100 a month. Look for a data usage charge on your bill. "
+    "If you see no data usage charge, the increase probably comes from something else, such as an ended promotion or a rate change. Compare your last two bills line by line."))
 BE.TITLES["broadcast-tv-fee"] = "Broadcast TV Fee (Broadcast Surcharge): What It Covers"
 BE.DESCS["broadcast-tv-fee"] = ("Also billed as a broadcast surcharge: a monthly charge for carrying local broadcast channels on cable TV bills. "
                                 "Not a government tax; it can change mid-promotion.")
@@ -284,7 +294,7 @@ WENT = {
    src=[("PhoneArena: Fios customers report a $5 increase (Jan 2025)", "https://www.phonearena.com/news/Second-Verizon-price-hike-announced-in-less-than-a-month_id166996"),
         ("Verizon: billing glossary (Fios TV broadcast fee)", "https://verizon.com/support/residential/account/understand-bill/billing-glossary"),
         ("Verizon: about taxes, fees and mobile surcharges", "https://www.verizon.com/support/surcharges")]),
- "cox": dict(slug="cox-bill-went-up", name="Cox", kw="why did my cox bill go up", save="/bills/cox", bill="/bills/cox",
+ "cox": dict(slug="cox-bill-went-up", name="Cox", kw="why did my cox bill go up", save="/save/lower-cox-bill", bill="/bills/cox",
    short="Cox bills have gone up in 2026 from reported $5 increases on 500 Mbps and 1 Gig plans, promotions ending, and equipment and data charges. Cox is reportedly moving into Spectrum, and existing promotions are reported as being honored.",
    rows=[("Early 2026", "Price trackers report a $5 monthly increase on Cox's 500 Mbps and 1 Gig plans. Sources disagree on the exact tiers and totals.", "500 Mbps and 1 Gig plans", "Reported"),
          ("2026 merger with Spectrum", "As reported in September 2026, Cox customers keep their current pricing and equipment for now, existing promotions are honored, and customers are not forced onto Spectrum plans.", "All Cox customers", "CableTV.com"),
@@ -684,6 +694,9 @@ def build_guides(save):
             + "".join(f"<h3>{i}. {esc(t)}</h3><p>{esc(x)}</p>" for i, (t, x) in enumerate(reasons, 1))
             + "<h2>Find your reason in 5 minutes</h2>" + steps(["Open your last two bills side by side.", "Compare the plan price first. If it is the same, the change is in fees or add-ons.",
                 "Compare each fee line. Note any new line and the month it appeared.", "Check the bill message or notice for a rate change.", "Check the date your promotion or price guarantee ends."])
+            + "<h2>What to say when you call</h2>"
+            + '<div class="call tip"><b>What to say when you call</b>"My bill went from [old amount] to [new amount]. Which line changed, and on what date? Is my promotion or price guarantee still active, and when does it end? What do you charge a new customer for my speed, and can you match it or move me to a current plan? Before I change anything, what would my total be with taxes and fees, and would I lose my promotion or price guarantee or start a new contract?"</div>'
+            + "<p>Write down the rep's name and the new total. You may not need to switch: if the rise is a lost Auto Pay credit or a one-time charge, a call or an account setting may fix it. Compare other providers at your address if the answer is a higher price with no way to lower it, and check for an early termination fee before you switch.</p>"
             + "<h2>Provider-specific guides</h2><div class=\"grid\">"
             + "".join(f'<a class="card" href="/bills/{d["slug"]}"><b>{esc(d["name"])} bill went up</b><span>What changed and how to check</span></a>' for d in WENT.values()) + "</div>"
             + f'<p><a href="/fees">All hidden fees explained</a> · <a href="/guides/internet-price-increases-2026">2026 price increase tracker</a> · <a href="/guides/internet-promo-ended">When your promo ends</a></p>'
@@ -698,7 +711,8 @@ def build_guides(save):
          "Why did my internet bill go up?", "Nine common reasons, and a 5-minute way to find yours.", body,
          faqs([("Why did my internet bill go up for no reason?", "There is almost always a reason on the bill: an ended promotion, a rate increase, a new fee or a lost discount. Comparing the last two bills line by line shows it."),
                ("Can my provider raise my price during a contract?", "A promotional rate or minimum-term agreement may protect the service price, but taxes, fees and equipment charges can still change. Read the terms of your agreement."),
-               ("How much notice do providers give?", "Providers may note changes on the bill or in a separate notice. Check the bill message or important information section.")]),
+               ("How much notice do providers give?", "Providers may note changes on the bill or in a separate notice. Check the bill message or important information section."),
+               ("My internet bill went up $15. What caused it?", "A $15 rise can come from one of the reasons above, or from two or more smaller changes adding up. Put your last two bills side by side and look for a line that changed, a new fee, or a credit or discount that is missing. Those differences should add up to about $15 and point to the cause. If you cannot tell, call the number on your bill and ask which line changed and on what date.")]),
          [("Home", SITE + "/"), ("Guides", SITE + "/guides"), ("Why did my internet bill go up?", SITE + p)], ["Pillar guide", "Sources listed"], date="2026-11-27", checked="November 27, 2026"))
 
     # --- 2026 price increase tracker
