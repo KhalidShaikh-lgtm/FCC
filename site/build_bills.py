@@ -110,7 +110,7 @@ B = {
          "In 2026 T-Mobile raised its Regulatory Programs and Telco Recovery Fee on wireless lines twice, most recently from October 12, 2026 (reported by Droid Life: +$1.00 per voice line, +$0.50 per mobile-internet line). The reports do not say whether Home Internet lines were included, so check your own bill. Fees sit outside the price guarantee."),
   fees=[("Regulatory Programs & Telco Recovery Fee", "Raised on wireless lines Oct 12, 2026; check your bill", "No", "Not every plan pays it. Some plans were sold with taxes and fees included."),
         ("Equipment", "$0 for the 5G gateway", "n/a", "No rental fee for the standard gateway."),
-        ("AutoPay / voice-line discount", "Lost if you change plans or drop the line", "Yes", "The lowest prices need AutoPay and sometimes a voice line."),
+        ("AutoPay / voice-line discount", "Lost if you change plans or drop the line", "Yes", "HighSpeedInternet.com reports the voice-line bundle saves up to $15 a month on home internet, with AutoPay required (Jul 2026)."),
         ("Device connection charge", "One-time at signup", "No", "Shown on the first bill with prorated charges.")],
   tips=["Check your notice to see whether your plan pays the Telco Recovery Fee or includes taxes and fees.",
         "If you have a T-Mobile phone line, ask for the home internet price with a voice line.",
@@ -118,7 +118,8 @@ B = {
         "If coverage is weak at your address, a wired provider may give more speed for the same money. Compare providers in your ZIP code."],
   src=[("Droid Life: T-Mobile fees increasing for the second time in 2026", "https://www.droid-life.com/2026/09/28/t-mobile-fees-increasing-on-your-bill-for-2nd-time-this-year/"),
        ("Yahoo Tech: T-Mobile home internet rate lock covers base rates", "https://tech.yahoo.com/home/articles/t-mobile-tweaks-5g-home-194555478.html"),
-       ("HighSpeedInternet.com: what you actually pay for T-Mobile Home Internet", "https://highspeedinternet.com/resources/t-mobile-real-costs")]),
+       ("HighSpeedInternet.com: what you actually pay for T-Mobile Home Internet", "https://highspeedinternet.com/resources/t-mobile-real-costs"),
+       ("HighSpeedInternet.com: T-Mobile phone and internet bundles (Jul 2026)", "https://www.highspeedinternet.com/resources/t-mobile-mobile-internet-bundles")]),
  "frontier": dict(
   price='',
   title='Why Is My Frontier Bill So High? Guarantee and Fees',
@@ -149,10 +150,10 @@ B = {
   intro='Charter has completed its purchase of Cox (reported), so check which brand name appears on your bill. The charges below are the ones Cox and reviewers describe. For a recent jump see <a href="/bills/cox-bill-went-up">why your Cox bill went up</a> and <a href="/guides/how-to-cancel-cox">how to cancel Cox</a>.',
   short="Cox bills usually rise when a 12- or 24-month price lock ends and when the Panoramic Wifi gateway starts being billed. Cox's own page still lists a 1.25 TB monthly data allowance.",
   after=("Many Cox plans carry a price lock of up to 24 months, and Cox has offered new customers Panoramic Wifi free for 24 months as a limited-time offer. After that, the plan moves to the standard rate and the gateway is billed monthly (Cox values its 24-month free offer at $360, about $15 a month; Allconnect reported $13 a month in February 2025). "
-         "Cox's own data usage page still says all Cox Internet plans include 1.25 TB of data a month, with unlimited or 500 GB extra data sold as add-ons; a November 2026 report (Programming Insider) says current plans include unlimited data as of September 16, 2026, while older plans may still be capped, so check your bill for any overage line."),
+         "Cox's own data usage page still says all Cox Internet plans include 1.25 TB of data a month, with unlimited or 500 GB extra data sold as add-ons. Cox says that from September 16, 2026, unlimited data is included in new Spectrum Internet plans; customers still on a Cox Internet plan keep the 1.25 TB allowance unless they add data or upgrade, so check your bill for any overage line."),
   fees=[("Price lock ending", "Varies by plan", "Partly", "Ask the retention team for an existing-customer offer; Cox's old loyalty-offers page now redirects to Spectrum plans."),
-        ("Panoramic Wifi gateway rental", "About $15/mo (Cox's $360 value over 24 months); $13/mo reported by Allconnect (Feb 2025)", "Yes, with your own equipment", "Cox does not sell the Panoramic gateway (reported); a compatible modem and router you own avoids the rental."),
-        ("Data overage or extra-data add-on", "$10 per 50 GB over 1.25 TB, max $100/mo, or a paid Unlimited / 500 GB add-on (Cox)", "Yes", "A November 2026 report says current plans include unlimited data from Sept 16, 2026; older plans may still be capped. Check your bill."),
+        ("Panoramic Wifi gateway rental", "$13/mo reported by Allconnect (Feb 2025); Cox values its 24-month free offer at $360", "Yes, with your own equipment", "Cox does not sell the Panoramic gateway (reported); a compatible modem and router you own avoids the rental."),
+        ("Data overage or extra-data add-on", "$10 per 50 GB over 1.25 TB, max $100/mo, or a paid Unlimited / 500 GB add-on (Cox)", "Yes", "Cox says new Spectrum Internet plans include unlimited data from Sept 16, 2026; older Cox plans stay capped unless you add data or upgrade. Check your bill."),
         ("TV broadcast and sports surcharges", "Varies", "Only by changing TV service", "Apply to TV customers.")],
   tips=["Sign in to your account (Cox is now branded Spectrum) and ask the retention team which existing-customer offers apply.",
         "If you rent Panoramic Wifi after the promo, compare 12 months of rental with the cost of your own modem.",
@@ -162,7 +163,7 @@ B = {
        ("Cox: data usage (1.25 TB allowance, $10 per 50 GB, $100 max)", "https://www.cox.com/residential/internet/learn/data-usage.html"),
        ("Cox: Panoramic Wifi (24 months free, $360 value)", "https://cox.com/residential/internet/panoramic-wifi.html"),
        ("Allconnect: Cox Panoramic Wifi ($13/mo rental, Feb 2025)", "https://www.allconnect.com/providers/cox-communications/panoramic-wifi"),
-       ("Programming Insider: what changed when Cox became Spectrum (data caps)", "https://programminginsider.com/what-changed-when-cox-internet-became-spectrum/")]),
+       ("Cox: unlimited data on new Spectrum Internet plans from Sept 16, 2026", "https://www.cox.com/residential/internet/add-internet-data.html")]),
  "optimum": dict(
   title='Why Is My Optimum Bill So High? Step-Ups and $6 Fee',
   desc='Why an Optimum bill runs high: older plans that stepped up after 12 and 24 months, a $6.00 Network Enhancement Fee on its price list, and TV fees.',
@@ -199,7 +200,7 @@ B = {
         "On DSL? Ask whether fiber is now available at your address. It is often similar money for far more speed.",
         "Remove home phone features you no longer use.",
         "If you switch, return leased equipment within 30 days."],
-  src=[("CenturyLink: Fiber moved to Quantum Fiber FAQ (charges not protected)", "https://www.centurylink.com/home/help/notices/prepaid-fiber-to-quantum-fiber.html"),
+  src=[("CenturyLink: how to return your modem (30 days, up to $200)", "https://www.centurylink.com/home/help/internet/modems-and-routers/how-to-pack-and-return-the-modem.html"),
        ("CenturyLink: switching to Quantum Fiber (unreturned equipment)", "https://www.centurylink.com/home/help/notices/move-to-quantum-fiber.html"),
        ("Utah PSC: CenturyLink voice feature increase notice, 2026", "https://pscdocs.utah.gov/telecom/26docs/26049P02/343967Att1CstmrNtc2-19-2026.pdf")]),
  "starlink": dict(
@@ -238,7 +239,7 @@ FAQ4 = {
  "starlink": ("Is the Starlink kit rental fee still on my bill?", "Starlink added a $10 a month kit rental fee in June 2026, reported to apply mainly to new residential rental orders. It was then reported removed for some new orders in July 2026. If you see a kit fee, ask Starlink whether it applies to your order."),
  "spectrum": ("Does Spectrum charge for a modem or Wi-Fi router?", "Reviewers report that Spectrum includes the modem but bills Advanced WiFi monthly on some plans, and that some faster tiers include it. If your plan charges for Advanced WiFi, using your own Wi-Fi router can remove that line. Check your bill to see which applies to you."),
  "centurylink": ("Is my CenturyLink modem rental covered by Price for Life?", "Don't assume so. CenturyLink's offer terms say leased equipment rates are subject to change, so check whether your Price for Life terms cover equipment. If your bill has an equipment line, ask CenturyLink whether you can use your own compatible modem and router. If you cancel or replace a leased modem, CenturyLink says to return it within 30 days and may charge up to $200 for unreturned equipment."),
- "t-mobile": ("Do I pay a rental fee for the T-Mobile 5G gateway?", "No monthly rental for the standard 5G gateway, so buying your own modem does not apply here. If your bill is higher than your plan price, look at taxes and fees (some plans bill them on top, and they sit outside the price guarantee), a lost AutoPay discount, and any one-time device connection charge on your first bill (some plans)."),
+ "t-mobile": ("Do I pay a rental fee for the T-Mobile 5G gateway?", "No monthly rental for the standard 5G gateway, so buying your own modem does not apply here. If your bill is higher than your plan price, look at taxes and fees (some plans bill them on top, and they sit outside the price guarantee), a lost AutoPay or voice-line bundle discount, and any one-time device connection charge on your first bill (some plans)."),
  "cox": ("Can I avoid the Cox Panoramic Wifi rental?", "Yes. Cox says you can use your own modem and router, and reports describe its Panoramic Wifi gateway as rental only; Allconnect reported $13 a month in February 2025. Cox also says it may not support your home network unless you rent the gateway. Compare 12 months of rental with the cost of your own compatible equipment first."),
 }
 
