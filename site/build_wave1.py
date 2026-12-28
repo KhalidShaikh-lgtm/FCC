@@ -147,8 +147,8 @@ BE.DESCS["data-overage-fee"] = ("Data overage charges explained: which home inte
 BE.FEES["data-overage-fee"] = BE.FEES["data-overage-fee"][:6] + (list(BE.FEES["data-overage-fee"][6]) + [("FCC: broadband consumer labels", "https://www.fcc.gov/broadbandlabels")],)
 # QC/fact-check 2026-12-21: cabletv.com/charter/internet now shows a Suddenlink page, so the Spectrum $21.00 amount lost its source.
 _b = list(BE.FEES["broadcast-tv-fee"])
-_b[3] = [(p, "Broadcast TV surcharge on TV accounts; the amount varies by area and package") if p == "Spectrum" else (p, v) for p, v in _b[3]]
-_b[6] = [s for s in _b[6] if "cabletv.com/charter" not in s[1]]
+_b[3] = [(p, "Billed as a Broadcast TV Surcharge on Spectrum TV accounts (reported, Top Class Actions, July 2025); the amount varies by area and package") if p == "Spectrum" else (p, "Broadcast fee on Fios TV bills; Verizon defines it as a monthly fee charged by local programming providers that is subject to change") if p == "Verizon Fios TV" else (p, v) for p, v in _b[3]]
+_b[6] = [s for s in _b[6] if "cabletv.com/charter" not in s[1]] + [("Top Class Actions: Spectrum Broadcast TV Surcharge lawsuit (July 2025)", "https://topclassactions.com/lawsuit-settlements/lawsuit-news/spectrum-cable-subscribers-file-class-action-lawsuit-over-deceptive-bill-charges/"), ("Verizon: billing glossary (broadcast fee)", "https://www.verizon.com/support/consumer/account/understand-bill/billing-glossary")]
 BE.FEES["broadcast-tv-fee"] = tuple(_b)
 _addfaq("data-overage-fee", ("What is a bandwidth overage charge?",
     "Another name for a data overage fee: a charge for using more data than your plan's monthly allowance, often billed in blocks such as $10 per 50 GB. "
@@ -629,7 +629,7 @@ SAVE = {
    short="To lower a Cox bill, compare your rate with the new-customer price for your address, ask about equipment and data charges, and ask what changes as Cox moves into Spectrum. Existing promotions are reported to be honored.",
    asks=[("Quote the new-customer price", "Cox, like most cable providers, offers lower prices to new customers. Look up the price for your address and quote it to the retention team."),
          ("Remove equipment rental", "Allconnect reported the Cox Panoramic Wifi gateway rental at $13 a month (February 2025). Cox says you can use your own modem and router, though it will not support your home network unless you rent its gateway."),
-         ("Check the data allowance", "Cox's data page lists a 1.25 TB allowance with $10 per extra 50 GB, up to $100 a month, on capped plans. A November 2026 Programming Insider report says current plans include unlimited data from September 16, 2026, but Cox's own data page still lists the 1.25 TB allowance, so ask whether yours is still capped."),
+         ("Check the data allowance", "Cox's data page lists a 1.25 TB allowance with $10 per extra 50 GB, up to $100 a month, on capped plans. Cox says that from September 16, 2026, unlimited data is included in new Spectrum Internet plans; customers still on a Cox Internet plan keep the 1.25 TB allowance unless they add data or upgrade. Ask which plan you are on and what upgrading would cost."),
          ("Ask about the Spectrum transition", "Reports in September 2026 say Cox customers keep current pricing and equipment for now, are not forced onto Spectrum plans, and can call Spectrum to switch. Ask for the price both ways before deciding."),
          ("Keep your promotion terms", "Reports say existing promotions and commitments will be honored. Ask for your end date in writing.")],
    alt="If Cox will not move on price, compare fiber and 5G home internet where available. Check each provider's price after the promotion ends.",
@@ -639,7 +639,7 @@ SAVE = {
         ("Cox: data usage (1.25 TB allowance, $10 per 50 GB, $100 max)", "https://www.cox.com/residential/internet/learn/data-usage.html"),
         ("Allconnect: Cox Panoramic Wifi ($13/mo rental, Feb 2025)", "https://www.allconnect.com/providers/cox-communications/panoramic-wifi"),
         ("Cox: Panoramic Wifi (own equipment and support)", "https://cox.com/residential/internet/panoramic-wifi.html"),
-        ("Programming Insider: what changed when Cox became Spectrum (data caps)", "https://programminginsider.com/what-changed-when-cox-internet-became-spectrum/"),
+        ("Cox: unlimited data on new Spectrum Internet plans from Sept 16, 2026", "https://www.cox.com/residential/internet/add-internet-data.html"),
         ("CompareInternet: internet price increase 2026 tracker", "https://www.compareinternet.com/blog/internet-price-increase-2026/")]),
 }
 

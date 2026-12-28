@@ -110,17 +110,20 @@ if that skill is not available, follow `seo/PLAYBOOK.md` in this repo, which is 
 - Year in titles: in the first REFRESH run of each year (and from mid-December for next-year pages), update year
   references in titles/H1s of evergreen guides to the current year, only where the content is re-verified.
 
-## PUBLISHING HOLD (2026-11-29 to 2026-12-13, decided by Khalid: "get the Google trust back")
-- WRITE runs (2:37 PM and 11:17 PM IST): publish ZERO new pages until 2026-12-13. The safety brake is in effect at 0/day: do nothing except log one line 'WRITE <date>: hold, no pages' and stop. This overrides any page count in a run prompt.
-- IMPROVE run: max 5 pages a day, ONLY the ANTI-TEMPLATE queue items and trust fixes (unique title/description/intro per provider; remove unsourced claims; every phone CTA must say it is YourBillCheck's own line, not the provider's). Do NOT add retention-first "what to say when you call" scripts; pages lead with comparing providers at your address, with staying as the honest secondary option. This overrides the IMPROVE run prompt.
-- Weekly runs: no new pages; PRUNE proposals welcome. GSC request-indexing task is paused (pointless while demoted). IndexNow/Bing pings continue.
-- Restart rule: after 2026-12-13, if billing pages are back inside the top 20 for their main queries, WRITE may resume at 5/day; otherwise keep the hold and propose merging or noindexing more pages.
+## PUBLISHING RESTARTED (2026-12-28, decided by Khalid: "make the changes and let's start SEO again")
+- The publishing hold (2026-11-29 to 2026-12-28) is lifted, even though the restart rule (billing pages back in the top 20) was not met. Khalid chose to restart.
+- WRITE runs (2:37 PM and 11:17 PM IST): publish UP TO 5 new pages each (the safety brake limit in Hard limits; max 10/day, 70/week), billing pages only, from priority-1/2 billing items in queue.csv, 'ctr'/'improve' items first. Every new page passes the separate Opus fact-check. Skip anything thin; fewer good pages beat 5 weak ones.
+- IMPROVE runs: normal rules again: title/meta to match real queries, exact answers incl. dollar amounts, a "what to say when you call" retention script, links to the price tracker and alerts, plus the open trust/fix items. Each page at most once per 7 days.
+- Still in force: Index cleanup below (no new ZIP/city/town/fiber pages; location items stay parked), never delete pages, staged PRUNE rules.
+- GSC request-indexing task: may resume for new billing pages (owner action). IndexNow/Bing pings continue.
+- Watch: if the weekly run sees billing pages fall further, or fewer than half of last week's new pages indexed, drop WRITE to one run (5/day) and tell Khalid.
+- History: the hold was set 2026-11-29 after the Nov 27-28 ranking drop; by 2026-12-27 billing pages were still at ~pos 48 with 0 clicks.
 
 ## Index cleanup (2026-11-28, approved by Khalid)
 - All /internet/<ZIP> pages are noindex,follow and out of the sitemaps. City pages are noindex too EXCEPT the KEEPC list in the worker (top ~100 cities by GSC impressions + the 5 hand-written metro pages). State pages stay indexed. Pages still work for visitors.
 - Reason: ZIP pages had 10,155 impressions and 0 clicks in 28 days; city pages 15,867 / 5; the template pages most likely pulled the whole site down (bill pages fell from ~pos 7 to outside top 50 on Nov 27-28; no manual action).
 - Do NOT create new ZIP or city pages, and do not add cities to KEEPC without hand-written unique content and Khalid's OK. New pages = billing pages only.
-- Priority for IMPROVE runs until rankings return: the ANTI-TEMPLATE queue items (unique titles/descriptions/intros per provider; /bills/<p> = 'why so high', /bills/<p>-bill-went-up = 'why it went up').
+- Keep page intents unique per provider (/bills/<p> = 'why so high', /bills/<p>-bill-went-up = 'why it went up'); anti-template items stay in the IMPROVE queue.
 
 ## Hard limits
 - SAFETY BRAKE ACTIVE since 2026-11-28 (Khalid chose 'slow to 10/day'): max 10 new pages per day = each of the two WRITE runs (2:37 PM and 11:17 PM IST) publishes UP TO 5 new pages, max 70 per week. Reason: site-wide ranking drop on Nov 27-28 (bill pages fell from ~pos 7-8 to outside top 50 in US Google; still indexed; no manual action). Do not raise this limit without Khalid. (Was 20/day, raised Nov 27.) Skip any page that would be thin; never publish a page the Opus fact-checker fails.
