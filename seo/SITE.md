@@ -119,6 +119,11 @@ if that skill is not available, follow `seo/PLAYBOOK.md` in this repo, which is 
 - Watch: if the weekly run sees billing pages fall further, or fewer than half of last week's new pages indexed, drop WRITE to one run (5/day) and tell Khalid.
 - History: the hold was set 2026-11-29 after the Nov 27-28 ranking drop; by 2026-12-27 billing pages were still at ~pos 48 with 0 clicks.
 
+## WRITE FOCUS (2026-12-28, Khalid): SPECTRUM, XFINITY, COMCAST ONLY
+- Google Ads traffic over the past campaigns came mainly from Spectrum, Xfinity and Comcast searches. WRITE runs now take ONLY items about these three (priority-1 big-3 items in queue.csv first); other providers (Mediacom, Frontier, Kinetic, etc.) are parked until Khalid says otherwise.
+- Before writing, check the existing Xfinity/Spectrum pages for the same intent (extend them via IMPROVE instead of duplicating). Facts only from provider-published pages or reputable reviewers; skip when unreadable.
+- Google Ads search terms: no Google Ads connector is available to the agents. Khalid to export the Search Terms report (Google Ads > Insights and reports > Search terms, last 12 months, CSV) to Drive/this repo (seo/ads-search-terms.csv). When present, the next WRITE run builds pages for the top converting Spectrum/Xfinity/Comcast terms first.
+
 ## Index cleanup (2026-11-28, approved by Khalid)
 - All /internet/<ZIP> pages are noindex,follow and out of the sitemaps. City pages are noindex too EXCEPT the KEEPC list in the worker (top ~100 cities by GSC impressions + the 5 hand-written metro pages). State pages stay indexed. Pages still work for visitors.
 - Reason: ZIP pages had 10,155 impressions and 0 clicks in 28 days; city pages 15,867 / 5; the template pages most likely pulled the whole site down (bill pages fell from ~pos 7 to outside top 50 on Nov 27-28; no manual action).
