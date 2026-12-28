@@ -1,0 +1,96 @@
+{
+ "path": "/save/lower-mediacom-bill",
+ "title": "How to Lower Your Mediacom Bill: Promo, Modem Lease and Call Script",
+ "description": "Ways to lower a Mediacom internet bill: check the promo end date, the WiFi equipment line, the $10 AutoPay credit, and what to say on the call. Checked December 28, 2026.",
+ "h1": "How to lower your Mediacom bill",
+ "lead": "Five checks for a Mediacom internet bill, with a call script. Standard prices and equipment fees are reported by a third party because Mediacom's rate card could not be read.",
+ "short_answer": "Check when your promo ends (reported standard prices are $65 to $150 a month), if your promo has ended, ask about the WiFi equipment lease (reported at $10 to $15 a month) and whether your own DOCSIS 3.0/3.1 modem and router would end any promo. Confirm AutoPay plus paperless billing, reported at $10 a month off and already included in advertised promo prices. Then call Mediacom at 1-855-633-4226 and ask for today's best price.",
+ "chips": [
+  "Lower your bill",
+  "Call script",
+  "Sources listed"
+ ],
+ "crumbs": [
+  [
+   "Home",
+   "/"
+  ],
+  [
+   "Lower your bill",
+   "/bills"
+  ],
+  [
+   "Lower your Mediacom bill",
+   "/save/lower-mediacom-bill"
+  ]
+ ],
+ "cta_provider": "Mediacom",
+ "sections": [
+  {
+   "h2": "1. Find your promo end date",
+   "body_html": "<p>HighSpeedInternet.com reports Mediacom promos last 2 years (Internet 300), 3 years (1 Gig and 2 Gig) or 5 years (5 Gig). Standard prices reported after the promo are $65, $110, $120 and $150 a month. Look at your original order for the date. See <a href=\"/bills/mediacom-bill-went-up\">why your Mediacom bill went up</a> for the full table.</p>"
+  },
+  {
+   "h2": "2. Look at the WiFi equipment line",
+   "body_html": "<p>Reported WiFi equipment lease prices are $10 a month for Advanced WiFi 6 and $15 for Advanced WiFi 6 Plus or WiFi 7 (HighSpeedInternet.com, citing Mediacom's 2026 rate card); we found no separate modem-only fee. Mediacom says you can buy your own modem if it is DOCSIS 3.0 or 3.1 or on its compatible list, and HighSpeedInternet.com notes you would also need a compatible router. During a promo, equipment is often part of the package and removing it can end the promo price, so ask Mediacom before you return anything.</p>"
+  },
+  {
+   "h2": "3. Confirm AutoPay and paperless billing",
+   "body_html": "<p>HighSpeedInternet.com reports $10 a month off with AutoPay and paperless billing, taken from Mediacom plan disclaimers. The advertised promo prices already include it, so losing it adds $10. Check your bill shows the credit.</p>"
+  },
+  {
+   "h2": "4. Match the tier to what you use",
+   "body_html": "<p>Mediacom's terms list Internet 300, 1 Gig and 2 Gig as unlimited. If you pay for 1 Gig or more but mainly stream and browse, ask what the next tier down costs. Ask whether a mobile line discount applies: HighSpeedInternet.com reports $10 a month off internet per Mediacom mobile line, up to three lines, and a $10 activation fee per mobile line. Only add a line if you need it.</p>"
+  },
+  {
+   "h2": "5. Ask about Xtream Connect if you qualify",
+   "body_html": "<p>Mediacom's Xtream Connect page lists a low-cost 100 Mbps plan with a 5-year price lock, including the modem and Advanced WiFi 6, for new subscribers in households that take part in a listed program such as SNAP, Medicaid, Lifeline or the National School Lunch program, with no outstanding balance. Existing customers may not qualify, so ask Mediacom and read the eligibility terms first.</p>"
+  },
+  {
+   "h2": "What to say when you call",
+   "body_html": "<p>Mediacom lists customer service at 1-855-633-4226, 24 hours a day, 7 days a week. We found no retention number.</p><ol class=\"steps\"><li>\"My bill is $___ and I want to lower it. When did my promotion end?\"</li><li>\"What is the best price for my speed for a customer at my address today?\"</li><li>\"If I use my own modem, would that end any promotion I have?\"</li><li>\"Please confirm the new price, how long it lasts and any fees in writing.\"</li></ol><p>We cannot say how often this works; results vary by address.</p>"
+  },
+  {
+   "h2": "You may not need to switch",
+   "body_html": "<p>If the call and a corrected equipment line get you close to the price you expected, staying avoids installation and activation charges. If not, see <a href=\"/guides/internet-price-increases-2026\">the 2026 price increases tracker</a> and <a href=\"/guides/why-internet-bill-went-up\">why bills go up</a>.</p>"
+  }
+ ],
+ "faq": [
+  [
+   "How do I lower my Mediacom bill?",
+   "Check the promo end date, ask about the WiFi equipment lease and whether your own compatible modem would end a promo, confirm the AutoPay and paperless credit, and call 1-855-633-4226 to ask for today's best price."
+  ],
+  [
+   "Can I use my own modem with Mediacom?",
+   "Mediacom says customers can buy their own modem if it is DOCSIS 3.0 or 3.1 or on its compatible list."
+  ],
+  [
+   "Does Mediacom have a retention department number?",
+   "We found no separate retention number. Mediacom lists customer service at 1-855-633-4226."
+  ]
+ ],
+ "sources": [
+  [
+   "HighSpeedInternet.com: What do you actually pay for Mediacom Internet? (Aug 14, 2026)",
+   "https://www.highspeedinternet.com/resources/mediacom-real-costs"
+  ],
+  [
+   "Mediacom: Internet and broadband disclosures (updated Feb 20, 2026)",
+   "https://mediacomcable.com/legal/internet-broadband-disclosures"
+  ],
+  [
+   "Mediacom: Additional terms and conditions",
+   "https://mediacomcable.com/legal/additional-terms-and-conditions"
+  ],
+  [
+   "Mediacom: Xtream Connect",
+   "https://mediacomcable.com/xtream-connect"
+  ],
+  [
+   "Mediacom: Internet 2 Gig offer",
+   "https://mediacomcable.com/landing/2gig-internet"
+  ]
+ ],
+ "checked": "December 28, 2026",
+ "date": "2026-12-28"
+}

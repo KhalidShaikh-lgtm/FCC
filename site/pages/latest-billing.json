@@ -1,5 +1,15 @@
 [
 {
+"p": "/save/lower-mediacom-bill",
+"t": "How to lower your Mediacom bill",
+"d": "2026-12-28"
+},
+{
+"p": "/bills/mediacom-bill-went-up",
+"t": "Why did my Mediacom bill go up?",
+"d": "2026-12-28"
+},
+{
 "p": "/guides/internet-price-increases-2026",
 "t": "Internet price increases in 2026",
 "d": "2026-12-01"
@@ -48,15 +58,5 @@
 "p": "/fees/xfinity-moving-transfer-fee",
 "t": "Xfinity moving and transfer fee: what to expect",
 "d": "2026-11-28"
-},
-{
-"p": "/bills/centurylink-bill-went-up",
-"t": "Why did my CenturyLink bill go up?",
-"d": "2026-11-28"
-},
-{
-"p": "/save/xfinity-retention-department",
-"t": "Xfinity retention department: what to say to lower your bill",
-"d": "2026-11-27"
 }
 ]
