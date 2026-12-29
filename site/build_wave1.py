@@ -23,7 +23,7 @@ BE.FEES["spectrum-wifi-fee"] = ("Spectrum Wi-Fi fee",
    ("Wi-Fi extenders (pods)", "Reported at $3 to $5/mo each depending on the date and plan"),
    ("Your own router", "No Wi-Fi fee. The modem is included.")],
   ["Check your bill for a line named Wi-Fi, Advanced Wi-Fi or Wi-Fi service.",
-   "If you stay more than a year, a router you own pays for itself: about $60 a year saved at $5 a month, $120 a year at $10 a month, against roughly $100 for a good router.",
+   "A router you own pays for itself in about 10 months at $10 a month, or about 20 months at $5 a month, against roughly $100 for a good router.",
    "Ask whether your tier includes Advanced Wi-Fi before you accept a charge for it.",
    "Remove pods you do not use. Each one adds its own monthly line."],
   [("Does Spectrum charge for a modem?", "Third-party reviews (sources below) say the modem is included and the monthly charge is for a Spectrum Wi-Fi router, reported at about $5 to $10 on some plans. If you use your own router you generally should not see that fee; confirm on your bill."),
@@ -112,7 +112,12 @@ BE.DESCS["spectrum-wifi-fee"] = ("Spectrum includes the modem. The monthly charg
                                  "and Gig plans include Advanced Wi-Fi. Your own router: no fee.")
 BE.H1S["spectrum-wifi-fee"] = "Spectrum Wi-Fi fee: the modem is included, the router is billed"
 BE.LEADS["spectrum-wifi-fee"] = "Spectrum does not bill separately for the modem. The monthly line is for its Wi-Fi router, and your own router avoids it."
-BE.EXTRA["spectrum-wifi-fee"] = ('<p>If the Wi-Fi line is not the only change, see '
+BE.EXTRA["spectrum-wifi-fee"] = ('<h2>What to say when you call Spectrum</h2>'
+    '<div class="call tip">"Hi, I see a Wi-Fi charge on my bill. Is it for a Spectrum Wi-Fi router I am using, or for Advanced Wi-Fi or pods? '
+    'Does my plan include it? If I use my own router, can you take the charge off my account? Please tell me the new monthly total and note the call on my account."</div>'
+    '<p>You may not need to change anything: if you like the Spectrum router and the fee is small, keeping it avoids buying and setting up your own. '
+    'We would not switch providers over a Wi-Fi line reported at $5 to $10 a month alone; compare the full monthly total instead.</p>'
+    '<p>If the Wi-Fi line is not the only change, see '
     '<a href="/bills/spectrum-bill-went-up">why Spectrum bills go up</a> and '
     '<a href="/save/lower-spectrum-bill">ways to lower a Spectrum bill</a>. Dated increases by provider are in our ' + TRK + '.</p>')
 
