@@ -1,0 +1,79 @@
+{
+ "path": "/save/spectrum-contract-buyout",
+ "title": "Spectrum Contract Buyout: Up to $500 for Your Old Provider's Fee",
+ "description": "Spectrum says it will buy out your current provider's early termination fee, up to $500, when you switch and order internet with TV and/or voice. Requirements, exclusions and timing from Spectrum's page. Checked December 29, 2026.",
+ "h1": "Spectrum contract buyout: what it pays and what it does not",
+ "lead": "If a contract is the only thing stopping you from leaving a provider, Spectrum offers to cover the early termination fee. The offer has rules that are easy to miss.",
+ "short_answer": "Spectrum's contract buyout page says that when you switch to Spectrum and order internet with TV and/or voice, it will buy out your current provider's contract up to $500. It reimburses only the early termination fee, needs your last bill showing that fee, and is limited to one redemption per account. Spectrum Mobile services are not eligible.",
+ "chips": [
+  "Switching offer",
+  "Sources listed"
+ ],
+ "crumbs": [
+  [
+   "Home",
+   "/"
+  ],
+  [
+   "Lower your bill",
+   "/bills"
+  ],
+  [
+   "Spectrum contract buyout",
+   "/save/spectrum-contract-buyout"
+  ]
+ ],
+ "cta_provider": "Spectrum",
+ "sections": [
+  {
+   "h2": "What Spectrum says it will pay",
+   "body_html": "<p>Spectrum's contract buyout page (checked December 29, 2026) says: when you switch to Spectrum and order a bundle of internet with TV and/or voice, \"we'll buy out the contract with your current provider, up to $500.\" The headline reads \"Switch and Get Up to $500 with Spectrum.\"</p><p>The page says Spectrum only reimburses the early termination fee (ETF). It does not reimburse additional taxes, service fees, return equipment fees or other charges.</p>"
+  },
+  {
+   "h2": "Requirements listed on the page",
+   "body_html": "<ul><li><b>Your last bill must show the fee.</b> Spectrum asks you to submit the contract buyout form plus the last bill from your previous provider that clearly shows the ETF, with your name and address on it. Bills that do not clearly show the ETF will not be accepted, and bank statements are not eligible. If the fee is not on your final bill, Spectrum says it may be on the bill before or after; ask your previous provider to send it. If you have more than one previous provider, Spectrum says to provide a bill from each with the ETF clearly displayed.</li><li><b>You must keep the services.</b> You must install and actively maintain a combination of qualifying internet, TV and/or voice services through the redemption process (Spectrum defines this as from when you send in your documents until you receive payment); if all three are not available, all available service in your area must be active. Spectrum Mobile is not eligible.</li><li><b>No recent TV.</b> The page says \"You cannot have had TV service within the last 30 days.\" The page does not say whether this means Spectrum TV or TV from any provider, so confirm before ordering.</li><li><b>Account must be current</b> and the payment goes to the name on the account. It is not mailed to your previous provider, and direct deposit is not available.</li><li><b>One time only.</b> Customers can receive one contract buyout redemption during the life of the account.</li><li><b>Some old-provider notices do not count.</b> The page says a notice that a card will be charged on a date cannot be accepted.</li></ul>"
+  },
+  {
+   "h2": "What it does not cover",
+   "body_html": "<p>If you completed your contract and have no ETF, Spectrum says it can only reimburse the ETF. Wireless providers and subscription TV services of any kind are not eligible; Spectrum lists cell phones, mobile hotspots, jetpacks and subscription TV packages such as Hulu, Netflix and Amazon Prime Video. Spectrum lists a separate Phone Balance Buyout of up to $2,500 with a Visa Reward Card for a previous provider's device balance; that is a different program.</p><p>Timing, from the page: verification can take up to 5 to 7 business days, and after approval payment arrives within 10 business days. </p>"
+  },
+  {
+   "h2": "Before you use it",
+   "body_html": "<p>Check that the old provider really charges an ETF. Some plans have no contract: <a href=\"/guides/how-to-cancel-xfinity\">Xfinity's internet FAQ says there is no annual contract or early termination fee</a>. If you signed up under an older agreement, check your terms. A buyout of a fee you do not owe saves nothing.</p><div class=\"call tip\"><b>Script:</b> \"I am considering switching and want to confirm what I owe if I leave. Is there an early termination fee on my plan? What is the exact amount, and does it fall as my term runs down? Is there a lower price or credit if I stay?\"</div><p>You may not need to switch. Asking your current provider first costs nothing: see <a href=\"/save/xfinity-retention-department\">our retention script</a> and <a href=\"/bills/spectrum-promo-ending\">what happens when a Spectrum promo ends</a>. To see Spectrum prices at your address, call (888) 491-5666 or check your ZIP.</p>"
+  }
+ ],
+ "faq": [
+  [
+   "How much does the Spectrum contract buyout pay?",
+   "Up to $500 toward your current provider's early termination fee, according to Spectrum's page."
+  ],
+  [
+   "Do I qualify if I order only internet from Spectrum?",
+   "The page says to order a Spectrum Internet with TV and/or Voice bundle, and the form is for Internet with TV and/or Voice. Confirm with Spectrum before ordering if you want internet alone."
+  ],
+  [
+   "What else does Spectrum not reimburse?",
+   "Taxes, service fees, return equipment fees and other charges. Only the ETF is reimbursed."
+  ],
+  [
+   "How long does the reimbursement take?",
+   "Spectrum says verification can take up to 5 to 7 business days and payment arrives within 10 business days of approval."
+  ],
+  [
+   "Can I use it more than once?",
+   "No. Spectrum says one redemption is allowed during the life of the account."
+  ]
+ ],
+ "sources": [
+  [
+   "Spectrum: contract buyout (checked Dec 29, 2026)",
+   "https://www.spectrum.com/choose-spectrum/contract-buyout"
+  ],
+  [
+   "Xfinity: internet service FAQ, no early termination fee (checked Dec 29, 2026)",
+   "https://www.xfinity.com/learn/internet-service"
+  ]
+ ],
+ "checked": "December 29, 2026",
+ "date": "2026-12-29"
+}

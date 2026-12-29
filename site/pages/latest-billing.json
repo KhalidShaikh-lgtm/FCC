@@ -1,5 +1,15 @@
 [
 {
+"p": "/save/spectrum-contract-buyout",
+"t": "Spectrum contract buyout: what it pays and what it does not",
+"d": "2026-12-29"
+},
+{
+"p": "/bills/xfinity-internet-cost",
+"t": "How much is Xfinity internet? Listed prices and what else lands on the bill",
+"d": "2026-12-29"
+},
+{
 "p": "/save/lower-mediacom-bill",
 "t": "How to lower your Mediacom bill",
 "d": "2026-12-28"
@@ -47,16 +57,6 @@
 {
 "p": "/save/lower-optimum-bill",
 "t": "How to lower your Optimum bill",
-"d": "2026-11-28"
-},
-{
-"p": "/save/lower-centurylink-bill",
-"t": "How to lower your CenturyLink bill",
-"d": "2026-11-28"
-},
-{
-"p": "/guides/how-to-cancel-t-mobile-home-internet",
-"t": "How to cancel T-Mobile Home Internet",
 "d": "2026-11-28"
 }
 ]
