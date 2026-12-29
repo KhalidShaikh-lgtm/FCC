@@ -92,6 +92,10 @@
 "t": "Why did my Xfinity bill go up?"
 },
 {
+"p": "/bills/xfinity-internet-cost",
+"t": "How much is Xfinity internet? Listed prices and what else lands on the bill"
+},
+{
 "p": "/fees/broadcast-tv-fee",
 "t": "Broadcast TV fee: the charge for local channels on a cable bill"
 },
@@ -238,6 +242,10 @@
 {
 "p": "/save/lower-xfinity-bill",
 "t": "How to lower your Xfinity bill"
+},
+{
+"p": "/save/spectrum-contract-buyout",
+"t": "Spectrum contract buyout: what it pays and what it does not"
 },
 {
 "p": "/save/spectrum-retention-department",
