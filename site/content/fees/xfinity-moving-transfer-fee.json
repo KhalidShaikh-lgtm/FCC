@@ -1,6 +1,6 @@
 {
  "path": "/fees/xfinity-moving-transfer-fee",
- "title": "Xfinity Moving Fee: Is There a Charge to Move Service?",
+ "title": "Xfinity (Comcast) Moving Fee: Is There a Charge to Move?",
  "description": "Moving with Xfinity? Its own pages say an installation or shipping fee may apply but print no amount. What to ask before you confirm and what to check.",
  "h1": "Xfinity moving and transfer fee: what to expect",
  "lead": "Xfinity's support pages say a fee may apply when you move, but they do not print an amount. Here is what they do say, and how to avoid surprises.",
@@ -82,6 +82,14 @@
   [
    "Is there a way to avoid paying more after a move?",
    "You can ask for the total of every one-time charge and the new monthly price before you confirm, and compare with what other providers offer new customers at the new address."
+  ],
+  [
+   "Does Comcast charge to move service?",
+   "Comcast sells home internet under the Xfinity brand, so the Xfinity move rules on this page apply. Xfinity's move FAQ says an installation fee, or shipping and handling for a Getting Started Kit, may apply depending on the services at the new address, and it prints no amount. Ask for the total of every one-time charge before you confirm."
+  ],
+  [
+   "Are there deals when moving with Xfinity?",
+   "Xfinity's transfer page says previous promotional prices may not be transferable to your new address, but other promotions, products and services may be available there. Ask for the new monthly price and how long it lasts before you confirm, and compare it with what other providers offer new customers at that address."
   ]
  ],
  "sources": [
