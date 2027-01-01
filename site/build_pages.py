@@ -94,8 +94,8 @@ PF = {k: P[k] for k in P}
 # ---------- page shell ----------
 import sys; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import ui
-def page(path, title, desc, h1, lead, body, faq=None, crumbs=None, chips=None, script=""):
-    return ui.shell(path, title, desc, h1, lead, body, faq, crumbs, chips, script=script, checked=CHECKED)
+def page(path, title, desc, h1, lead, body, faq=None, crumbs=None, chips=None, script="", date=None, checked=None):
+    return ui.shell(path, title, desc, h1, lead, body, faq, crumbs, chips, script=script, date=date or "2026-11-22", checked=checked or CHECKED)
 
 manifest = []
 lastmod = {}

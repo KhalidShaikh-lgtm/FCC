@@ -226,8 +226,8 @@ def warn(title, txt):
 # ---------------------------------------------------------------- 1. "why did my X bill go up" pages
 WENT = {
  "xfinity": dict(slug="xfinity-bill-went-up", name="Xfinity", kw="why did my xfinity bill go up", save="/save/lower-xfinity-bill", bill="/bills/xfinity",
-   short="Xfinity bills usually go up because a promotion or contract ended, and customers often report the jump at $40 to $70 a month. Other causes are a changed TV fee or equipment charge, or a lost discount such as Auto Pay. Xfinity also says some prices will increase starting December 2026; a customer notice reported by Cord Cutters News puts TV, voice and TV Box increases on December 11, 2026.",
-   rows=[("December 2026", "Xfinity says \"some of our prices will increase\" starting December 2026. The page gives no dollar amounts and says TV costs are tied to programmers' price increases.", "Some services; check your bill notice", "Xfinity"),
+   short="Xfinity bills usually go up because a promotion or contract ended, and customers often report the jump at $40 to $70 a month. Other causes are a changed TV fee or equipment charge, or a lost discount such as Auto Pay. Xfinity also says some prices have increased, starting in December 2026; Cord Cutters News and CableTV.com report TV, voice and TV Box increases from December 11, 2026.",
+   rows=[("December 2026", "Xfinity says \"some Xfinity prices have increased\", starting in December 2026. The page gives no dollar amounts and says TV costs are tied to programmers' price increases.", "Some services; check your bill notice", "Xfinity"),
          ("When a promotion ends", "Reviewers report the bill can rise by about $20 to $55 a month when a 12-month promotion ends, and customers on Xfinity's forum report jumps of $40 to $70.", "Customers on 12-month promotions", "Reviewer report"),
          ("During a promotion", "Xfinity says the service price stays the same during a promotional rate or minimum-term agreement, but taxes, fees and equipment charges may change.", "Everyone on a promo or price guarantee", "Xfinity"),
          ("Early 2026 onward", "New all-inclusive TV packages are reported to fold the Broadcast TV and Regional Sports fees into one price. Legacy TV packages keep them as separate lines.", "TV customers", "Reported"),
@@ -236,7 +236,7 @@ WENT = {
          "Compare the last two bills line by line: internet, TV, equipment, Broadcast TV Fee, Regional Sports Fee, add-ons and taxes.",
          "Check the end date of your promotion or price guarantee in the app. A guarantee covers the base internet rate, not fees or equipment."],
    more=[("/fees/broadcast-tv-fee", "Broadcast TV fee"), ("/fees/regional-sports-fee", "Regional sports fee"), ("/fees/modem-router-rental-fee", "Modem and router rental"), ("/fees/xfinity-data-overage", "Xfinity data overage"), ("/bills/read-xfinity-bill", "How to read your Xfinity bill")],
-   faq=[("Is Xfinity raising prices in 2026?", "Xfinity says some prices will increase starting in December 2026 without listing amounts on its public page. Cord Cutters News reports a customer notice with increases from December 11, 2026 on TV packages ($4 to $6), Xfinity Voice Premier ($40 to $45) and each TV Box ($14 to $16); internet plan prices are not on that list. Promotions and minimum-term agreements protect the service price but not taxes, fees or equipment."),
+   faq=[("Did Xfinity raise prices in December 2026?", "Yes for some services. Xfinity says some prices have increased, starting in December 2026, without listing amounts on its public page. Cord Cutters News and CableTV.com report increases from December 11, 2026 on TV packages ($4 to $6), Xfinity Voice Premier ($40 to $45) and each TV Box ($14 to $16); internet plan prices are not on that list. We found no announced Xfinity increase for January 2027. Promotions and minimum-term agreements protect the service price but not taxes, fees or equipment."),
         ("Why did my Xfinity bill go up when my promotion has not ended?", "Fees, equipment charges, TV fees or add-ons can change during a promotion. A lost Auto Pay or paperless discount can also add $10 a month."),
         ("Does the 5-year price guarantee stop my bill from going up?", "It locks the qualifying base internet rate. Taxes, fees and equipment charges are not covered.")],
    src=[("Xfinity: price changes", "https://www.xfinity.com/pricechanges/"),
@@ -288,17 +288,19 @@ WENT = {
          ("Auto Pay credit", "Some subscribers reported their Auto Pay discount was cut by $5, which raised the bill $5.", "Some Fios customers", "Reported (PhoneArena)"),
          ("Fios TV broadcast fee", "Verizon's glossary describes it as a monthly fee charged by local programming providers for basic channels, and says it is subject to change.", "Fios TV customers", "Verizon"),
          ("November 1, 2026", "Verizon's Regulatory Charge rose from $0.21 to $0.26 per voice line. This is a wireless-line item, not Fios internet.", "Verizon Wireless lines", "Verizon"),
+         ("January 7, 2027", "Verizon is raising 11 older (grandfathered) mobile phone plans by $1 or $5 a month per line from the January 7, 2027 bill cycle. Current Unlimited and Simplicity plans are not affected. This is a mobile change, and Verizon's notice does not mention Fios internet; if your bill combines Fios and wireless, it can still raise the total.", "Older Verizon mobile plans", "Verizon"),
          ("Bundles and discounts", "Discounts tied to Auto Pay or a mobile bundle disappear if you stop using the qualifying service, and the bill rises by that amount.", "Customers who changed mobile or payment setup", "General")],
    find=["Compare the last two bills and look for a changed Auto Pay or mobile-bundle credit.",
          "Check the Fios TV section for the broadcast fee and any sports fees.",
          "If your bill combines Fios and Verizon Wireless, separate the two. Wireless per-line charges are a different set of fees."],
    more=[("/fees/verizon-administrative-charge", "Verizon administrative charge"), ("/fees/broadcast-tv-fee", "Broadcast TV fee"), ("/fees/regional-sports-fee", "Regional sports fee")],
    faq=[("Why did my Verizon Fios bill go up?", "Common causes are an ended promotion or discount, a reduced Auto Pay credit, a miscellaneous charge increase reported in 2025, and TV fees. Compare the last two bills line by line."),
-        ("Did Verizon raise Fios prices in 2026?", "We did not find a confirmed 2026 Fios internet price increase. Verizon did raise a wireless Regulatory Charge on November 1, 2026."),
+        ("Did Verizon raise Fios prices in 2026?", "We did not find a confirmed 2026 Fios internet price increase. Verizon did raise a wireless Regulatory Charge on November 1, 2026, and is raising 11 older mobile phone plans by $1 or $5 a line from January 7, 2027. Those are mobile changes, not Fios internet."),
         ("Is the Verizon administrative charge on my Fios bill?", "It is a per-line wireless charge. Fios internet does not carry it as a separate item.")],
    src=[("PhoneArena: Fios customers report a $5 increase (Jan 2025)", "https://www.phonearena.com/news/Second-Verizon-price-hike-announced-in-less-than-a-month_id166996"),
         ("Verizon: billing glossary (Fios TV broadcast fee)", "https://verizon.com/support/residential/account/understand-bill/billing-glossary"),
-        ("Verizon: about taxes, fees and mobile surcharges", "https://www.verizon.com/support/surcharges")]),
+        ("Verizon: about taxes, fees and mobile surcharges", "https://www.verizon.com/support/surcharges"),
+        ("Verizon: price adjustments for select mobile phone plans (Jan 7, 2027)", "https://www.verizon.com/support/legacy-plan-price-adjustments-faqs/")]),
  "cox": dict(slug="cox-bill-went-up", name="Cox", kw="why did my cox bill go up", save="/save/lower-cox-bill", bill="/bills/cox",
    short="Cox bills have gone up in 2026 from reported $5 increases on 500 Mbps and 1 Gig plans, promotions ending, and equipment and data charges. Cox is reportedly moving into Spectrum, and existing promotions are reported as being honored.",
    rows=[("Early 2026", "Price trackers report a $5 monthly increase on Cox's 500 Mbps and 1 Gig plans. Sources disagree on the exact tiers and totals.", "500 Mbps and 1 Gig plans", "Reported"),
@@ -310,9 +312,11 @@ WENT = {
          "Look for a data usage or overage line on your last few bills."],
    more=[("/fees/modem-router-rental-fee", "Modem and router rental"), ("/fees/xfinity-data-overage", "Data caps by provider")],
    faq=[("Why did my Cox bill go up?", "Common reasons are a promotion ending, a reported $5 increase on 500 Mbps and 1 Gig plans in early 2026, equipment rental and data overage charges."),
-        ("Is Cox becoming Spectrum?", "Reports in September 2026 describe Cox becoming part of Spectrum. Cox customers keep current pricing and equipment for now, and existing promotions are honored."),
+        ("Is Cox becoming Spectrum?", "California regulators approved the Charter-Cox merger on August 13, 2026 (Broadband Breakfast), and Light Reading reports the combined company will use Spectrum branding, pricing and packaging in Cox areas. Reports in September 2026 say Cox customers keep current pricing and equipment for now, and existing promotions are honored."),
         ("Do I have to switch to Spectrum?", "Reports say customers are not forced onto Spectrum plans, and that those who want a Spectrum plan need to call Spectrum.")],
    src=[("CableTV.com: Cox-Spectrum merger and prices", "https://www.cabletv.com/news/cox-spectrum-merger-will-price-increase"),
+        ("Broadband Breakfast: CPUC approves Charter-Cox merger (Aug 13, 2026)", "https://broadbandbreakfast.com/cpuc-approves-34-5-billion-charter-cox-merger/"),
+        ("Light Reading: California PUC approves Charter-Cox merger with conditions (Aug 14, 2026)", "https://www.lightreading.com/cable-technology/california-puc-stamps-charter-cox-merger-with-conditions"),
         ("CompareInternet: internet price increase 2026 tracker", "https://www.compareinternet.com/blog/internet-price-increase-2026/"),
         ("CableTV.com: internet provider data caps", "https://www.cabletv.com/internet/brand-data-caps"),
         ("Cox: data usage", "https://www.cox.com/residential/internet/learn/data-usage.html"),
@@ -331,16 +335,16 @@ def _script(n, steps_, outcome, route):
             f'<p><b>You may not need to switch.</b> If the new price is acceptable, or the call gets your bill back close to the old amount, staying put is a fine result. Only switch if it clearly saves money after the promotion ends. '
             f'More on this: <a href="/guides/internet-price-increases-2026">2026 price increase tracker</a> · <a href="/guides/why-internet-bill-went-up">why bills go up</a> · <a href="/guides/do-bill-negotiation-services-work">do negotiation services work?</a></p>')
 
-WENT["att"].update(checked="December 1, 2026", date="2026-12-01",
+WENT["att"].update(checked="January 1, 2027", date="2027-01-01",
  extra_links=' \u00b7 <a href="/save/att-retention-department">AT&amp;T retention call script</a> \u00b7 <a href="/guides/how-to-cancel-att">How to cancel AT&amp;T</a>')
 WENT["xfinity"].update(
- checked="December 1, 2026", date="2026-12-01",
+ checked="January 1, 2027", date="2027-01-01",
  title="Comcast Xfinity Price Increase 2026: Why Your Bill Went Up",
- desc="Comcast Xfinity price increase or a $10, $15, $30 jump? Causes, the reported Dec 11, 2026 TV, voice and TV Box increases, and what to ask. Checked Dec 1, 2026.",
+ desc="Comcast Xfinity price increase or a $10, $15, $30 jump? Causes, the reported Dec 11, 2026 TV, voice and TV Box increases, and what to ask. Checked Jan 1, 2027.",
  extra_links=' · <a href="/save/xfinity-retention-department">Xfinity retention call script</a> · <a href="/guides/how-to-cancel-xfinity">How to cancel Xfinity</a>',
  amounts_html=_amt(["If your bill rose by", "Most likely cause", "Source"], [
-   ("<b>Any amount, from December 2026</b>", "Xfinity says \"some of our prices will increase\" starting in December 2026, without dollar amounts on its public page. Check the important information section of your bill after signing in.", "Xfinity"),
-   ("<b>$2 to $6 (TV, voice or TV Box)</b>", "A customer notice reported by Cord Cutters News lists increases from December 11, 2026: TV packages up $4 to $6 (for example TV Core $65 to $70), Xfinity Voice Premier $40 to $45, and each TV Box $14 to $16. Internet plan prices are not on that list.", "Reported (Cord Cutters News, Nov 24, 2026)"),
+   ("<b>Any amount, from December 2026</b>", "Xfinity says some prices have increased, starting in December 2026, without dollar amounts on its public page. Check the important information section of your bill after signing in.", "Xfinity"),
+   ("<b>$2 to $6 (TV, voice or TV Box)</b>", "Cord Cutters News and CableTV.com report increases from December 11, 2026: TV packages up $4 to $6 (for example TV Core $65 to $70), Xfinity Voice Premier $40 to $45, and each TV Box $14 to $16. Internet plan prices are not on that list.", "Reported (Cord Cutters News, CableTV.com)"),
    ("<b>$10</b>", "Often a lost Auto Pay or paperless credit. Xfinity says internet customers save $10 a month with paperless billing and automatic payments from a bank account. Xfinity's 5-year price guarantee also carries an extra $10 a month if you do not set up autopay from a stored bank account (paperless billing is also required). Legacy plans also add $10 for each 50 GB over a 1.2 TB limit.", "Xfinity"),
    ("<b>$15</b>", "We found no Xfinity-announced $15 increase. The $15 a month figure we found is the Pro Gateway upgrade price, so check for a new equipment line.", "Reported (CableTV.com)"),
    ("<b>$20 to $55</b>", "A promotion ending. Reviewers say promotional discounts of $20 to $55 a month can end after 12 months.", "Reported (HighSpeedInternet.com)"),
@@ -383,10 +387,10 @@ WENT["spectrum"].update(
    "Use the phone number, chat or account sign-in shown on your Spectrum bill or at spectrum.com. We could not verify a Spectrum-published retention number, so we do not list one."),
 )
 
-WENT["xfinity"]["faq"] = WENT["xfinity"]["faq"] + [("What is xfinity.com/billchanges?", "It is Xfinity's price-change page (checked Dec 30, 2026). It says some Xfinity prices increase starting in December 2026, that TV costs reflect what Xfinity pays programmers, and that you should sign in and read the important information section of your bill for the details. It also says a promotional rate or minimum-term agreement keeps your service price the same until that period ends, while taxes, fees and equipment charges may change during and after it. It gives no dollar amounts for the increases. For what the bill lines mean, see our guide to reading an Xfinity bill, and for current internet prices see how much Xfinity internet costs."),
+WENT["xfinity"]["faq"] = WENT["xfinity"]["faq"] + [("What is xfinity.com/billchanges?", "It is Xfinity's price-change page (checked Jan 1, 2027). It says some Xfinity prices have increased, starting in December 2026, that TV costs reflect what Xfinity pays programmers, and that you should sign in and read the important information section of your bill for the details. It also says a promotional rate or minimum-term agreement keeps your service price the same until that period ends, while taxes, fees and equipment charges may change during and after it. It gives no dollar amounts for the increases. For what the bill lines mean, see our guide to reading an Xfinity bill, and for current internet prices see how much Xfinity internet costs."),
     ("What should I say if my Xfinity bill went up?", "Ask the agent which line changed, whether it is a promotion ending, a TV or equipment change or a lost $10 paperless and bank-account autopay credit, and what the monthly price is after any promotion. Then ask what a new customer pays at your address for the same speed. You may not need to switch: if the agent cannot lower the price, compare other providers at your address and decide with the numbers in front of you.")]
 WENT["xfinity"]["more"] = WENT["xfinity"]["more"] + [("/bills/xfinity-internet-cost", "How much Xfinity internet costs")]
-WENT["xfinity"]["src"] = WENT["xfinity"]["src"] + [("Cord Cutters News: Xfinity TV, voice and equipment increases Dec 11, 2026 (Nov 24, 2026)", "https://cordcuttersnews.com/comcast-raises-xfinity-prices-including-broadcast-tv-fees-of-over-42-a-month-for-local-abc-cbs-fox-and-nbc-in-some-areas/"),
+WENT["xfinity"]["src"] = WENT["xfinity"]["src"] + [("CableTV.com: Xfinity price increase December 2026 (Dec 1, 2026)", "https://www.cabletv.com/news/xfinity-price-increase-december-2026"), ("Cord Cutters News: Xfinity TV, voice and equipment increases Dec 11, 2026 (Nov 24, 2026)", "https://cordcuttersnews.com/comcast-raises-xfinity-prices-including-broadcast-tv-fees-of-over-42-a-month-for-local-abc-cbs-fox-and-nbc-in-some-areas/"),
                                                     ("Xfinity: 5-year price guarantee terms", "https://www.xfinity.com/hub/internet/5-year-price-guarantee"),
     ("Xfinity: data usage and the 1.2 TB limit on legacy plans", "https://www.xfinity.com/support/articles/data-usage-plan"),
     ("Xfinity: cancel service (phone route)", "https://www.xfinity.com/cancel"),
@@ -726,19 +730,21 @@ def build_guides(save):
          [("Home", SITE + "/"), ("Guides", SITE + "/guides"), ("Why did my internet bill go up?", SITE + p)], ["Pillar guide", "Sources listed"], date="2026-11-27", checked="November 27, 2026"))
 
     # --- 2026 price increase tracker
-    trows = [("Xfinity", "Says some prices will increase starting December 2026, without amounts on its public page. A customer notice reported by Cord Cutters News lists, from December 11, 2026: TV packages up $4 to $6 (TV Core $65 to $70), Xfinity Voice Premier $40 to $45, and each TV Box $14 to $16. Internet plan prices are not on that reported list.", "Dec 11, 2026", "Provider page (no amounts); amounts reported (Cord Cutters News, Nov 24, 2026)"),
+    trows = [("Verizon Wireless", "$1 or $5 a month per line on 11 older (grandfathered) mobile phone plans, from the January 7, 2027 bill cycle. Verizon says its current Unlimited and Simplicity plans are not affected. This is a mobile change; Verizon's notice does not mention Fios home internet.", "Jan 7, 2027", "Provider page"),
+             ("Breezeline", "Says certain monthly rates will increase starting in January 2027. Its help page gives no amounts and points customers to the billing section of My Account.", "Jan 2027", "Provider page (no amounts)"),
+             ("Xfinity", "Says some prices have increased, starting in December 2026, without amounts on its public page. Reported amounts from December 11, 2026: TV packages up $4 to $6 (TV Core $65 to $70), Xfinity Voice Premier $40 to $45, and each TV Box $14 to $16. Internet plan prices are not on the reported list.", "Dec 11, 2026", "Provider page (no amounts); amounts reported (Cord Cutters News, CableTV.com)"),
              ("Spectrum", "$10 a month on legacy Flagship, Ultra and Gig internet plans; $4 on legacy TV Essentials ($31 to $35). Current plans not affected.", "June to July 2026", "Provider confirmed, per Cord Cutters News"),
              ("AT&T", "$5 a month on home internet plans; customers who joined within the past year and Access from AT&T customers reported as not affected.", "Dec 1, 2025", "Reported (Android Authority)"),
              ("AT&T", "$5 a month on AT&T Internet Air plans activated before October 2025.", "Sep 28, 2026", "Provider page"),
              ("AT&T", "$5 a month on most AT&T Internet plans activated before June 2024, over one to three bill periods. Current AT&T Fiber and Internet Air plans excluded.", "Dec 1, 2026", "Provider page"),
              ("AT&T", "New fiber tiers ($50 entry, or $35 with bundle discounts); 1 Gig $80 alone or $60 with wireless; 5 Gig $140 to $125.", "June 7, 2026", "Reported by Broadband Breakfast and HighSpeedInternet.com"),
              ("AT&T", "Another $5 a month on AT&T Fiber and AT&T Internet plans activated June 9, 2024 to July 19, 2025; AT&T Internet with Access from AT&T at $15 goes up $5.", "Aug 16, 2026", "Provider page"),
-             ("Cox", "$5 a month on 500 Mbps and 1 Gig plans (sources disagree on exact tiers). Moving into Spectrum; existing promotions honored.", "Early 2026", "Reported"),
+             ("Cox", "$5 a month on 500 Mbps and 1 Gig plans (sources disagree on exact tiers). California regulators approved the Charter-Cox merger on August 13, 2026, and the combined company is reported to be moving Cox areas to Spectrum branding, pricing and packaging; existing promotions reported as honored.", "Early 2026", "Reported"),
              ("Verizon Wireless", "Regulatory Charge $0.21 to $0.26 per voice line. We found no confirmed Fios internet increase in 2026.", "Nov 1, 2026", "Provider page"),
              ("Starlink", "Plan prices rose in June 2026; kit rental fee added and reported removed; area-based pricing.", "June to July 2026", "Reported"),
              ("Starlink", "Area-based pricing widened: Residential customers in at least eight states told their rate rises 10% to 20%, for example one customer reported Residential Max going from $130 to $156. New customers in some cities, such as Boston, San Francisco and New York, were reportedly offered lower prices. Starlink has not announced the change in a press release or blog post; it has explained area-based pricing in customer notices and on a support page.", "Late Oct to Nov 2026", "Reported (ModemGuides, TechSpot, citing PCMag)"),
              ("CenturyLink", "Voice feature charges raised by up to $2 in Utah from March 1, 2026 (other states may vary).", "2026", "State filing")]
-    body = (author.box("December 1, 2026") + short("In 2026 the clearest confirmed increases were Spectrum's $10 on legacy internet plans and AT&T's $5 on Fiber and Internet, the latest on most AT&T Internet plans activated before June 2024, from December 1, 2026 (phased in over one to three bills). Xfinity's December 11 changes, as reported, cover TV, voice and TV boxes; the reported notice does not list internet plan prices. Starlink raised some area prices 10% to 20% (reported). We label confirmed and reported changes.")
+    body = (author.box("January 1, 2027") + short("In 2026 the clearest confirmed increases were Spectrum's $10 on legacy internet plans and AT&T's $5 on Fiber and Internet, the latest on most AT&T Internet plans activated before June 2024, from December 1, 2026 (phased in over one to three bills). Xfinity's December 11 changes, as reported, covered TV, voice and TV boxes, not internet plan prices. Starlink raised some area prices 10% to 20% (reported). For January 2027, Verizon is raising 11 older mobile plans by $1 or $5 a line from January 7, and Breezeline says some rates rise. We label confirmed and reported changes.")
             + "<h2>Provider-by-provider tracker</h2>"
             + tbl(["Provider", "What changed", "When", "How we know"], [(f"<b>{esc(w)}</b>", esc(x), esc(y), esc(z)) for w, x, y, z in trows])
             + warn("How to read this table", "Provider page means the provider states it. Reported means a news or review site reports it. Amounts vary by plan and area, and your bill is the final word.")
@@ -747,7 +753,7 @@ def build_guides(save):
                 "Check whether a newer plan from the same provider costs less than your current one.", "Call retention before the increase takes effect and ask for a credit or a current-plan rate.",
                 "Compare other providers at your ZIP code, including the price after any promotion."])
             + '<p>Individual provider pages: ' + " · ".join(a("/bills/" + d["slug"], d["name"]) for d in WENT.values()) + " · " + a("/bills/optimum-bill-went-up", "Optimum") + " · " + a("/bills/t-mobile-bill-went-up", "T-Mobile") + " · " + a("/bills/mediacom-bill-went-up", "Mediacom") + " · " + a("/save/lower-mediacom-bill", "Lower your Mediacom bill") + "</p>"
-            + f"<p class=\"note\">We re-check this page monthly. Last checked December 1, 2026.</p>"
+            + f"<p class=\"note\">We re-check this page monthly. Last checked January 1, 2027.</p>"
             + BB.call_cta("internet") + src([("Xfinity: price changes", "https://www.xfinity.com/pricechanges/"), ("Cord Cutters News: Spectrum $10 increase", "https://cordcuttersnews.com/another-big-price-hike-is-coming-to-spectrum-customers/"),
                                            ("AT&T: details about your internet price change", "https://www.att.com/support/article/u-verse-high-speed-internet/KM1260426/"), ("HighSpeedInternet.com: AT&T changes fiber prices", "https://highspeedinternet.com/resources/att-changes-fiber-prices"),
                                            ("Android Authority: AT&T price hike, August 2026", "https://www.androidauthority.com/att-price-hike-august-2026-3689162/"), ("CableTV.com: Cox-Spectrum merger", "https://www.cabletv.com/news/cox-spectrum-merger-will-price-increase"),
@@ -755,23 +761,30 @@ def build_guides(save):
                                            ("Utah PSC: CenturyLink voice feature notice, 2026", "https://pscdocs.utah.gov/telecom/26docs/26049P02/343967Att1CstmrNtc2-19-2026.pdf"),
                                            ("Cord Cutters News: Xfinity raises TV, voice and equipment prices Dec 11 (Nov 24, 2026)", "https://cordcuttersnews.com/comcast-raises-xfinity-prices-including-broadcast-tv-fees-of-over-42-a-month-for-local-abc-cbs-fox-and-nbc-in-some-areas/"),
                                            ("ModemGuides: Starlink dynamic pricing (Nov 11, 2026)", "https://www.modemguides.com/blogs/modemguides-blog/starlink-dynamic-pricing"),
-                                           ("TechSpot: Starlink expands surge-style pricing", "https://techspot.com/news/114484-starlink-expands-surge-style-pricing-nationwide-increases-up.html")], "December 1, 2026"))
+                                           ("TechSpot: Starlink expands surge-style pricing", "https://techspot.com/news/114484-starlink-expands-surge-style-pricing-nationwide-increases-up.html"),
+                                           ("CableTV.com: Xfinity price increase December 2026 (Dec 1, 2026)", "https://www.cabletv.com/news/xfinity-price-increase-december-2026"),
+                                           ("Verizon: price adjustments for select mobile phone plans (Jan 7, 2027)", "https://www.verizon.com/support/legacy-plan-price-adjustments-faqs/"),
+                                           ("Breezeline: understanding the January 2027 rate adjustment", "https://help.breezeline.com/article/understanding-the-january-2027-rate-adjustment-38038"),
+                                           ("Broadband Breakfast: CPUC approves Charter-Cox merger (Aug 13, 2026)", "https://broadbandbreakfast.com/cpuc-approves-34-5-billion-charter-cox-merger/"),
+                                           ("Light Reading: California PUC approves Charter-Cox merger with conditions (Aug 14, 2026)", "https://www.lightreading.com/cable-technology/california-puc-stamps-charter-cox-merger-with-conditions")], "January 1, 2027"))
     p = "/guides/internet-price-increases-2026"
-    save(p, page(p, "Internet Price Increase 2026: Spectrum, AT&T, Xfinity, Cox", "2026 internet price increases: Spectrum $10, AT&T $5 (Dec 1), Xfinity Dec 11 and Starlink up to 20% (both reported). Amounts and dates. Checked Dec 1, 2026.",
-         "Internet price increases in 2026", "A provider-by-provider tracker, with confirmed and reported changes labeled.", body,
+    save(p, page(p, "Internet Price Increases 2026-2027: Xfinity, AT&T, Verizon", "2026 internet price increases: Spectrum $10, AT&T $5, Xfinity Dec 11, Starlink up to 20% (reported), plus January 2027 changes. Checked Jan 1, 2027.",
+         "Internet price increases in 2026 and early 2027", "A provider-by-provider tracker, with confirmed and reported changes labeled.", body,
          faqs([("Which internet provider raised prices the most in 2026?", "It depends on the plan. Spectrum's $10 on legacy plans is the largest confirmed monthly internet increase we found among the big providers. Starlink rate rises of 10% to 20% in some areas (reported) can be larger in dollars on its pricier plans."),
-               ("Is Xfinity raising prices in December 2026?", "Xfinity says some prices will increase starting December 2026. A customer notice reported by Cord Cutters News lists TV package, Voice Premier and TV Box increases from December 11, 2026; internet plan prices are not on that list."),
-               ("How often is this tracker updated?", "Monthly. The last check was December 1, 2026.")]),
-         [("Home", SITE + "/"), ("Guides", SITE + "/guides"), ("Internet price increases 2026", SITE + p)], ["Pillar, refreshed monthly", "Sources listed"], date="2026-12-01", checked="December 1, 2026"))
+               ("Did Xfinity raise prices in December 2026?", "Yes for some services. Xfinity says some prices have increased, starting in December 2026, without listing amounts on its public page. Cord Cutters News and CableTV.com report TV package, Voice Premier and TV Box increases from December 11, 2026; internet plan prices are not on the reported list."),
+               ("Are internet prices going up in January 2027?", "We found two January 2027 changes so far. Verizon is raising 11 older mobile phone plans by $1 or $5 a line from the January 7, 2027 bill cycle (mobile, not Fios internet), and Breezeline says certain monthly rates increase in January 2027 without listing amounts. We found no announced January 2027 internet increase from Spectrum, Xfinity, AT&T or Cox."),
+               ("How often is this tracker updated?", "Monthly. The last check was January 1, 2027.")]),
+         [("Home", SITE + "/"), ("Guides", SITE + "/guides"), ("Internet price increases 2026", SITE + p)], ["Pillar, refreshed monthly", "Sources listed"], date="2027-01-01", checked="January 1, 2027"))
 
     # --- average internet bill
-    body = (author.box(CHECKED) + short("Surveys put the average US internet bill between about $69 and $81 a month in 2025 and 2026, depending on how it is measured. If you pay much more than that for a typical plan, check for fees, expired promotions or paying for more speed than you use.")
+    body = (author.box("January 1, 2027") + short("Studies from 2025 and 2026 put the average US internet plan price between about $63 and $81 a month, depending on how it is measured. If you pay much more than that for a typical plan, check for fees, expired promotions or paying for more speed than you use.")
             + "<h2>What different studies found</h2>"
             + tbl(["Source", "Figure", "What it measures"], [
                 ("BroadbandNow (Apr 2026)", "$81.16/mo", "Average across active internet-only plans from 2,100+ providers; $65.43 in New Jersey to $109.88 in Alaska"),
-                ("Bureau of Labor Statistics (cited Feb 2026)", "About $75/mo", "Typical family internet spend, about 1% of average income"),
+                ("BroadbandNow guide (updated Dec 2026)", "$75/mo", "Average base rate, not counting equipment, installation or other fees; costs range from $40 to $100"),
+                ("Reviews.org (Nov 2026)", "$62.72/mo", "Average of current provider rates across cable, fiber, DSL, satellite and 5G; down 8% from $68.36 in 2025"),
                 ("CNET (cited by Mint Mobile)", "$78/mo", "Analysis of 150 plans from the biggest providers"),
-                ("USTelecom index (via NerdWallet, 2025)", "$69.33 and $97.34", "Most popular plans, and the highest-speed (940 Mbps to 1 Gbps) plans"),
+                ("USTelecom index (via NerdWallet, 2025)", "$69.33 and $97.34", "Most popular plans (100 to 940 Mbps), and the highest-speed (940 Mbps to 1 Gbps) plans"),
                 ("doxo (2025 report)", "$121/mo median", "Cable and internet combined among households that pay for either")])
             + warn("Why the numbers differ", "Some figures are advertised plan prices, some include TV, and some are what households actually pay. None of them includes your exact fees, so use them as a range, not a target.")
             + "<h2>Is your internet bill too high?</h2>" + steps(["Find your plan price and speed, and the number of people and devices at home.",
@@ -780,18 +793,19 @@ def build_guides(save):
             + '<p><a href="/speed-test">Run a speed test</a> · <a href="/guides/how-much-internet-speed-do-you-need">How much speed you need</a> · <a href="/fees">Hidden fees explained</a> · <a href="/guides/why-internet-bill-went-up">Why bills go up</a></p>'
             + BB.call_cta("internet") + src([("BroadbandNow: The cost of staying connected in 2026", "https://broadbandnow.com/research/home-internet-costs-by-state"),
                                            ("Benton Institute summary of the BroadbandNow report", "https://www.benton.org/headlines/cost-staying-connected-2026"),
-                                           ("Washington Times: costs rise, internet price (BLS figure)", "https://www.washingtontimes.com/news/2026/feb/12/costs-rise-internet-price/"),
+                                           ("BroadbandNow: home internet cost in 2026 (updated Dec 23, 2026)", "https://broadbandnow.com/guides/home-internet-cost-2026"),
+                                           ("Reviews.org: state of consumer media spending 2026 (Nov 2026)", "https://www.reviews.org/internet-service/cost-of-internet-streaming-and-cell-phone-bills/"),
                                            ("Mint Mobile: how much is internet per month (CNET figure)", "https://www.mintmobile.com/blog/how-much-is-internet-per-month/"),
                                            ("NerdWallet: how much is internet per month (USTelecom index)", "https://www.nerdwallet.com/blog/utilities/understanding-difference-dsl-cable-fiberoptic-internet-service/"),
-                                           ("Fox 5 Atlanta: doxoINSIGHTS cable and internet report", "https://www.fox5atlanta.com/news/cable-internet-costs-2025-report")]))
+                                           ("Fox 5 Atlanta: doxoINSIGHTS cable and internet report", "https://www.fox5atlanta.com/news/cable-internet-costs-2025-report")], "January 1, 2027"))
     p = "/guides/average-internet-bill"
-    save(p, page(p, "Average Internet Bill in 2026: Plans Run $69 to $81 a Month", f"Average internet bill? Studies put typical plan prices at $69 to $81 a month before fees. Why they differ and how to check yours. Checked {CHECKED}.",
-         "Average internet bill in 2026: is yours too high?", "What studies say people pay each month, why the numbers differ, and a quick check for your own bill.", body,
-         faqs([("What is the average internet bill in 2026?", "BroadbandNow put it at $81.16 a month. Other sources give about $69 to $78 depending on how they measure."),
+    save(p, page(p, "Average Internet Bill 2027: Plans Run $63 to $81 a Month", "Average internet bill? 2025-2026 studies put typical plan prices at $63 to $81 a month before fees. Why they differ and how to check yours. Checked Jan 1, 2027.",
+         "Average internet bill in 2027: is yours too high?", "What studies say people pay each month, why the numbers differ, and a quick check for your own bill.", body,
+         faqs([("What is the average internet bill in 2026?", "BroadbandNow put the average plan at $81.16 a month in April 2026, and its December 2026 guide gives $75 in base rates. Reviews.org put it at $62.72 in November 2026. Other sources give about $69 to $78 depending on how they measure."),
                ("What is a normal internet bill with fees?", "Expect the plan price plus equipment, taxes and recovery fees. The total can run noticeably above the advertised price."),
-               ("How much should I pay for internet?", "The studies above put typical plan prices at about $69 to $81 a month before fees, and gigabit plans cost more. If your plan price alone is well above that for the speed you have, it is worth a closer look. Add up the plan price and every fee line, then compare with what new customers pay (often promotional prices) at your ZIP code. If your bill rose recently, see why internet bills go up."),
+               ("How much should I pay for internet?", "The studies above put typical plan prices at about $63 to $81 a month before fees, and gigabit plans cost more. If your plan price alone is well above that for the speed you have, it is worth a closer look. Add up the plan price and every fee line, then compare with what new customers pay (often promotional prices) at your ZIP code. If your bill rose recently, see why internet bills go up."),
                ("Which state has the cheapest internet?", "BroadbandNow found the lowest average in New Jersey at $65.43 a month and the highest in Alaska at $109.88.")]),
-         [("Home", SITE + "/"), ("Guides", SITE + "/guides"), ("Average internet bill", SITE + p)], ["Pillar guide", "Sources listed"]))
+         [("Home", SITE + "/"), ("Guides", SITE + "/guides"), ("Average internet bill", SITE + p)], ["Pillar guide", "Sources listed"], date="2027-01-01", checked="January 1, 2027"))
 
     # --- promo ended
     body = (author.box(CHECKED) + short("When an internet promotion ends, the price moves to the standard rate, reported at about $10 to $55 a month more depending on provider. Before it ends, check the date, price what new customers pay, and ask for a new promotion or a current plan with a price guarantee. If your provider will not match, compare other providers at your address.")
@@ -836,7 +850,7 @@ def build_guides(save):
            ("satellite-internet-guide", "Satellite internet guide", "When satellite makes sense.")]
     new = [("why-internet-bill-went-up", "Why did my internet bill go up?", "Nine common reasons."),
            ("internet-price-increases-2026", "Internet price increases in 2026", "Provider-by-provider tracker."),
-           ("average-internet-bill", "Average internet bill 2026", "Is yours too high?"),
+           ("average-internet-bill", "Average internet bill 2027", "Is yours too high?"),
            ("internet-promo-ended", "When your internet promo ends", "Six steps to keep your price down.")]
     cards = lambda L: '<div class="grid">' + "".join(f'<a class="card" href="/guides/{s}"><b>{esc(t)}</b><span>{esc(d)}</span></a>' for s, t, d in L) + "</div>"
     body = (author.box(CHECKED) + short("Plain-language guides on why bills go up, what each fee means, how to lower what you pay, and how to pick the right internet.")

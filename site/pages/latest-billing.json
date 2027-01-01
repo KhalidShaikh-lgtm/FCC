@@ -1,5 +1,30 @@
 [
 {
+"p": "/guides/internet-price-increases-2026",
+"t": "Internet price increases in 2026 and early 2027",
+"d": "2027-01-01"
+},
+{
+"p": "/guides/average-internet-bill",
+"t": "Average internet bill in 2027: is yours too high?",
+"d": "2027-01-01"
+},
+{
+"p": "/fees/xfinity-moving-transfer-fee",
+"t": "Xfinity moving and transfer fee: what to expect",
+"d": "2027-01-01"
+},
+{
+"p": "/bills/xfinity-bill-went-up",
+"t": "Why did my Xfinity bill go up?",
+"d": "2027-01-01"
+},
+{
+"p": "/bills/att-bill-went-up",
+"t": "Why did my AT&T bill go up?",
+"d": "2027-01-01"
+},
+{
 "p": "/save/spectrum-contract-buyout",
 "t": "Spectrum contract buyout: what it pays and what it does not",
 "d": "2026-12-29"
@@ -30,33 +55,8 @@
 "d": "2026-12-28"
 },
 {
-"p": "/guides/internet-price-increases-2026",
-"t": "Internet price increases in 2026",
-"d": "2026-12-01"
-},
-{
-"p": "/bills/xfinity-bill-went-up",
-"t": "Why did my Xfinity bill go up?",
-"d": "2026-12-01"
-},
-{
-"p": "/bills/att-bill-went-up",
-"t": "Why did my AT&T bill go up?",
-"d": "2026-12-01"
-},
-{
 "p": "/save/lower-verizon-fios-bill",
 "t": "How to lower your Verizon Fios bill",
-"d": "2026-11-28"
-},
-{
-"p": "/save/lower-starlink-bill",
-"t": "How to lower your Starlink bill",
-"d": "2026-11-28"
-},
-{
-"p": "/save/lower-optimum-bill",
-"t": "How to lower your Optimum bill",
 "d": "2026-11-28"
 }
 ]
