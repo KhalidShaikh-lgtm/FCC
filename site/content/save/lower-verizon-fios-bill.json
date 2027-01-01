@@ -1,7 +1,7 @@
 {
  "path": "/save/lower-verizon-fios-bill",
- "title": "How to Lower Your Verizon Fios Bill: Auto Pay, Price Guarantee and Bundles",
- "description": "Ways to lower a Verizon Fios internet bill: check Auto Pay pricing, your price guarantee term, the Mobile + Home offers, equipment and a call to Verizon. Checked November 28, 2026.",
+ "title": "Lower Your Verizon Fios Bill: Auto Pay, Guarantee, Bundles",
+ "description": "Lower a Verizon Fios bill: check Auto Pay, your 3- or 5-year price guarantee, Mobile + Home perks, equipment and a call script. Checked November 28, 2026.",
  "h1": "How to lower your Verizon Fios bill",
  "lead": "Five checks that can trim a Fios internet bill, using what Verizon's own pages say and what reviewers report.",
  "short_answer": "Verizon's Fios page shows plans from $30 a month (300 Mbps) to $100 (5 Gig) with Auto Pay, and says the monthly price is guaranteed for 3 years on 300 and 500 Mbps and 5 years on 1, 2 and 5 Gig. If your bill is higher, check Auto Pay, which plan you are on, and whether you qualify for the Mobile + Home offers.",
@@ -51,7 +51,7 @@
   },
   {
    "h2": "You may not need to switch",
-   "body_html": "<p>If the current plan and Auto Pay bring you close to the advertised price, staying avoids reinstalling. If not, see <a href=\"/guides/how-to-cancel-verizon-fios\">how to cancel Verizon Fios</a>, <a href=\"/tools/compare-providers\">compare providers at your address</a> and set a <a href=\"/tools/promo-end-reminder\">promo-end reminder</a>. More: <a href=\"/guides/internet-price-increases-2026\">2026 internet price increases</a>.</p>"
+   "body_html": "<p>If the current plan and Auto Pay bring you close to the advertised price, staying may avoid a new installation. If not, see <a href=\"/guides/how-to-cancel-verizon-fios\">how to cancel Verizon Fios</a>, <a href=\"/tools/compare-providers\">compare providers at your address</a> and set a <a href=\"/tools/promo-end-reminder\">promo-end reminder</a>. More: <a href=\"/guides/internet-price-increases-2026\">2026 internet price increases</a>.</p>"
   }
  ],
  "faq": [
@@ -66,6 +66,14 @@
   [
    "Does the price guarantee cover fees?",
    "Verizon's footnotes say it applies only to the base monthly rate, not other setup and equipment charges, discounts or promotions."
+  ],
+  [
+   "Will Verizon lower my Fios bill if I call?",
+   "Not always. Ask to be moved to the current plan for your speed, confirm Auto Pay is applied and ask if you qualify for any offer. We found no Verizon-published promise of a discount for calling, so treat any credit as a bonus, and ask for the result in writing."
+  ],
+  [
+   "Do I have to switch to pay less?",
+   "No. If your plan and Auto Pay bring you close to Verizon's listed price, staying may avoid a new installation. Compare your total monthly bill with other providers at your address before deciding."
   ]
  ],
  "sources": [
