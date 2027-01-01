@@ -1,6 +1,9 @@
 import html
 esc = html.escape
 SITE = "https://yourbillcheck.com"
+# per-provider re-check dates (REFRESH); others keep the template date
+CHK = {"xfinity": "January 1, 2027"}
+DATES = {"xfinity": "2027-01-01"}
 ORDER = ["att", "xfinity", "spectrum", "verizon", "frontier", "cox", "optimum", "centurylink", "t-mobile"]
 
 def crumbs(*items):
@@ -48,7 +51,7 @@ def build(P, PROV, page, save):
 </ol>
 <h2>{esc(n)} contact numbers for moving</h2>
 <table><tr><th>For</th><th>Phone</th><th>Link</th></tr>{rows}</table>
-<p class="note">Numbers and links come from {esc(n)}'s own support pages, last checked November 22, 2026. Policies and fees change, so confirm details with {esc(n)} before you book. YourBillCheck is independent and is not affiliated with {esc(n)}.</p>
+<p class="note">Numbers and links come from {esc(n)}'s own support pages, last checked {CHK.get(k, "November 22, 2026")}. Policies and fees change, so confirm details with {esc(n)} before you book. YourBillCheck is independent and is not affiliated with {esc(n)}.</p>
 <h2>If {esc(n)} does not serve your new address</h2>
 <p>Compare the providers that do. See <a href="/compare">provider comparisons</a>, then check the new ZIP code below. Keep your old service until the new one is working, so you are never offline on moving day.</p>
 <h2>Moving checklist</h2>{tl_html()}{zipcta()}"""
@@ -58,7 +61,8 @@ def build(P, PROV, page, save):
                (f"Who do I call to move {n} service?", f"Use the official {n} numbers listed on this page. They are taken from {n}'s support pages.")]
         save(f"/moving/{k}", page(f"/moving/{k}", f"How to Move or Transfer {n} Service to a New Address", f"Moving? Step-by-step guide to transferring {n} internet to a new address, who to call, what to ask and a moving checklist.",
              f"How to Move {n} Service", f"Step-by-step: transfer {n} service to your new address, who to call and what to ask.", body, faq,
-             crumbs((n, f"/moving/{k}")), chips=[n, "Moving", "Checked Nov 2026"]))
+             crumbs((n, f"/moving/{k}")), chips=[n, "Moving"] + ([] if k in CHK else ["Checked Nov 2026"]),
+             date=DATES.get(k), checked=CHK.get(k)))
         done.append(k)
 
     # ---- transfer guide ----
