@@ -121,13 +121,15 @@ BE.EXTRA["spectrum-wifi-fee"] = ('<h2>What to say when you call Spectrum</h2>'
     '<a href="/bills/spectrum-bill-went-up">why Spectrum bills go up</a> and '
     '<a href="/save/lower-spectrum-bill">ways to lower a Spectrum bill</a>. Dated increases by provider are in our ' + TRK + '.</p>')
 
-BE.TITLES["data-overage-fee"] = "Data Overage Charges: Which Internet Plans Still Cap Data"
-BE.DESCS["data-overage-fee"] = ("Spectrum and Frontier say they have no data caps; Cox still lists 1.25 TB a month with paid extra-data add-ons. "
-                                "Provider list with sources.")
+BE.TITLES["data-overage-fee"] = "Overage Fee on Your Internet Bill: Which Plans Cap Data"
 BE.H1S["data-overage-fee"] = "Data overage charges on home internet: who still caps data"
 BE.LEADS["data-overage-fee"] = "Many large home internet providers now list unlimited data. Where a cap remains, your broadband label must show it."
 BE.EXTRA["data-overage-fee"] = ('<p>On Xfinity? The exact allowance and the $100 monthly maximum are on our '
-    '<a href="/fees/xfinity-data-overage">Xfinity data cap page</a>. If your bill rose without an overage line, check our ' + TRK + '.</p>')
+    '<a href="/fees/xfinity-data-overage">Xfinity data cap page</a>. If your bill rose without an overage line, check our ' + TRK + '.</p>'
+    '<div class="call tip"><b>What to say when you call</b>"I see an overage or extra-data charge of $[amount] on my internet bill. '
+    'Which cap does my plan have, and what is my usage this month? Is there an unlimited option, and can you credit this charge?" '
+    'Do not count on a credit; ask for the answer in writing or in the account notes.</div>'
+    '<p>You may not need to switch: if you go over rarely, compare the provider\'s unlimited add-on price with what you pay in overages before you change plans or providers.</p>')
 
 BE.TITLES["broadcast-tv-fee"] = "Broadcast TV Fee and Broadcast Surcharge Explained"
 BE.DESCS["broadcast-tv-fee"] = ("The broadcast TV fee pays for local broadcast channels such as ABC, CBS, NBC and FOX affiliates. "
@@ -157,8 +159,8 @@ BE.DESCS["broadcast-tv-fee"] = ("Also billed as a broadcast surcharge: a monthly
 _addfaq("broadcast-tv-fee", ("Is a broadcast surcharge the same as a broadcast TV fee?",
     "Providers use different names, such as broadcast TV fee or broadcast surcharge, for a charge that covers carrying local broadcast channels. "
     "The name and amount depend on your provider, TV package and area, so check the line on your own bill."))
-BE.DESCS["data-overage-fee"] = ("Data overage charges explained: which home internet providers still cap data, the $10 per 50 GB blocks some still bill, "
-                                "and how to check your plan's limit.")
+BE.DESCS["data-overage-fee"] = ("Overage fee on your internet bill? See who still caps data, the $10 per 50 GB blocks Cox lists, "
+                                "what to say on a call and how to check your limit.")
 BE.FEES["data-overage-fee"] = BE.FEES["data-overage-fee"][:6] + (list(BE.FEES["data-overage-fee"][6]) + [("FCC: broadband consumer labels", "https://www.fcc.gov/broadbandlabels")],)
 # QC/fact-check 2026-12-21: cabletv.com/charter/internet now shows a Suddenlink page, so the Spectrum $21.00 amount lost its source.
 _b = list(BE.FEES["broadcast-tv-fee"])
