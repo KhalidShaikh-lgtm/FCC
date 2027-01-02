@@ -191,8 +191,8 @@ B = {
   intro='The CenturyLink Price for Life notice says charges other than the internet rate, including leased equipment, are not protected. If your bill just jumped, see <a href="/bills/centurylink-bill-went-up">why your CenturyLink bill went up</a>; to leave, see <a href="/guides/how-to-cancel-centurylink">how to cancel CenturyLink</a>. If the equipment line is the only extra, your own compatible modem may fix it without switching.',
   short="CenturyLink internet is mostly priced month to month, but leased equipment and other charges are not price-protected and can rise. Its Quantum Fiber business was reported sold to AT&T in 2026.",
   after=("CenturyLink and Quantum Fiber have offered 'Price for Life' on the internet rate. CenturyLink says other rates, fees and charges on the account, including leased equipment, are not protected and may increase. "
-         "Leased modem and Wi-Fi equipment has been billed at about $15 a month in Quantum Fiber offers."),
-  fees=[("Leased modem / Wi-Fi", "About $15/mo when leased", "Yes", "You can use your own compatible modem and router."),
+         "On some plans, CenturyLink's offer terms say you can use your own compatible equipment, lease from CenturyLink (up to $17 a month, plus tax on some plans) or buy it (a one-time charge of up to $200 plus tax). Its sample first-bill page shows a $15 monthly modem lease line. On some faster fiber plans, the offer terms say leased Wi-Fi equipment is included and must be returned when service ends. The same terms say leased equipment rates are subject to change."),
+  fees=[("Leased modem / Wi-Fi", "Up to $17/mo + tax on some plans (sample bill shows $15)", "Yes", "Plans that charge a lease fee let you use your own compatible equipment. Some faster fiber plans include leased Wi-Fi equipment."),
         ("Charges outside Price for Life", "Varies", "No", "Equipment and phone features are not protected."),
         ("Unreturned equipment", "Up to $200 per leased item", "Yes", "Return the old modem within 30 days when you switch or cancel."),
         ("Phone (voice) features", "Raised by up to $2 in Utah from March 1, 2026 (other states may vary)", "Yes", "Remove phone features you do not use.")],
@@ -200,7 +200,9 @@ B = {
         "On DSL? Ask whether fiber is now available at your address. It is often similar money for far more speed.",
         "Remove home phone features you no longer use.",
         "If you switch, return leased equipment within 30 days."],
-  src=[("CenturyLink: how to return your modem (30 days, up to $200)", "https://www.centurylink.com/home/help/internet/modems-and-routers/how-to-pack-and-return-the-modem.html"),
+  src=[("CenturyLink: offer terms (equipment lease up to $17/mo, rates subject to change)", "https://www.centurylink.com/home/hidden/modals/offer-product-details.html"),
+       ("CenturyLink: what to expect on your first bill ($15 sample modem lease)", "https://www.centurylink.com/home/help/account/billing/what-to-expect-on-your-first-bill.html"),
+       ("CenturyLink: how to return your modem (30 days, up to $200)", "https://www.centurylink.com/home/help/internet/modems-and-routers/how-to-pack-and-return-the-modem.html"),
        ("CenturyLink: switching to Quantum Fiber (unreturned equipment)", "https://www.centurylink.com/home/help/notices/move-to-quantum-fiber.html"),
        ("Utah PSC: CenturyLink voice feature increase notice, 2026", "https://pscdocs.utah.gov/telecom/26docs/26049P02/343967Att1CstmrNtc2-19-2026.pdf")]),
  "starlink": dict(
